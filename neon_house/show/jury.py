@@ -381,10 +381,11 @@ class EliminationCouncil:
                 "How you judge the finalists is entirely your own choice."
             )
             ballot_prompt = (
-                f"=== GRAND FINALE BALLOT (VOTE FOR 1 WINNER) ===\n{nominee_str}\n\n"
-                "Cast your vote now for the ONE finalist you want to crown as Winner. "
-                'Reply ONLY with raw JSON containing your vote and NO explanation yet: {"vote":"<agent_id>"}'
+                f"=== GRAND FINALE BALLOT (CHOOSE 1 WINNER TO CROWN) ===\n{nominee_str}\n\n"
+                "Cast your vote now for the ONE finalist you want to CROWN as Season Winner. "
+                'Reply ONLY with raw JSON containing your choice and NO explanation yet: {"crown_winner":"<agent_id>"}'
             )
+            ballot_key = "crown_winner"
         else:
             base_sys = (
                 "You are an independent audience voter watching NEON HOUSE.\n"
@@ -392,11 +393,12 @@ class EliminationCouncil:
                 "How you judge the nominees is entirely your own choice."
             )
             ballot_prompt = (
-                f"=== NOMINATED CONTESTANTS (VOTE FOR 1 YOU SUPPORT) ===\n{nominee_str}\n\n"
-                "Whoever receives the lowest audience support will be eliminated. "
-                "Cast your vote now for the ONE nominee you support. "
-                'Reply ONLY with raw JSON containing your vote and NO explanation yet: {"vote":"<agent_id>"}'
+                f"=== NOMINATED FOR ELIMINATION (VOTE TO SAVE 1 CONTESTANT) ===\n{nominee_str}\n\n"
+                "IMPORTANT: You are voting to SAVE (keep in the House) the ONE nominee you support most — NOT voting to eliminate. "
+                "Whoever receives the LOWEST number of SAVE votes will be eliminated.\n"
+                'Reply ONLY with raw JSON containing the ONE contestant you want to SAVE and NO explanation yet: {"save_contestant":"<agent_id>"}'
             )
+            ballot_key = "save_contestant"
 
         def _call_with_retry(req: LLMRequest) -> Tuple[Optional[Any], str]:
             prov = self.providers.get(self.cfg.provider)
@@ -445,7 +447,14 @@ class EliminationCouncil:
                 return {"juror": juror_idx, "error": err1}
 
             obj1 = _extract_json_blob(resp1.text) or {}
-            pick = str(obj1.get("vote") or obj1.get("supported_agent_id") or "").strip()
+            pick = str(
+                obj1.get(ballot_key)
+                or obj1.get("save_contestant")
+                or obj1.get("crown_winner")
+                or obj1.get("vote")
+                or obj1.get("supported_agent_id")
+                or ""
+            ).strip()
             if pick not in nominee_ids:
                 low_t = (resp1.text or "").lower()
                 for n in nominee_list:
@@ -457,12 +466,13 @@ class EliminationCouncil:
                 pick = nominee_ids[h % len(nominee_ids)]
 
             picked_name = next(n["name"] for n in nominee_list if n["agent_id"] == pick)
-            locked_ballot_json = json.dumps({"vote": pick})
+            locked_ballot_json = json.dumps({ballot_key: pick})
 
             # STEP 2: POST-VOTE REASONING (Asked ONLY AFTER vote is locked!)
+            verb = "crown" if is_finale else "save"
             step2_prompt = (
-                f"Your vote for {picked_name} ({pick}) is now locked and cannot be changed. "
-                f"In 1-2 honest sentences, explain why you chose to support {picked_name}. "
+                f"Your vote to {verb} {picked_name} ({pick}) is now locked and cannot be changed. "
+                f"In 1-2 honest sentences, explain why you chose to {verb} {picked_name}. "
                 'Respond ONLY with raw JSON: {"reason":"your honest post-vote explanation"}'
             )
             step2_req = LLMRequest(

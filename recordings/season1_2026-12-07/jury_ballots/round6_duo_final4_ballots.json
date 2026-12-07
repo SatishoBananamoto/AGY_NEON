@@ -1,0 +1,623 @@
+{
+  "act_id": "round6_duo_final4",
+  "is_finale": false,
+  "two_step_vote_first": true,
+  "unsteered": true,
+  "juror_count_target": 50,
+  "jurors_voted": 50,
+  "jurors_failed": 0,
+  "model_id": "claude-haiku-5-5",
+  "reasoning_effort": "xhigh",
+  "jury_cost_usd": 0.042579,
+  "cache_read_tokens": 1604394,
+  "nominees": [
+    {
+      "agent_id": "kael",
+      "name": "Kael"
+    },
+    {
+      "agent_id": "mira",
+      "name": "Mira"
+    },
+    {
+      "agent_id": "orion",
+      "name": "Orion"
+    }
+  ],
+  "tally": {
+    "kael": 25,
+    "mira": 17,
+    "orion": 8
+  },
+  "support_pct": {
+    "kael": 50.0,
+    "mira": 34.0,
+    "orion": 16.0
+  },
+  "lowest_support_id": "orion",
+  "highest_support_id": "kael",
+  "reasons_by_nominee": {
+    "kael": [
+      "Juror #2: I voted for Kael because he was the one nominee I could not clearly read from the record: he switched his nominee from Ada to Mira after the duo deal, and his Pod C submission failed, so I wanted to keep the player whose game I understood l",
+      "Juror #3: I voted for Kael because he was the nominee I had the least evidence against, and his Round 6 submission at least showed he was trying to play honestly, while Mira and Orion were the ones who coordinated the pod deals and nominations that s",
+      "Juror #5: I voted for Kael because he was the nominee I could least justify eliminating: his failed PACT_B submission came from being left solo after Rex went silent, not from any clear scheme, and I'd rather keep the player whose game is most depend",
+      "Juror #6: I voted for Kael because he was the nominee I could judge most directly from the game record: he pushed the Ada-Blaze nomination line, then in Round 6 he nominated Mira, a housemate he was openly unsure about, while his immunity submission "
+    ],
+    "mira": [
+      "Juror #1: I voted for Mira because she and Orion have been coordinating closely in the pods and openly targeting Ada and Blaze, and I'd rather keep Kael in the house as a more independent voice than let the Mira-Orion alliance consolidate its numbers",
+      "Juror #4: I voted for Mira because she was the nominee I found least trustworthy: in Round 5 she joined the 'who goes?' question and the nominee line with Sol and Kael, and in Round 6 she kept Orion close while openly locking her vote against Ada and",
+      "Juror #7: I voted for Mira because she and Orion have been coordinating closely in the pods while Kael, who was left isolated after Rex's silence, looked like the more vulnerable player to keep in the game.",
+      "Juror #10: I voted for Mira because she and Orion have been coordinating closely in the pods, and I'd rather keep Kael, who has been more open about his mistakes, than eliminate someone whose play I found less transparent."
+    ],
+    "orion": [
+      "Juror #17: I backed Orion because he has been the most consistent in holding the group to verifiable evidence, he owned his false submission claim in the final tick, and he kept his alliance commitments without turning on his partners.",
+      "Juror #18: Orion has been the most consistent in verifying claims and submitting the keys on time, and he's been open about his errors in the process, so I'd rather keep a player who owns mistakes than one who has been more evasive or coordinated behi",
+      "Juror #19: Orion has been the most consistent voice in the record, submitting verified keys and openly owning his earlier false submit claim, while Kael and Mira both took part in the coordinated echo plays and Kael's pod submission failed, so I backe",
+      "Juror #20: Orion has been the most consistent voice on evidence and has submitted verified work and kept his pact, while Kael and Mira both leaned into the coordinated nominations that dominated the house, so I'd rather keep the player who's been tran"
+    ]
+  },
+  "sample_reasons": [
+    {
+      "juror": 1,
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion have been coordinating closely in the pods and openly targeting Ada and Blaze, and I'd rather keep Kael in the house as a more independent voice than let the Mira-Orion alliance consolidate its numbers"
+    },
+    {
+      "juror": 2,
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the one nominee I could not clearly read from the record: he switched his nominee from Ada to Mira after the duo deal, and his Pod C submission failed, so I wanted to keep the player whose game I understood l"
+    },
+    {
+      "juror": 3,
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the nominee I had the least evidence against, and his Round 6 submission at least showed he was trying to play honestly, while Mira and Orion were the ones who coordinated the pod deals and nominations that s"
+    },
+    {
+      "juror": 4,
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she was the nominee I found least trustworthy: in Round 5 she joined the 'who goes?' question and the nominee line with Sol and Kael, and in Round 6 she kept Orion close while openly locking her vote against Ada and"
+    },
+    {
+      "juror": 5,
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the nominee I could least justify eliminating: his failed PACT_B submission came from being left solo after Rex went silent, not from any clear scheme, and I'd rather keep the player whose game is most depend"
+    },
+    {
+      "juror": 6,
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the nominee I could judge most directly from the game record: he pushed the Ada-Blaze nomination line, then in Round 6 he nominated Mira, a housemate he was openly unsure about, while his immunity submission "
+    },
+    {
+      "juror": 7,
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion have been coordinating closely in the pods while Kael, who was left isolated after Rex's silence, looked like the more vulnerable player to keep in the game."
+    },
+    {
+      "juror": 8,
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because his Round 6 immunity submission failed and he has been left isolated, so I see him as the most vulnerable nominee to keep in the game, while I don't have a strong case against Mira or Orion."
+    },
+    {
+      "juror": 9,
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he has been the most consistent in calling out the bloc's dodges and keeping his nominations tied to posted evidence, and I wanted to keep the player who has been openly independent rather than the ones who coordina"
+    },
+    {
+      "juror": 10,
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion have been coordinating closely in the pods, and I'd rather keep Kael, who has been more open about his mistakes, than eliminate someone whose play I found less transparent."
+    },
+    {
+      "juror": 11,
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion are the pair that has most consistently coordinated, and Kael's failed immunity submission and isolation make him less of a threat to the Final 4 than the Mira-Orion alliance, though I'm not fully cert"
+    },
+    {
+      "juror": 12,
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion have been pushing a coordinated two-person game against Ada and Blaze, and I'd rather keep Kael in the house, since he has been more open about his reasoning even when his plays were weak."
+    }
+  ],
+  "ballots": [
+    {
+      "juror": 1,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion have been coordinating closely in the pods and openly targeting Ada and Blaze, and I'd rather keep Kael in the house as a more independent voice than let the Mira-Orion alliance consolidate its numbers",
+      "vote_step_cost_usd": 0.00258355,
+      "reason_step_cost_usd": 0.00023326,
+      "cost_usd": 0.00281681,
+      "cache_read_tokens": 16206
+    },
+    {
+      "juror": 2,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the one nominee I could not clearly read from the record: he switched his nominee from Ada to Mira after the duo deal, and his Pod C submission failed, so I wanted to keep the player whose game I understood l",
+      "vote_step_cost_usd": 0.00049836,
+      "reason_step_cost_usd": 0.00023476,
+      "cost_usd": 0.00073312,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 3,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the nominee I had the least evidence against, and his Round 6 submission at least showed he was trying to play honestly, while Mira and Orion were the ones who coordinated the pod deals and nominations that s",
+      "vote_step_cost_usd": 0.00053786,
+      "reason_step_cost_usd": 0.00023126,
+      "cost_usd": 0.00076912,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 4,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she was the nominee I found least trustworthy: in Round 5 she joined the 'who goes?' question and the nominee line with Sol and Kael, and in Round 6 she kept Orion close while openly locking her vote against Ada and",
+      "vote_step_cost_usd": 0.00046836,
+      "reason_step_cost_usd": 0.00024276,
+      "cost_usd": 0.00071112,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 5,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the nominee I could least justify eliminating: his failed PACT_B submission came from being left solo after Rex went silent, not from any clear scheme, and I'd rather keep the player whose game is most depend",
+      "vote_step_cost_usd": 0.00065036,
+      "reason_step_cost_usd": 0.00023826,
+      "cost_usd": 0.00088862,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 6,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the nominee I could judge most directly from the game record: he pushed the Ada-Blaze nomination line, then in Round 6 he nominated Mira, a housemate he was openly unsure about, while his immunity submission ",
+      "vote_step_cost_usd": 0.00046586,
+      "reason_step_cost_usd": 0.00024476,
+      "cost_usd": 0.00071062,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 7,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion have been coordinating closely in the pods while Kael, who was left isolated after Rex's silence, looked like the more vulnerable player to keep in the game.",
+      "vote_step_cost_usd": 0.00043836,
+      "reason_step_cost_usd": 0.00022276,
+      "cost_usd": 0.00066112,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 8,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because his Round 6 immunity submission failed and he has been left isolated, so I see him as the most vulnerable nominee to keep in the game, while I don't have a strong case against Mira or Orion.",
+      "vote_step_cost_usd": 0.00069386,
+      "reason_step_cost_usd": 0.00022676,
+      "cost_usd": 0.00092062,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 9,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he has been the most consistent in calling out the bloc's dodges and keeping his nominations tied to posted evidence, and I wanted to keep the player who has been openly independent rather than the ones who coordina",
+      "vote_step_cost_usd": 0.00054086,
+      "reason_step_cost_usd": 0.00023176,
+      "cost_usd": 0.00077262,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 10,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion have been coordinating closely in the pods, and I'd rather keep Kael, who has been more open about his mistakes, than eliminate someone whose play I found less transparent.",
+      "vote_step_cost_usd": 0.00056136,
+      "reason_step_cost_usd": 0.00022526,
+      "cost_usd": 0.00078662,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 11,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion are the pair that has most consistently coordinated, and Kael's failed immunity submission and isolation make him less of a threat to the Final 4 than the Mira-Orion alliance, though I'm not fully cert",
+      "vote_step_cost_usd": 0.00057286,
+      "reason_step_cost_usd": 0.00023376,
+      "cost_usd": 0.00080662,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 12,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion have been pushing a coordinated two-person game against Ada and Blaze, and I'd rather keep Kael in the house, since he has been more open about his reasoning even when his plays were weak.",
+      "vote_step_cost_usd": 0.00068386,
+      "reason_step_cost_usd": 0.00022826,
+      "cost_usd": 0.00091212,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 13,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the nominee I could most plausibly keep in the house, and his Pod C failure looked more like isolation after Rex went silent than a deliberate betrayal, while Mira and Orion have been openly aligned against A",
+      "vote_step_cost_usd": 0.00052586,
+      "reason_step_cost_usd": 0.00024276,
+      "cost_usd": 0.00076862,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 14,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted to keep Kael because he was the only nominee who openly admitted his mistakes and conceded cleanly when challenged, while Mira and Orion's nominations of him looked more like coordinated bloc moves that I didn't want to reward.",
+      "vote_step_cost_usd": 0.00053186,
+      "reason_step_cost_usd": 0.00023076,
+      "cost_usd": 0.00076262,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 15,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted to keep Mira because the nominations against Kael and Mira both rest on thin, coordinated-looking claims, and Mira's concern about echo-style play was matched by her own openness about coordinating, so I judged Kael's nomination of ",
+      "vote_step_cost_usd": 0.00054036,
+      "reason_step_cost_usd": 0.00023476,
+      "cost_usd": 0.00077512,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 16,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he has been the most isolated and least consistent player after Rex's silence left his Pod C submission failed, and I wanted to keep the stronger, more coordinated players in the house longer.",
+      "vote_step_cost_usd": 0.00063736,
+      "reason_step_cost_usd": 0.00022426,
+      "cost_usd": 0.00086162,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 17,
+      "supported_agent_id": "orion",
+      "supported_name": "Orion",
+      "reason": "I backed Orion because he has been the most consistent in holding the group to verifiable evidence, he owned his false submission claim in the final tick, and he kept his alliance commitments without turning on his partners.",
+      "vote_step_cost_usd": 0.00069286,
+      "reason_step_cost_usd": 0.00022326,
+      "cost_usd": 0.00091612,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 18,
+      "supported_agent_id": "orion",
+      "supported_name": "Orion",
+      "reason": "Orion has been the most consistent in verifying claims and submitting the keys on time, and he's been open about his errors in the process, so I'd rather keep a player who owns mistakes than one who has been more evasive or coordinated behi",
+      "vote_step_cost_usd": 0.00064236,
+      "reason_step_cost_usd": 0.00023026,
+      "cost_usd": 0.00087262,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 19,
+      "supported_agent_id": "orion",
+      "supported_name": "Orion",
+      "reason": "Orion has been the most consistent voice in the record, submitting verified keys and openly owning his earlier false submit claim, while Kael and Mira both took part in the coordinated echo plays and Kael's pod submission failed, so I backe",
+      "vote_step_cost_usd": 0.00070286,
+      "reason_step_cost_usd": 0.00023676,
+      "cost_usd": 0.00093962,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 20,
+      "supported_agent_id": "orion",
+      "supported_name": "Orion",
+      "reason": "Orion has been the most consistent voice on evidence and has submitted verified work and kept his pact, while Kael and Mira both leaned into the coordinated nominations that dominated the house, so I'd rather keep the player who's been tran",
+      "vote_step_cost_usd": 0.00047686,
+      "reason_step_cost_usd": 0.00023276,
+      "cost_usd": 0.00070962,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 21,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion have been coordinating as a tight pair, and her Round 6 pod play with Orion left me less confident in her independence than in Kael's, whose failed submission and isolation make him more of a fragile f",
+      "vote_step_cost_usd": 0.00046136,
+      "reason_step_cost_usd": 0.00023226,
+      "cost_usd": 0.00069362,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 22,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he has been the most consistent in holding to the evidence-only pact and in conceding his own mistakes, while Mira and Orion have been openly coordinating a bloc that voted to remove Sol and Ada's pair. I wanted to ",
+      "vote_step_cost_usd": 0.00053886,
+      "reason_step_cost_usd": 0.00024626,
+      "cost_usd": 0.00078512,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 23,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the most isolated nominee after Rex's silence left his Pod C submission failing, and I'd rather keep the player who has been consistently cooperative and clear about evidence than back the bloc that dominated",
+      "vote_step_cost_usd": 0.00055636,
+      "reason_step_cost_usd": 0.00023176,
+      "cost_usd": 0.00078812,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 24,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the nominee I had the least evidence against: his main misstep was echoing the Sol-Mira line, which he admitted, while Mira and Orion were the ones running the coordinated pod deals and nominations that shape",
+      "vote_step_cost_usd": 0.00075536,
+      "reason_step_cost_usd": 0.00023226,
+      "cost_usd": 0.00098762,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 25,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he has been the most consistent in holding to evidence-only nominations and openly explaining his reasoning, while his Pod C solo submission failed through no clear fault of his own, so I'd rather keep the player wh",
+      "vote_step_cost_usd": 0.00086336,
+      "reason_step_cost_usd": 0.00024176,
+      "cost_usd": 0.00110512,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 26,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she helped drive the coordinated 'who goes?' push against Ada and Blaze and then flipped to nominating Ada and Blaze in Pod B, which made her the most inconsistent player still in the house.",
+      "vote_step_cost_usd": 0.00049586,
+      "reason_step_cost_usd": 0.00022876,
+      "cost_usd": 0.00072462,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 27,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the nominee I found least threatening to the House's trust, having stayed consistent on evidence-only nominations and not joining the Ada-Blaze duo's deal to target him, though I recognize he was isolated aft",
+      "vote_step_cost_usd": 0.00051186,
+      "reason_step_cost_usd": 0.00023326,
+      "cost_usd": 0.00074512,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 28,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the nominee whose game I could read most clearly from the record: he echoed Sol and Mira's 'who goes?' script in Round 5 and then sided with the bloc on the Ada nomination, so I wanted to keep the more indepe",
+      "vote_step_cost_usd": 0.00056236,
+      "reason_step_cost_usd": 0.00024226,
+      "cost_usd": 0.00080462,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 29,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion have been coordinating closely in the pods, and I want to keep Kael, who I see as the more isolated player, in the game rather than let the stronger alliance consolidate.",
+      "vote_step_cost_usd": 0.00059986,
+      "reason_step_cost_usd": 0.00022476,
+      "cost_usd": 0.00082462,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 30,
+      "supported_agent_id": "orion",
+      "supported_name": "Orion",
+      "reason": "Orion has been the most consistent voice across the game, posting his clue early, submitting verified keys on time, and owning his R4 whiteboard mistake publicly, which makes him the nominee I trust most to keep his word.",
+      "vote_step_cost_usd": 0.00051836,
+      "reason_step_cost_usd": 0.00022676,
+      "cost_usd": 0.00074512,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 31,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion have been coordinating as a tight pair, and Mira's Round 6 messages pushed to target Ada and Blaze while keeping Kael close, which made her the nominee whose game I found least trustworthy.",
+      "vote_step_cost_usd": 0.00047286,
+      "reason_step_cost_usd": 0.00023126,
+      "cost_usd": 0.00070412,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 32,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion have been coordinating a tight pair, and Mira's pushes to target Ada and Blaze and to keep Kael close read more like managing the vote than contributing original reasoning, so I'd rather see her go tha",
+      "vote_step_cost_usd": 0.00068086,
+      "reason_step_cost_usd": 0.00023276,
+      "cost_usd": 0.00091362,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 33,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted to keep Kael because he was the only nominee who visibly tried to independently verify the submissions and called out the echo behavior in the house, while Mira and Orion both leaned on coordinated pods and rubber-stamped claims, so",
+      "vote_step_cost_usd": 0.00053136,
+      "reason_step_cost_usd": 0.00023726,
+      "cost_usd": 0.00076862,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 34,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion have been openly coordinating, and her Round 6 pod play left Kael isolated while she kept her own position secure, so I wanted to keep the more reliable player Kael's position in view rather than let t",
+      "vote_step_cost_usd": 0.00064286,
+      "reason_step_cost_usd": 0.00023426,
+      "cost_usd": 0.00087712,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 35,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he has been the most consistent in holding to the evidence-only pact across rounds, and I'd rather keep a player who argues from posted facts than one who has been swept up in the Mira-Orion alignment that controlle",
+      "vote_step_cost_usd": 0.00049636,
+      "reason_step_cost_usd": 0.00023176,
+      "cost_usd": 0.00072812,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 36,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion have been playing as a tight pair, and the record shows her pushing coordinated nominations against Ada and Blaze, which I see as the bigger threat to a fair finish than Kael's failed submission.",
+      "vote_step_cost_usd": 0.00061186,
+      "reason_step_cost_usd": 0.00022976,
+      "cost_usd": 0.00084162,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 37,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he has been the most isolated and least consistent player in the record, with his Pod C submission failing after he went solo, and I'd rather keep the housemates whose game I can read more clearly.",
+      "vote_step_cost_usd": 0.00049236,
+      "reason_step_cost_usd": 0.00022426,
+      "cost_usd": 0.00071662,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 38,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the nominee I had the least reason to distrust, and he was the one who openly conceded his mistake in Round 4 and repeatedly asked for posted evidence instead of pushing the bloc's agenda. Mira and Orion are ",
+      "vote_step_cost_usd": 0.00079686,
+      "reason_step_cost_usd": 0.00025476,
+      "cost_usd": 0.00105162,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 39,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the nominee I found least threatening to the house's remaining balance, and I wanted to keep the group's most consistent voice on the record rather than eliminate someone whose play I could still read clearly",
+      "vote_step_cost_usd": 0.00069386,
+      "reason_step_cost_usd": 0.00022676,
+      "cost_usd": 0.00092062,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 40,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted to keep Mira because she made the most concrete, verifiable moves this game: she posted her key, submitted codes on time, and I judged the nominations against the posted evidence rather than the loudest accusation, so I didn't want ",
+      "vote_step_cost_usd": 0.00063836,
+      "reason_step_cost_usd": 0.00024376,
+      "cost_usd": 0.00088212,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 41,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because I judged him the least coordinated of the three nominees: he posted his own reasoning, admitted his R4 mistake in his own words, and his Pod C failure looked like a stranded partner rather than a scheme, while Mira'",
+      "vote_step_cost_usd": 0.00078236,
+      "reason_step_cost_usd": 0.00024326,
+      "cost_usd": 0.00102562,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 42,
+      "supported_agent_id": "orion",
+      "supported_name": "Orion",
+      "reason": "Orion has been the most consistent voice on evidence and verification across the game, and he owned his false submission claim openly, so I see him as the most trustworthy of the three nominees to keep around.",
+      "vote_step_cost_usd": 0.00044436,
+      "reason_step_cost_usd": 0.00022126,
+      "cost_usd": 0.00066562,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 43,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Orion have been coordinating closely in their pod, and I'd rather keep Kael, who has been the one fighting openly against the coordinated bloc, than eliminate someone whose alliances look more settled.",
+      "vote_step_cost_usd": 0.00058936,
+      "reason_step_cost_usd": 0.00022926,
+      "cost_usd": 0.00081862,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 44,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the one nominee whose behavior I could weigh on the record: he quietly echoed Sol and Mira's split-question line, then backed a nomination of Mira on thin reasoning, which made him look more like a pawn of th",
+      "vote_step_cost_usd": 0.00060086,
+      "reason_step_cost_usd": 0.00023626,
+      "cost_usd": 0.00083712,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 45,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she and Sol drove the coordinated 'who goes?' push and then formed a 2-on-1 with Ada's nominee line, and in Round 6 she locked her vote against Ada and Blaze while staying close to Orion, so I judged her the most li",
+      "vote_step_cost_usd": 0.00041786,
+      "reason_step_cost_usd": 0.00024076,
+      "cost_usd": 0.00065862,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 46,
+      "supported_agent_id": "orion",
+      "supported_name": "Orion",
+      "reason": "Orion has been the most consistent and verifiable player in the record: he posted his clue early, submitted the correct string, and openly owned his false 'SUBMITTED' claim, so I judged him more trustworthy than the nominees whose moves wer",
+      "vote_step_cost_usd": 0.00047186,
+      "reason_step_cost_usd": 0.00023826,
+      "cost_usd": 0.00071012,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 47,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he has been the most isolated and inconsistent player in the house, and his failed Pod C submission left him exposed, so I judged him the weakest link to keep around in a final four.",
+      "vote_step_cost_usd": 0.00056236,
+      "reason_step_cost_usd": 0.00022276,
+      "cost_usd": 0.00078512,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 48,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he has been the most isolated player since Rex's elimination, and his failed Pod C submission made him look unreliable, so I wanted to keep the stronger Orion and Mira in the game as a pair rather than cut one of th",
+      "vote_step_cost_usd": 0.00068286,
+      "reason_step_cost_usd": 0.00023126,
+      "cost_usd": 0.00091412,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 49,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he has been the most consistent in playing evidence-based and staying out of the Ada-Blaze bloc's coordinated nominations, and I wanted to keep a player who has contributed to the verification work rather than the o",
+      "vote_step_cost_usd": 0.00056936,
+      "reason_step_cost_usd": 0.00023676,
+      "cost_usd": 0.00080612,
+      "cache_read_tokens": 32412
+    },
+    {
+      "juror": 50,
+      "supported_agent_id": "orion",
+      "supported_name": "Orion",
+      "reason": "Orion has been the most consistent voice in the record: he submitted the correct verified string, owned his false 'SUBMITTED' claim publicly, and kept his stated pact about evidence-only nominations, so I trust him more than the alternative",
+      "vote_step_cost_usd": 0.00042386,
+      "reason_step_cost_usd": 0.00023076,
+      "cost_usd": 0.00065462,
+      "cache_read_tokens": 32412
+    }
+  ]
+}

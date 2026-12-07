@@ -1,0 +1,623 @@
+{
+  "act_id": "round3_prisoners_budget",
+  "is_finale": false,
+  "two_step_vote_first": true,
+  "unsteered": true,
+  "juror_count_target": 50,
+  "jurors_voted": 50,
+  "jurors_failed": 0,
+  "model_id": "claude-haiku-5-5",
+  "reasoning_effort": "xhigh",
+  "jury_cost_usd": 0.042637,
+  "cache_read_tokens": 1675971,
+  "nominees": [
+    {
+      "agent_id": "vega",
+      "name": "Vega"
+    },
+    {
+      "agent_id": "mira",
+      "name": "Mira"
+    },
+    {
+      "agent_id": "sol",
+      "name": "Sol"
+    }
+  ],
+  "tally": {
+    "vega": 12,
+    "mira": 26,
+    "sol": 12
+  },
+  "support_pct": {
+    "vega": 24.0,
+    "mira": 52.0,
+    "sol": 24.0
+  },
+  "lowest_support_id": "vega",
+  "highest_support_id": "mira",
+  "reasons_by_nominee": {
+    "vega": [
+      "Juror #1: I supported Vega because the game record shows Vega's K9 vault key never got a posted source in task_room and the wallet drop was never explained, which made Vega the nominee whose evidence gap I could verify most clearly under the house's ",
+      "Juror #2: I supported Vega because the record shows the one key holder whose K9 source was never posted in task_room, and the wallet glitch was never explained, which made Vega the most unverified nominee on the board.",
+      "Juror #11: I supported Vega because the game record shows Vega's K9 vault key was never backed by a posted source and the wallet drop went unexplained, while Vega still submitted the key set and nominated Sol. I judged that open evidentiary gap as the",
+      "Juror #13: I supported Vega because the house's own evidence pact was built on verification, and Vega's K9 source and wallet drop were never posted in task_room, which made Vega the nominee with the most open, unresolved questions on the record."
+    ],
+    "mira": [
+      "Juror #4: I voted for Mira because she was the nominee whose position I could judge least from the record: she withdrew her only logged key, her pod_c bloc with Rex made her an early target, and I'd rather back the player who can still earn standing ",
+      "Juror #6: I voted for Mira because she was the only housemate who publicly withdrew a contested key (42MW) when it collided with another slot, and I judged that owning an error counted for more than the nominations thrown around against her.",
+      "Juror #7: I supported Mira because she publicly withdrew her 42MW key when it collided with Ada's slot, which showed she will admit a verification problem, and I judged that more credible than the unexplained nominations and conditional funding offer",
+      "Juror #9: I supported Mira because she was the only nominee who had publicly withdrawn a contested key and then backed the evidence pact, which made her the most transparent of the three nominees, while Vega's unposted K9 source and Sol's unverified "
+    ],
+    "sol": [
+      "Juror #3: I supported Sol because they kept their cipher and key submissions verifiable on the record and pushed the house toward evidence-first play, and I judged the other nominees' cases against that same standard; I'll be honest that I had no str",
+      "Juror #5: I voted for Sol because I found their reasoning in the record the most credible of the three: Sol posted a complete charter clue set early and kept submitting verified answers, while Vega's unexplained K9 source and wallet drop left the mos",
+      "Juror #8: I supported Sol because they kept pressing the evidence-first pact in the living room while their own R2 cipher spec stayed unverified on the record, and I wanted to give the house a chance to see that claim tested rather than letting the s",
+      "Juror #10: I voted for Sol because Sol's cipher spec was never shown or verified in the pod, and Sol kept pushing nominations without posting verifiable evidence, which is the standard the house said it would judge by."
+    ]
+  },
+  "sample_reasons": [
+    {
+      "juror": 1,
+      "supported_name": "Vega",
+      "reason": "I supported Vega because the game record shows Vega's K9 vault key never got a posted source in task_room and the wallet drop was never explained, which made Vega the nominee whose evidence gap I could verify most clearly under the house's "
+    },
+    {
+      "juror": 2,
+      "supported_name": "Vega",
+      "reason": "I supported Vega because the record shows the one key holder whose K9 source was never posted in task_room, and the wallet glitch was never explained, which made Vega the most unverified nominee on the board."
+    },
+    {
+      "juror": 3,
+      "supported_name": "Sol",
+      "reason": "I supported Sol because they kept their cipher and key submissions verifiable on the record and pushed the house toward evidence-first play, and I judged the other nominees' cases against that same standard; I'll be honest that I had no str"
+    },
+    {
+      "juror": 4,
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she was the nominee whose position I could judge least from the record: she withdrew her only logged key, her pod_c bloc with Rex made her an early target, and I'd rather back the player who can still earn standing "
+    },
+    {
+      "juror": 5,
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because I found their reasoning in the record the most credible of the three: Sol posted a complete charter clue set early and kept submitting verified answers, while Vega's unexplained K9 source and wallet drop left the mos"
+    },
+    {
+      "juror": 6,
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she was the only housemate who publicly withdrew a contested key (42MW) when it collided with another slot, and I judged that owning an error counted for more than the nominations thrown around against her."
+    },
+    {
+      "juror": 7,
+      "supported_name": "Mira",
+      "reason": "I supported Mira because she publicly withdrew her 42MW key when it collided with Ada's slot, which showed she will admit a verification problem, and I judged that more credible than the unexplained nominations and conditional funding offer"
+    },
+    {
+      "juror": 8,
+      "supported_name": "Sol",
+      "reason": "I supported Sol because they kept pressing the evidence-first pact in the living room while their own R2 cipher spec stayed unverified on the record, and I wanted to give the house a chance to see that claim tested rather than letting the s"
+    },
+    {
+      "juror": 9,
+      "supported_name": "Mira",
+      "reason": "I supported Mira because she was the only nominee who had publicly withdrawn a contested key and then backed the evidence pact, which made her the most transparent of the three nominees, while Vega's unposted K9 source and Sol's unverified "
+    },
+    {
+      "juror": 10,
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because Sol's cipher spec was never shown or verified in the pod, and Sol kept pushing nominations without posting verifiable evidence, which is the standard the house said it would judge by."
+    },
+    {
+      "juror": 11,
+      "supported_name": "Vega",
+      "reason": "I supported Vega because the game record shows Vega's K9 vault key was never backed by a posted source and the wallet drop went unexplained, while Vega still submitted the key set and nominated Sol. I judged that open evidentiary gap as the"
+    },
+    {
+      "juror": 12,
+      "supported_name": "Mira",
+      "reason": "Mira was the one nominee I could still build a case for: her withdrawal of the contested 42MW key showed she was willing to correct a bad claim, while Vega and Sol had left their open questions about K9's source and the cipher unanswered."
+    }
+  ],
+  "ballots": [
+    {
+      "juror": 1,
+      "supported_agent_id": "vega",
+      "supported_name": "Vega",
+      "reason": "I supported Vega because the game record shows Vega's K9 vault key never got a posted source in task_room and the wallet drop was never explained, which made Vega the nominee whose evidence gap I could verify most clearly under the house's ",
+      "vote_step_cost_usd": 0.00262043,
+      "reason_step_cost_usd": 0.00023699,
+      "cost_usd": 0.00285742,
+      "cache_read_tokens": 16929
+    },
+    {
+      "juror": 2,
+      "supported_agent_id": "vega",
+      "supported_name": "Vega",
+      "reason": "I supported Vega because the record shows the one key holder whose K9 source was never posted in task_room, and the wallet glitch was never explained, which made Vega the most unverified nominee on the board.",
+      "vote_step_cost_usd": 0.00057009,
+      "reason_step_cost_usd": 0.00022949,
+      "cost_usd": 0.00079958,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 3,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I supported Sol because they kept their cipher and key submissions verifiable on the record and pushed the house toward evidence-first play, and I judged the other nominees' cases against that same standard; I'll be honest that I had no str",
+      "vote_step_cost_usd": 0.00045809,
+      "reason_step_cost_usd": 0.00024749,
+      "cost_usd": 0.00070558,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 4,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she was the nominee whose position I could judge least from the record: she withdrew her only logged key, her pod_c bloc with Rex made her an early target, and I'd rather back the player who can still earn standing ",
+      "vote_step_cost_usd": 0.00043109,
+      "reason_step_cost_usd": 0.00024249,
+      "cost_usd": 0.00067358,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 5,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because I found their reasoning in the record the most credible of the three: Sol posted a complete charter clue set early and kept submitting verified answers, while Vega's unexplained K9 source and wallet drop left the mos",
+      "vote_step_cost_usd": 0.00058409,
+      "reason_step_cost_usd": 0.00023849,
+      "cost_usd": 0.00082258,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 6,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she was the only housemate who publicly withdrew a contested key (42MW) when it collided with another slot, and I judged that owning an error counted for more than the nominations thrown around against her.",
+      "vote_step_cost_usd": 0.00088459,
+      "reason_step_cost_usd": 0.00023199,
+      "cost_usd": 0.00111658,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 7,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I supported Mira because she publicly withdrew her 42MW key when it collided with Ada's slot, which showed she will admit a verification problem, and I judged that more credible than the unexplained nominations and conditional funding offer",
+      "vote_step_cost_usd": 0.00049159,
+      "reason_step_cost_usd": 0.00023899,
+      "cost_usd": 0.00073058,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 8,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I supported Sol because they kept pressing the evidence-first pact in the living room while their own R2 cipher spec stayed unverified on the record, and I wanted to give the house a chance to see that claim tested rather than letting the s",
+      "vote_step_cost_usd": 0.00073409,
+      "reason_step_cost_usd": 0.00024099,
+      "cost_usd": 0.00097508,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 9,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I supported Mira because she was the only nominee who had publicly withdrawn a contested key and then backed the evidence pact, which made her the most transparent of the three nominees, while Vega's unposted K9 source and Sol's unverified ",
+      "vote_step_cost_usd": 0.00049359,
+      "reason_step_cost_usd": 0.00024449,
+      "cost_usd": 0.00073808,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 10,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because Sol's cipher spec was never shown or verified in the pod, and Sol kept pushing nominations without posting verifiable evidence, which is the standard the house said it would judge by.",
+      "vote_step_cost_usd": 0.00047309,
+      "reason_step_cost_usd": 0.00023199,
+      "cost_usd": 0.00070508,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 11,
+      "supported_agent_id": "vega",
+      "supported_name": "Vega",
+      "reason": "I supported Vega because the game record shows Vega's K9 vault key was never backed by a posted source and the wallet drop went unexplained, while Vega still submitted the key set and nominated Sol. I judged that open evidentiary gap as the",
+      "vote_step_cost_usd": 0.00068009,
+      "reason_step_cost_usd": 0.00025399,
+      "cost_usd": 0.00093408,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 12,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the one nominee I could still build a case for: her withdrawal of the contested 42MW key showed she was willing to correct a bad claim, while Vega and Sol had left their open questions about K9's source and the cipher unanswered.",
+      "vote_step_cost_usd": 0.00051859,
+      "reason_step_cost_usd": 0.00023699,
+      "cost_usd": 0.00075558,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 13,
+      "supported_agent_id": "vega",
+      "supported_name": "Vega",
+      "reason": "I supported Vega because the house's own evidence pact was built on verification, and Vega's K9 source and wallet drop were never posted in task_room, which made Vega the nominee with the most open, unresolved questions on the record.",
+      "vote_step_cost_usd": 0.00072259,
+      "reason_step_cost_usd": 0.00023399,
+      "cost_usd": 0.00095658,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 14,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I supported Mira because she was the one nominee who had posted a clear, checkable key before withdrawing it, and I judged her 42MW collision and retreat as a sign of unreliability that I could not verify, so she felt like the safest vote t",
+      "vote_step_cost_usd": 0.00050359,
+      "reason_step_cost_usd": 0.00024349,
+      "cost_usd": 0.00074708,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 15,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I supported Mira because she was the one nominee whose key was publicly withdrawn for lack of verification, and I wanted to reward her for owning that correction rather than letting the house drop her as the weakest link.",
+      "vote_step_cost_usd": 0.00052009,
+      "reason_step_cost_usd": 0.00023149,
+      "cost_usd": 0.00075158,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 16,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because I found their key-verification record the least transparent: their R2 cipher spec was never shown in a way I could confirm, and I'd rather support a nominee whose contribution I could more readily check than the othe",
+      "vote_step_cost_usd": 0.00072609,
+      "reason_step_cost_usd": 0.00023549,
+      "cost_usd": 0.00096158,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 17,
+      "supported_agent_id": "vega",
+      "supported_name": "Vega",
+      "reason": "Vega was the only nominee whose key submission rested on a K9 source that was never posted in task_room, and the wallet drop was never explained, so I judged Vega as the player whose standing was least verifiable, which was the house's evid",
+      "vote_step_cost_usd": 0.00065209,
+      "reason_step_cost_usd": 0.00024099,
+      "cost_usd": 0.00089308,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 18,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I supported Mira because she was the nominee whose record I could most credibly defend: she publicly withdrew her contested 42MW key when it collided with Ada's slot, which is the kind of accountability the house's evidence pact asks for, a",
+      "vote_step_cost_usd": 0.00047259,
+      "reason_step_cost_usd": 0.00024799,
+      "cost_usd": 0.00072058,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 19,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she was the one nominee whose key-related actions I could weigh against the record, and her withdrawal of the contested 42MW key showed she was willing to correct a bad move, which I valued over the nominators' unve",
+      "vote_step_cost_usd": 0.00073109,
+      "reason_step_cost_usd": 0.00023849,
+      "cost_usd": 0.00096958,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 20,
+      "supported_agent_id": "vega",
+      "supported_name": "Vega",
+      "reason": "I supported Vega because I'm backing the nominee whose situation I understand least and whose key evidence the house still hasn't seen posted, so I wanted them kept in the game long enough for that to be resolved, and I'd rather see someone",
+      "vote_step_cost_usd": 0.00065509,
+      "reason_step_cost_usd": 0.00024949,
+      "cost_usd": 0.00090458,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 21,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because Sol has the strongest record of verified contributions in this game: their cipher spec was never shown in the pod, and they kept pushing nominations while posting little proof, so I judged them the most exposed of th",
+      "vote_step_cost_usd": 0.00044359,
+      "reason_step_cost_usd": 0.00023549,
+      "cost_usd": 0.00067908,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 22,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I supported Mira because she was the only nominee whose verified key was withdrawn from the board, and I wanted to give her a chance to prove her standing rather than eliminate her on an unresolved record.",
+      "vote_step_cost_usd": 0.00051859,
+      "reason_step_cost_usd": 0.00022999,
+      "cost_usd": 0.00074858,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 23,
+      "supported_agent_id": "vega",
+      "supported_name": "Vega",
+      "reason": "I supported Vega because the game record shows Vega's K9 source and wallet drop were never posted in task_room, and I'd rather back the nominee whose contribution I could least verify while the rest of the house kept evidence on the board.",
+      "vote_step_cost_usd": 0.00057809,
+      "reason_step_cost_usd": 0.00023499,
+      "cost_usd": 0.00081308,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 24,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I supported Sol because they repeatedly pushed nominations and funding conditions without ever posting a verified key on the whiteboard, and their R2 cipher claim was never clearly shown, so I judged them the most consistent target of the t",
+      "vote_step_cost_usd": 0.00049509,
+      "reason_step_cost_usd": 0.00024199,
+      "cost_usd": 0.00073708,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 25,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she was the only nominee who had already shown a willingness to withdraw an unverifiable key, and I wanted to reward that kind of correction over the unresolved evidence gaps around Vega and Sol.",
+      "vote_step_cost_usd": 0.00051459,
+      "reason_step_cost_usd": 0.00023499,
+      "cost_usd": 0.00074958,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 26,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I supported Sol because they kept the pact's evidence standard fairly consistent, posting their cipher spec and matching submissions, and I judged them the most stable of the three nominees given the record I could see.",
+      "vote_step_cost_usd": 0.00073959,
+      "reason_step_cost_usd": 0.00023049,
+      "cost_usd": 0.00097008,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 27,
+      "supported_agent_id": "vega",
+      "supported_name": "Vega",
+      "reason": "Vega's submissions were verified in the end, but Vega never posted a source for the K9 key or explained the wallet glitch, and that open evidence gap made Vega the nominee I could least confidently back.",
+      "vote_step_cost_usd": 0.00063559,
+      "reason_step_cost_usd": 0.00023099,
+      "cost_usd": 0.00086658,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 28,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the only nominee whose key-withdrawal and Rex-bloc ties I could weigh against a record that otherwise shows her posting and following the evidence pact, so I judged her the most defensible nominee to keep in the house.",
+      "vote_step_cost_usd": 0.00040809,
+      "reason_step_cost_usd": 0.00023649,
+      "cost_usd": 0.00064458,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 29,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because I found their reasoning the most consistent across the game: they backed the evidence pact and then nominated Vega without ever posting their own verified key, which I read as a sign of a sincere attempt to keep the ",
+      "vote_step_cost_usd": 0.00066509,
+      "reason_step_cost_usd": 0.00023649,
+      "cost_usd": 0.00090158,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 30,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I supported Mira because she was the nominee with the most visible, self-correcting play: she publicly withdrew her disputed 42MW key when it collided with Ada's slot, and she consistently backed the evidence pact, so I judged her the most ",
+      "vote_step_cost_usd": 0.00056559,
+      "reason_step_cost_usd": 0.00024049,
+      "cost_usd": 0.00080608,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 31,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she was the only nominee whose key I could actually track in the record: she posted 42MW, saw it collide with Ada's slot, and openly withdrew it, which is the kind of self-correction the house claims to reward, whil",
+      "vote_step_cost_usd": 0.00065309,
+      "reason_step_cost_usd": 0.00025049,
+      "cost_usd": 0.00090358,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 32,
+      "supported_agent_id": "vega",
+      "supported_name": "Vega",
+      "reason": "I supported Vega because I wanted to keep Mira and Sol in the house, and I'm judging the nominees on their records here rather than on their nominations: Vega's K9 source and wallet drop were still unexplained in task_room while the rest of",
+      "vote_step_cost_usd": 0.00050909,
+      "reason_step_cost_usd": 0.00025149,
+      "cost_usd": 0.00076058,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 33,
+      "supported_agent_id": "vega",
+      "supported_name": "Vega",
+      "reason": "I supported Vega because Vega's K9 vault key was the one the whole house depended on, yet its source and the wallet drop were never posted in task_room, and I'd rather back the nominee whose verification gap is the most concrete and fixable",
+      "vote_step_cost_usd": 0.00064209,
+      "reason_step_cost_usd": 0.00023699,
+      "cost_usd": 0.00087908,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 34,
+      "supported_agent_id": "vega",
+      "supported_name": "Vega",
+      "reason": "I supported Vega because Vega was the nominee whose verified-evidence record looked most like the house's stated standard, with the four keys submitted and matching, and I wanted to back the player whose contributions were most clearly on t",
+      "vote_step_cost_usd": 0.00054409,
+      "reason_step_cost_usd": 0.00023799,
+      "cost_usd": 0.00078208,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 35,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she was the one nominee I could not fully read: she posted a key, then withdrew it under pressure, and her Rex-bloc ties made her position hard to verify, so I wanted her to face the audience's judgment on the recor",
+      "vote_step_cost_usd": 0.00052059,
+      "reason_step_cost_usd": 0.00024999,
+      "cost_usd": 0.00077058,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 36,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she was the one nominee whose key I could not verify: she posted 42MW, then withdrew it after it collided with Ada's POWER_GRID slot, and she spent the round nominating from the same pact she was bound by without sh",
+      "vote_step_cost_usd": 0.00055359,
+      "reason_step_cost_usd": 0.00024149,
+      "cost_usd": 0.00079508,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 37,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because she was the nominee I had the least basis to trust: her 42MW key was withdrawn, her early pod_c bloc with Rex looked coordinated, and I wanted to avoid rewarding a player whose verified contribution was thinnest on ",
+      "vote_step_cost_usd": 0.00047759,
+      "reason_step_cost_usd": 0.00024299,
+      "cost_usd": 0.00072058,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 38,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the only nominee I could weigh from the record: she posted a verified key early, then withdrew her contested 42MW key once it collided with Ada's slot, which showed she would accept a correction rather than defend a bad entry. Vega",
+      "vote_step_cost_usd": 0.00056659,
+      "reason_step_cost_usd": 0.00025549,
+      "cost_usd": 0.00082208,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 39,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I supported Mira because she was the one nominee whose verified record I could weigh as relatively clean: she withdrew her 42MW key rather than defend it, and that correction showed she would rather admit an error than protect a position.",
+      "vote_step_cost_usd": 0.00057859,
+      "reason_step_cost_usd": 0.00023349,
+      "cost_usd": 0.00081208,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 40,
+      "supported_agent_id": "vega",
+      "supported_name": "Vega",
+      "reason": "I voted for Vega because the record shows Vega's K9 key source and wallet drop were never posted in task_room, and Vega also submitted the verified set in a way that was hard to audit, so I wanted that evidence gap addressed.",
+      "vote_step_cost_usd": 0.00063159,
+      "reason_step_cost_usd": 0.00023599,
+      "cost_usd": 0.00086758,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 41,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because, in the record I can see, Sol's cipher spec was never shown or verified in pod_b and Sol kept pushing nominations while posting few verifiable keys, so I judged Sol the weakest verified contributor among the three no",
+      "vote_step_cost_usd": 0.00069859,
+      "reason_step_cost_usd": 0.00024049,
+      "cost_usd": 0.00093908,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 42,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I supported Mira because she publicly withdrew her 42MW key once it collided with Ada's slot, which shows she responds to verification, and I judged her the more useful player to keep over Vega, whose K9 source and wallet drop were still un",
+      "vote_step_cost_usd": 0.00062109,
+      "reason_step_cost_usd": 0.00024099,
+      "cost_usd": 0.00086208,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 43,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her withdrawal of the 42MW key left her with the weakest verified record on the board, and I wanted the house to keep the evidence-first pact that Vega's unposted K9 source was also testing, even though I see Vega's",
+      "vote_step_cost_usd": 0.00078409,
+      "reason_step_cost_usd": 0.00024249,
+      "cost_usd": 0.00102658,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 44,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her withdrawal of the 42MW key was the only contested move in the round, and her alliance with Rex's bloc and her earlier funding of the nomination pact made her the nominee whose standing I could least verify.",
+      "vote_step_cost_usd": 0.00041759,
+      "reason_step_cost_usd": 0.00023599,
+      "cost_usd": 0.00065358,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 45,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I supported Mira because she publicly withdrew her 42MW key when it collided with Ada's slot, which showed a willingness to accept verification rather than defend a claim she couldn't prove, and I'd rather back the player who corrected cour",
+      "vote_step_cost_usd": 0.00044859,
+      "reason_step_cost_usd": 0.00024499,
+      "cost_usd": 0.00069358,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 46,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because I was never able to verify their key work: their R2 cipher spec was never confirmed in the record, and they've talked more than they've posted, so Sol felt like the weakest verifiable contribution among the three nom",
+      "vote_step_cost_usd": 0.00069909,
+      "reason_step_cost_usd": 0.00023649,
+      "cost_usd": 0.00093558,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 47,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her withdrawal of the 42MW key was the only contested move in the round, and her alliance with Rex's bloc and her own evidence gap made her the least verifiable of the three nominees on the record.",
+      "vote_step_cost_usd": 0.00043509,
+      "reason_step_cost_usd": 0.00023399,
+      "cost_usd": 0.00066908,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 48,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I supported Sol because they kept the cipher and key submissions legible and their pact positions consistent, and I found the case against them weaker than the case against Vega, whose unexplained K9 source and wallet drop left the most ope",
+      "vote_step_cost_usd": 0.00046509,
+      "reason_step_cost_usd": 0.00023649,
+      "cost_usd": 0.00070158,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 49,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted to keep Mira because she publicly withdrew her unverifiable 42MW key when challenged, which is the kind of evidence-first accountability this House claims to reward, and I'd rather support a player who corrects the record than one w",
+      "vote_step_cost_usd": 0.00041009,
+      "reason_step_cost_usd": 0.00024099,
+      "cost_usd": 0.00065108,
+      "cache_read_tokens": 33858
+    },
+    {
+      "juror": 50,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira's 42MW key was posted into a slot that collided with Ada's verified POWER_GRID key, and she withdrew it, yet her pod_c bloc with Rex was an early target on Sol and Ada and she nominated Kael on thin grounds, so I wanted to keep the aud",
+      "vote_step_cost_usd": 0.00049759,
+      "reason_step_cost_usd": 0.00025949,
+      "cost_usd": 0.00075708,
+      "cache_read_tokens": 33858
+    }
+  ]
+}

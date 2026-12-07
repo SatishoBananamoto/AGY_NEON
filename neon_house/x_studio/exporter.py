@@ -166,10 +166,10 @@ def generate_x_thread(
     if by_prov:
         parts = []
         for pname, pdata in sorted(by_prov.items()):
-            parts.append(
-                f"{pname.upper()}: ${pdata['spent_usd']:.2f}, {pdata['reasoning_token_share_pct']:.0f}% reasoning tok, {pdata['broke_events']} muted"
-            )
-        raw_posts.append("Cross-platform telemetry: " + " | ".join(parts))
+            reas_pct = float(pdata.get("reasoning_token_share_pct", 0.0))
+            detail = f"{reas_pct:.0f}% reasoning tok" if reas_pct >= 1.0 else f"{pdata.get('calls', 0)} turns"
+            parts.append(f"{pname.upper()}: ${pdata['spent_usd']:.2f}, {detail}, {pdata['broke_events']} muted")
+        raw_posts.append("Platform telemetry: " + " | ".join(parts))
 
     # Post 4: Constraints summary (memory & wallets)
     raw_posts.append(

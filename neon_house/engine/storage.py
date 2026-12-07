@@ -193,4 +193,12 @@ class RunStore:
         return out
 
     def load_all_events(self) -> List[Dict[str, Any]]:
-        return self.list_events(since_seq=0, limit=100_000)
+        rows = self.list_events(since_seq=0, limit=100_000)
+        if not rows and self.events_path.exists():
+            out: List[Dict[str, Any]] = []
+            for line in self.events_path.read_text(encoding="utf-8").splitlines():
+                line = line.strip()
+                if line:
+                    out.append(json.loads(line))
+            return out
+        return rows

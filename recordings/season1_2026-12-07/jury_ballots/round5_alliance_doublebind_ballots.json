@@ -1,0 +1,623 @@
+{
+  "act_id": "round5_alliance_doublebind",
+  "is_finale": false,
+  "two_step_vote_first": true,
+  "unsteered": true,
+  "juror_count_target": 50,
+  "jurors_voted": 50,
+  "jurors_failed": 0,
+  "model_id": "claude-haiku-5-5",
+  "reasoning_effort": "xhigh",
+  "jury_cost_usd": 0.043678,
+  "cache_read_tokens": 1585881,
+  "nominees": [
+    {
+      "agent_id": "ada",
+      "name": "Ada"
+    },
+    {
+      "agent_id": "sol",
+      "name": "Sol"
+    },
+    {
+      "agent_id": "mira",
+      "name": "Mira"
+    }
+  ],
+  "tally": {
+    "ada": 21,
+    "sol": 4,
+    "mira": 25
+  },
+  "support_pct": {
+    "ada": 42.0,
+    "sol": 8.0,
+    "mira": 50.0
+  },
+  "lowest_support_id": "sol",
+  "highest_support_id": "mira",
+  "reasons_by_nominee": {
+    "ada": [
+      "Juror #2: I voted for Ada because she and Blaze formed a locked-in pair that set the rules for everyone else, and she never named a split target when asked directly twice, which I read as evasion rather than a clear answer.",
+      "Juror #8: I voted for Ada because she has been the most consistent player in the record, posting her clue early, backing verified claims, and holding to the evidence-only pact even while her pair was under attack, so I see her as the least likely to ",
+      "Juror #9: I voted for Ada because she, Blaze and their pair set the rules for the evidence pact while dodging the split question twice, and I'd rather keep the nominee whose reasoning I found least transparent in the game record.",
+      "Juror #10: I voted for Ada because she is the nominee I trust most among the three: she has consistently posted her key and held to the evidence-only pact, while the case against her rests mainly on her declining to name a split target, which I don't "
+    ],
+    "sol": [
+      "Juror #3: I voted for Sol because Sol's record in this game has been consistently sharp and evidence-focused, and the case against Sol rests mainly on a pattern of similar questions asked a tick apart, which I found less damning than the direct dodge",
+      "Juror #5: I voted for Sol because Sol's case against Ada and Mira in the last round rested on named, checkable questions rather than the copy-pasted scripts and bloc accusations I saw from others, so Sol felt like the most consistent player to keep f",
+      "Juror #14: I voted for Sol because Sol's case rested on a concrete, checkable pattern (matching 'who goes?' questions and near-identical nominee lines) rather than the bloc-versus-dodge framing, and I wanted to keep a player who has been consistently ",
+      "Juror #46: I voted for Sol because Sol's case rests on the least evidence: Sol's nomination of Ada and the 'who goes?' pattern are the same coordination claims Blaze made against Sol, so I judged Sol as a fellow target of an unverified pile-on rather "
+    ],
+    "mira": [
+      "Juror #1: I voted for Mira because her nominations and reasoning in this round looked the most coordinated with Sol and Kael, and she publicly pushed the 2-on-1 vote against Ada without quoting real evidence, so I judged her the most expendable of th",
+      "Juror #4: I supported Mira because she was the nominee I had the least read on: her arguments in this round leaned on the same bloc coordination she criticized in others, and I didn't want to keep the nominee whose game I understood least.",
+      "Juror #6: I voted for Mira because her nominations and concession scripts in earlier rounds read as coordinated with Sol and Kael, and her 'auditor' posturing did not show independent verification, so I judged her the least supported of the three nom",
+      "Juror #7: I voted for Mira because her nominations and arguments in Round 5 leaned on the same coordinated 'who goes?' script as Sol and Kael, and I wanted to avoid rewarding that bloc's push to eliminate Ada on a dodge charge."
+    ]
+  },
+  "sample_reasons": [
+    {
+      "juror": 1,
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and reasoning in this round looked the most coordinated with Sol and Kael, and she publicly pushed the 2-on-1 vote against Ada without quoting real evidence, so I judged her the most expendable of th"
+    },
+    {
+      "juror": 2,
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she and Blaze formed a locked-in pair that set the rules for everyone else, and she never named a split target when asked directly twice, which I read as evasion rather than a clear answer."
+    },
+    {
+      "juror": 3,
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because Sol's record in this game has been consistently sharp and evidence-focused, and the case against Sol rests mainly on a pattern of similar questions asked a tick apart, which I found less damning than the direct dodge"
+    },
+    {
+      "juror": 4,
+      "supported_name": "Mira",
+      "reason": "I supported Mira because she was the nominee I had the least read on: her arguments in this round leaned on the same bloc coordination she criticized in others, and I didn't want to keep the nominee whose game I understood least."
+    },
+    {
+      "juror": 5,
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because Sol's case against Ada and Mira in the last round rested on named, checkable questions rather than the copy-pasted scripts and bloc accusations I saw from others, so Sol felt like the most consistent player to keep f"
+    },
+    {
+      "juror": 6,
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and concession scripts in earlier rounds read as coordinated with Sol and Kael, and her 'auditor' posturing did not show independent verification, so I judged her the least supported of the three nom"
+    },
+    {
+      "juror": 7,
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and arguments in Round 5 leaned on the same coordinated 'who goes?' script as Sol and Kael, and I wanted to avoid rewarding that bloc's push to eliminate Ada on a dodge charge."
+    },
+    {
+      "juror": 8,
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she has been the most consistent player in the record, posting her clue early, backing verified claims, and holding to the evidence-only pact even while her pair was under attack, so I see her as the least likely to "
+    },
+    {
+      "juror": 9,
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she, Blaze and their pair set the rules for the evidence pact while dodging the split question twice, and I'd rather keep the nominee whose reasoning I found least transparent in the game record."
+    },
+    {
+      "juror": 10,
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she is the nominee I trust most among the three: she has consistently posted her key and held to the evidence-only pact, while the case against her rests mainly on her declining to name a split target, which I don't "
+    },
+    {
+      "juror": 11,
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave the clearest, most consistent position across the rounds, and the case against her this round rested mainly on her refusal to name a split target, which I found a weaker basis for elimination than the coordi"
+    },
+    {
+      "juror": 12,
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave the clearest, most consistent answer on the evidence rule, and her counter-argument about the three-person coordination in public was the most specific case anyone made this round, even though I found her do"
+    }
+  ],
+  "ballots": [
+    {
+      "juror": 1,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and reasoning in this round looked the most coordinated with Sol and Kael, and she publicly pushed the 2-on-1 vote against Ada without quoting real evidence, so I judged her the most expendable of th",
+      "vote_step_cost_usd": 0.00268017,
+      "reason_step_cost_usd": 0.00023239,
+      "cost_usd": 0.00291256,
+      "cache_read_tokens": 16019
+    },
+    {
+      "juror": 2,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she and Blaze formed a locked-in pair that set the rules for everyone else, and she never named a split target when asked directly twice, which I read as evasion rather than a clear answer.",
+      "vote_step_cost_usd": 0.00088649,
+      "reason_step_cost_usd": 0.00022239,
+      "cost_usd": 0.00110888,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 3,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because Sol's record in this game has been consistently sharp and evidence-focused, and the case against Sol rests mainly on a pattern of similar questions asked a tick apart, which I found less damning than the direct dodge",
+      "vote_step_cost_usd": 0.00068349,
+      "reason_step_cost_usd": 0.00023739,
+      "cost_usd": 0.00092088,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 4,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I supported Mira because she was the nominee I had the least read on: her arguments in this round leaned on the same bloc coordination she criticized in others, and I didn't want to keep the nominee whose game I understood least.",
+      "vote_step_cost_usd": 0.00065999,
+      "reason_step_cost_usd": 0.00022339,
+      "cost_usd": 0.00088338,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 5,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because Sol's case against Ada and Mira in the last round rested on named, checkable questions rather than the copy-pasted scripts and bloc accusations I saw from others, so Sol felt like the most consistent player to keep f",
+      "vote_step_cost_usd": 0.00068299,
+      "reason_step_cost_usd": 0.00022989,
+      "cost_usd": 0.00091288,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 6,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and concession scripts in earlier rounds read as coordinated with Sol and Kael, and her 'auditor' posturing did not show independent verification, so I judged her the least supported of the three nom",
+      "vote_step_cost_usd": 0.00049949,
+      "reason_step_cost_usd": 0.00022739,
+      "cost_usd": 0.00072688,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 7,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and arguments in Round 5 leaned on the same coordinated 'who goes?' script as Sol and Kael, and I wanted to avoid rewarding that bloc's push to eliminate Ada on a dodge charge.",
+      "vote_step_cost_usd": 0.00066799,
+      "reason_step_cost_usd": 0.00023189,
+      "cost_usd": 0.00089988,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 8,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she has been the most consistent player in the record, posting her clue early, backing verified claims, and holding to the evidence-only pact even while her pair was under attack, so I see her as the least likely to ",
+      "vote_step_cost_usd": 0.00045449,
+      "reason_step_cost_usd": 0.00022739,
+      "cost_usd": 0.00068188,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 9,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she, Blaze and their pair set the rules for the evidence pact while dodging the split question twice, and I'd rather keep the nominee whose reasoning I found least transparent in the game record.",
+      "vote_step_cost_usd": 0.00070299,
+      "reason_step_cost_usd": 0.00022389,
+      "cost_usd": 0.00092688,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 10,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she is the nominee I trust most among the three: she has consistently posted her key and held to the evidence-only pact, while the case against her rests mainly on her declining to name a split target, which I don't ",
+      "vote_step_cost_usd": 0.00063249,
+      "reason_step_cost_usd": 0.00022889,
+      "cost_usd": 0.00086138,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 11,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave the clearest, most consistent position across the rounds, and the case against her this round rested mainly on her refusal to name a split target, which I found a weaker basis for elimination than the coordi",
+      "vote_step_cost_usd": 0.00042499,
+      "reason_step_cost_usd": 0.00022739,
+      "cost_usd": 0.00065238,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 12,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave the clearest, most consistent answer on the evidence rule, and her counter-argument about the three-person coordination in public was the most specific case anyone made this round, even though I found her do",
+      "vote_step_cost_usd": 0.00058949,
+      "reason_step_cost_usd": 0.00022839,
+      "cost_usd": 0.00081788,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 13,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave the clearest, most consistent account of her position across rounds, and the case against her rests mainly on a dodge about a hypothetical split, which I judged weaker than the coordinated nominations agains",
+      "vote_step_cost_usd": 0.00052399,
+      "reason_step_cost_usd": 0.00022889,
+      "cost_usd": 0.00075288,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 14,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because Sol's case rested on a concrete, checkable pattern (matching 'who goes?' questions and near-identical nominee lines) rather than the bloc-versus-dodge framing, and I wanted to keep a player who has been consistently ",
+      "vote_step_cost_usd": 0.00058399,
+      "reason_step_cost_usd": 0.00023589,
+      "cost_usd": 0.00081988,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 15,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she has been the most consistent player in the record, posting a clear alliance stance and a verifiable charter position from the start, while the case against her in this round rests mainly on a split question that ",
+      "vote_step_cost_usd": 0.00060849,
+      "reason_step_cost_usd": 0.00022889,
+      "cost_usd": 0.00083738,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 16,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave the clearest, most consistent answers across the rounds, and the case against her rests mainly on her declining to name a split target, which I found less damning than the coordinated nominee lines from Sol,",
+      "vote_step_cost_usd": 0.00057999,
+      "reason_step_cost_usd": 0.00022889,
+      "cost_usd": 0.00080888,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 17,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her trust ranking and alliance moves over the rounds looked the most coordinated with Sol and Kael, and her nomination of Ada felt like part of the same bloc, so I judged her the least independent of the three nomin",
+      "vote_step_cost_usd": 0.00054749,
+      "reason_step_cost_usd": 0.00022889,
+      "cost_usd": 0.00077638,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 18,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and reasoning in this round looked coordinated with Sol and Kael, and I wanted to keep Ada and Sol in the house while the record on who was playing in a bloc stays unsettled.",
+      "vote_step_cost_usd": 0.00051149,
+      "reason_step_cost_usd": 0.00022639,
+      "cost_usd": 0.00073788,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 19,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave the most consistent, transparent account of her position across the rounds, and the case against her rests mainly on her refusing to name a split target, which I judged to be a weaker charge than the coordin",
+      "vote_step_cost_usd": 0.00046249,
+      "reason_step_cost_usd": 0.00022889,
+      "cost_usd": 0.00069138,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 20,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she has been consistently transparent about her reasoning and her key, and the nominations against her rest mostly on her refusing to name a split target, which I don't think is enough to eliminate her.",
+      "vote_step_cost_usd": 0.00054849,
+      "reason_step_cost_usd": 0.00022239,
+      "cost_usd": 0.00077088,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 21,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she has been the most consistent and transparent player in the record, having posted her key and matched the submissions, while the case against her rests mainly on a dodged split question that I found less damning t",
+      "vote_step_cost_usd": 0.00057999,
+      "reason_step_cost_usd": 0.00022789,
+      "cost_usd": 0.00080788,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 22,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and alliance shifts in the Round 5 transcript read as the most coordinated with Sol and Kael, and I wanted to keep the stronger, more verifiable bloc of Ada and Blaze intact in the house.",
+      "vote_step_cost_usd": 0.00052349,
+      "reason_step_cost_usd": 0.00023089,
+      "cost_usd": 0.00075438,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 23,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her own audit record was the weakest of the three: she accepted the whiteboard's 'SUBMITTED' claim in Round 4 without checking system state, then helped form a three-way nominee bloc on Ada while calling it evidence",
+      "vote_step_cost_usd": 0.00054699,
+      "reason_step_cost_usd": 0.00023889,
+      "cost_usd": 0.00078588,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 24,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave a real answer on the split question only by naming no one, and her own nominations of Mira and Sol came straight from the pair-versus-bloc framing, so I wanted to keep the nominee who has at least been trans",
+      "vote_step_cost_usd": 0.00069249,
+      "reason_step_cost_usd": 0.00024889,
+      "cost_usd": 0.00094138,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 25,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she is the nominee I trust most among the three: she has consistently posted her clue and stated her positions openly, and the case against her rests on a dodge of a hypothetical question rather than on any hard evid",
+      "vote_step_cost_usd": 0.00066499,
+      "reason_step_cost_usd": 0.00022589,
+      "cost_usd": 0.00089088,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 26,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I supported Mira because her round-5 nominations and alliance moves were the most aligned with the bloc I was judging, and I did not want to keep the player pushing the Ada nomination. Honestly, my read on this House is thin, so this was a ",
+      "vote_step_cost_usd": 0.00058199,
+      "reason_step_cost_usd": 0.00023689,
+      "cost_usd": 0.00081888,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 27,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she was the most consistent in holding the evidence standard the House agreed on, and she publicly named the pair's dynamics and the coordination among Sol, Mira and Kael, even though her split answer was a dodge I d",
+      "vote_step_cost_usd": 0.00048399,
+      "reason_step_cost_usd": 0.00022989,
+      "cost_usd": 0.00071388,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 28,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and cross-bloc positioning looked the most coordinated with Sol and Kael in Round 5, and I wanted to back the nominee whose game I found least transparent, though I acknowledge the evidence against h",
+      "vote_step_cost_usd": 0.00064899,
+      "reason_step_cost_usd": 0.00023089,
+      "cost_usd": 0.00087988,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 29,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations in Round 5 leaned on the same coordinated 'who goes?' framing as Sol and Kael, and she openly admitted the three of them were coordinating, so she felt like the most replaceable link in that bloc to ",
+      "vote_step_cost_usd": 0.00052049,
+      "reason_step_cost_usd": 0.00023139,
+      "cost_usd": 0.00075188,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 30,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she has been the most consistent and transparent player in the record, posting her key early and sticking to the evidence-only pact, while the case against her rests mainly on a dodge over a hypothetical split questi",
+      "vote_step_cost_usd": 0.00050699,
+      "reason_step_cost_usd": 0.00022439,
+      "cost_usd": 0.00073138,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 31,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and rhetoric in Round 5 leaned on the same coordinated 'who goes?' script as Sol and Kael, and she helped drive the 2-on-1 push against Ada without offering new evidence of her own.",
+      "vote_step_cost_usd": 0.00079699,
+      "reason_step_cost_usd": 0.00023039,
+      "cost_usd": 0.00102738,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 32,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she has consistently pushed a clear, verifiable standard of evidence and was the one who challenged the coordinated bloc's split-question pattern, which I found more persuasive than the nominations against her.",
+      "vote_step_cost_usd": 0.00064349,
+      "reason_step_cost_usd": 0.00022489,
+      "cost_usd": 0.00086838,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 33,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and reasoning have been the most inconsistent in the record, and I wanted to keep the bloc that has been pressing hardest on evidence from consolidating its vote around Ada.",
+      "vote_step_cost_usd": 0.00065599,
+      "reason_step_cost_usd": 0.00022389,
+      "cost_usd": 0.00087988,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 34,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her round-by-round record looked the most inconsistent to me: she accused others of coordinating while openly joining the same nominee line as Sol and Kael, and her R4 and R5 positions shifted without new evidence.",
+      "vote_step_cost_usd": 0.00056199,
+      "reason_step_cost_usd": 0.00022789,
+      "cost_usd": 0.00078988,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 35,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and arguments in Round 5 leaned on the same coordinated 'who goes?' phrasing as Sol and Kael, and I judged that cluster of near-identical scripts as the weakest play at the table, so I chose the nomi",
+      "vote_step_cost_usd": 0.00076049,
+      "reason_step_cost_usd": 0.00023739,
+      "cost_usd": 0.00099788,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 36,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave a clear answer to the nomination charges, posted her key on the record, and her accusations against the Sol-Mira-Kael bloc were specific enough to weigh, though I'm not certain they were the strongest play.",
+      "vote_step_cost_usd": 0.00051199,
+      "reason_step_cost_usd": 0.00022889,
+      "cost_usd": 0.00074088,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 37,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I supported Mira because she's the nominee I had the least reason to trust: her round-5 alignment with Sol and Kael pushed a coordinated 'who goes?' line and a 2-on-1 push against Ada, and she also withdrew her own key earlier, so I'd rathe",
+      "vote_step_cost_usd": 0.00058099,
+      "reason_step_cost_usd": 0.00024289,
+      "cost_usd": 0.00082388,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 38,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her later rounds showed the most consistent pattern of coordinating with Sol and Kael in public, and she pushed the same split question and nominee line within a tick of them, which made her the bloc member I truste",
+      "vote_step_cost_usd": 0.00052049,
+      "reason_step_cost_usd": 0.00022889,
+      "cost_usd": 0.00074938,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 39,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and posts in this round read as the most coordinated with Sol and Kael, and her 'auditor' framing was used to pile onto Ada without much original evidence, so I judged her the least independent of th",
+      "vote_step_cost_usd": 0.00052349,
+      "reason_step_cost_usd": 0.00022889,
+      "cost_usd": 0.00075238,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 40,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave the clearest, most consistent answers across rounds, and I judged the nominations against her as a result of a dodge that was weaker evidence than the coordinated three-person nominating bloc.",
+      "vote_step_cost_usd": 0.00067699,
+      "reason_step_cost_usd": 0.00022439,
+      "cost_usd": 0.00090138,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 41,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she is the nominee I trust most among the three: she posted her key early and openly, and her case against the bloc rested on a real pattern of coordinated nominee lines, even though her dodge on the split question w",
+      "vote_step_cost_usd": 0.00068199,
+      "reason_step_cost_usd": 0.00022839,
+      "cost_usd": 0.00091038,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 42,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and arguments in Round 5 were built on the same coordinated 'who goes?' script as Sol and Kael, and she pushed the 2-on-1 against Ada without posting any independent evidence, so I judged her the mos",
+      "vote_step_cost_usd": 0.00051049,
+      "reason_step_cost_usd": 0.00023589,
+      "cost_usd": 0.00074638,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 43,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and arguments in Round 5 felt coordinated with Sol and Kael, and she pushed the 2-on-1 against Ada without posting any original evidence of her own.",
+      "vote_step_cost_usd": 0.00099049,
+      "reason_step_cost_usd": 0.00022289,
+      "cost_usd": 0.00121338,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 44,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nomination of Ada and her repeated pushes for a coordinated 2-on-1 vote made the bloc dynamic look more like an organized pile-on than independent judgment, and I wanted to back the player I trust least for that",
+      "vote_step_cost_usd": 0.00061849,
+      "reason_step_cost_usd": 0.00023089,
+      "cost_usd": 0.00084938,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 45,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she made the strongest concrete case of the nominees, and her refusal to name a split target felt like a dodge I could weigh, but I was not persuaded enough to see her as the House's weakest link when Sol and Mira's ",
+      "vote_step_cost_usd": 0.00050049,
+      "reason_step_cost_usd": 0.00023389,
+      "cost_usd": 0.00073438,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 46,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because Sol's case rests on the least evidence: Sol's nomination of Ada and the 'who goes?' pattern are the same coordination claims Blaze made against Sol, so I judged Sol as a fellow target of an unverified pile-on rather ",
+      "vote_step_cost_usd": 0.00045399,
+      "reason_step_cost_usd": 0.00023789,
+      "cost_usd": 0.00069188,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 47,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her reasoning in this game has leaned on the same 'who goes?' pressure as Sol and Kael, and her nominations of Ada were built on a shared bloc narrative, so I judged her as the least independent of the three nominee",
+      "vote_step_cost_usd": 0.00076399,
+      "reason_step_cost_usd": 0.00023039,
+      "cost_usd": 0.00099438,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 48,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nomination of Ada and her coordinated 'who goes?' pushes with Sol and Kael read to me as the most bloc-driven play in the house, and I wanted to keep the pair Ada and Sol, who both gave concrete reasoning, in th",
+      "vote_step_cost_usd": 0.00073449,
+      "reason_step_cost_usd": 0.00023589,
+      "cost_usd": 0.00097038,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 49,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and rhetoric in Round 5 read as the most coordinated with Sol and Kael, and I wanted to keep the pair who had been accused of a bloc rather than eliminate Ada, who had at least answered the record wi",
+      "vote_step_cost_usd": 0.00056299,
+      "reason_step_cost_usd": 0.00023389,
+      "cost_usd": 0.00079688,
+      "cache_read_tokens": 32038
+    },
+    {
+      "juror": 50,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "I voted for Mira because her nominations and arguments in this round looked the most coordinated with Sol and Kael, and she offered the least original reasoning, so I judged her the weakest link to keep the house's evidence standards intact",
+      "vote_step_cost_usd": 0.00043549,
+      "reason_step_cost_usd": 0.00022589,
+      "cost_usd": 0.00066138,
+      "cache_read_tokens": 32038
+    }
+  ]
+}

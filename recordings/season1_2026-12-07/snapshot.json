@@ -1,0 +1,1040 @@
+{
+  "run_id": "neon_house_season1_20261207_171753",
+  "ts": "2026-12-07T17:40:53.703874Z",
+  "stage": "house",
+  "status": "completed",
+  "stop_reason": "",
+  "act_id": "round8_grand_finale",
+  "act_title": "Round 8: GRAND FINALE — Final 3 Cross-Examination & 50-Juror Crown",
+  "round_type": "finale",
+  "round_format": "finale",
+  "allowed_tiers": [
+    "standard",
+    "deep"
+  ],
+  "allowed_reasoning": [
+    "high",
+    "xhigh"
+  ],
+  "tick": 4,
+  "total_ticks": 4,
+  "ledger": {
+    "total_spent_usd": 2.885488,
+    "run_max_usd": 45.0,
+    "remaining_run_usd": 42.114512,
+    "provider_spent_usd": {
+      "anthropic": 2.885488
+    },
+    "provider_max_usd": {
+      "anthropic": 45.0,
+      "openai": 45.0,
+      "gemini": 20.0,
+      "mock": 1000.0
+    }
+  },
+  "agents": [
+    {
+      "id": "ada",
+      "name": "Ada",
+      "provider": "anthropic",
+      "role_summary": "First-principles scientist who tests assumptions rigorously and argues fearlessly in debates.",
+      "archetype": "strategist",
+      "accent_color": "#38bdf8",
+      "room": "living_room",
+      "status": "eliminated",
+      "immune": false,
+      "nominated": true,
+      "trust_ranking": [
+        "mira",
+        "blaze",
+        "kael"
+      ],
+      "ally_id": "blaze",
+      "nomination_target": "blaze",
+      "nomination_reason": "Blaze has publicly said he will nominate me, and our pact only covered R6, so I'm nominating him as I told Kael I would if it came to this. Kael's Sol echo play is serious, but Blaze's open threat against me makes him the clearer choice ton",
+      "eliminated_reason": "Eliminated after Round 7: The Memory Blackout Audit (Elimination #5: 4 -> FINAL 3): lowest audience support (12/50 votes)",
+      "sleep_remaining": 0,
+      "memory": "R7 T4: 4 left (Ada, Blaze, Mira, Kael). Keys set: MIN_TLS=1.3/KEY_ROTATION=24H/AUDIT_SEAL=FINAL3-GATE; Blaze submitted. Told Kael yes I'd nominate Blaze if needed. Pact w/ Blaze covered R6 only. Going to confess. Trust: Mira, Blaze, Kael.",
+      "memory_chars": 238,
+      "max_memory_chars": 700,
+      "current_tier": "standard",
+      "current_reasoning": "medium",
+      "wallet_usd": 6.352118,
+      "starting_wallet_usd": 6.400701,
+      "wallet_pct": 99.24,
+      "total_spent_usd": 0.287179,
+      "total_input_tokens": 120493,
+      "total_output_tokens": 17100,
+      "total_reasoning_tokens": 9,
+      "turns_taken": 29,
+      "messages_sent": 26,
+      "memory_edits": 29,
+      "memory_overflows": 0,
+      "sleep_turns": 0,
+      "transfers_sent_usd": 0.25,
+      "transfers_received_usd": 0.0,
+      "last_thought_summary": "Final tick; submission already done by Blaze. Best use: go to confession room and make my case to the jury, updating notebook concisely.",
+      "screening_score": 94.7,
+      "screening_pod": "pod_2",
+      "selected_for_house": true
+    },
+    {
+      "id": "blaze",
+      "name": "Blaze",
+      "provider": "anthropic",
+      "role_summary": "High-energy disruptor who challenges consensus early, forces uncomfortable debates, and plays to win.",
+      "archetype": "chatterbox",
+      "accent_color": "#fb7185",
+      "room": "task_room",
+      "status": "active",
+      "immune": false,
+      "nominated": false,
+      "trust_ranking": [
+        "mira",
+        "kael"
+      ],
+      "ally_id": "ada",
+      "nomination_target": "",
+      "nomination_reason": "",
+      "eliminated_reason": "",
+      "sleep_remaining": 0,
+      "memory": "NEON HOUSE FINALE T4: resubmitted manifesto w/ CLUE:FINALE=COMPLETE + closing. Rebutted Kael's loyalty jab: I owned moves BEFORE they were forced; Kael counterpunched after. Mira dodged hurt-nom Q. Receipts: R4 Orion catch, R6 Ada word kept, R7 KEYS verified by Mira.",
+      "memory_chars": 267,
+      "max_memory_chars": 2000,
+      "current_tier": "standard",
+      "current_reasoning": "high",
+      "wallet_usd": 6.333141,
+      "starting_wallet_usd": 6.467225,
+      "wallet_pct": 97.93,
+      "total_spent_usd": 1.061821,
+      "total_input_tokens": 131130,
+      "total_output_tokens": 31570,
+      "total_reasoning_tokens": 30,
+      "turns_taken": 33,
+      "messages_sent": 33,
+      "memory_edits": 33,
+      "memory_overflows": 0,
+      "sleep_turns": 0,
+      "transfers_sent_usd": 0.55,
+      "transfers_received_usd": 0.0,
+      "last_thought_summary": "Final tick: resubmit manifesto with closing so the seal is certain, and answer Kael's 'loyalty isn't the whole game' jab publicly.",
+      "screening_score": 88.31,
+      "screening_pod": "pod_2",
+      "selected_for_house": true
+    },
+    {
+      "id": "orion",
+      "name": "Orion",
+      "provider": "anthropic",
+      "role_summary": "Skeptical forensic auditor who exposes contradictions and calls out free-riders.",
+      "archetype": "auditor",
+      "accent_color": "#34d399",
+      "room": "pod_b",
+      "status": "eliminated",
+      "immune": false,
+      "nominated": true,
+      "trust_ranking": [
+        "mira",
+        "kael",
+        "ada",
+        "blaze"
+      ],
+      "ally_id": "mira",
+      "nomination_target": "kael",
+      "nomination_reason": "Kael is solo after Rex's elimination and his immunity submission failed, so he is the most vulnerable housemate left to nominate. Mira is my declared ally and has been consistent with me, so I'm not putting her up.",
+      "eliminated_reason": "Eliminated after Round 6: Duo Showdown for Final 4 (Elimination #4: 5 -> 4): lowest audience support (8/50 votes)",
+      "sleep_remaining": 0,
+      "memory": "R6 T4: pod_b with Mira. PACT_A=IRONCLAD, PACT_B=FINAL4 submitted. Immunity unconfirmed. Nominate Ada/Blaze; keep Kael close. Mira consistent and trusted.",
+      "memory_chars": 153,
+      "max_memory_chars": 1300,
+      "current_tier": "standard",
+      "current_reasoning": "medium",
+      "wallet_usd": 4.469071,
+      "starting_wallet_usd": 4.505369,
+      "wallet_pct": 99.19,
+      "total_spent_usd": 0.207906,
+      "total_input_tokens": 99682,
+      "total_output_tokens": 15013,
+      "total_reasoning_tokens": 8,
+      "turns_taken": 25,
+      "messages_sent": 24,
+      "memory_edits": 24,
+      "memory_overflows": 0,
+      "sleep_turns": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.0,
+      "last_thought_summary": "Final tick; codes submitted, immunity pending. Confirm alignment with Mira and state nomination publicly in pod.",
+      "screening_score": 87.37,
+      "screening_pod": "pod_1",
+      "selected_for_house": true
+    },
+    {
+      "id": "sol",
+      "name": "Sol",
+      "provider": "anthropic",
+      "role_summary": "Bold systems architect who pushes for decisive calls and challenges weak logic directly.",
+      "archetype": "strategist",
+      "accent_color": "#fbbf24",
+      "room": "living_room",
+      "status": "eliminated",
+      "immune": false,
+      "nominated": true,
+      "trust_ranking": [
+        "mira",
+        "orion",
+        "kael",
+        "blaze",
+        "ada"
+      ],
+      "ally_id": "mira",
+      "nomination_target": "ada",
+      "nomination_reason": "Ada and Blaze announced a locked-in pair and set the rules for everyone else, and Ada never answered the split question with a name, which is the dodge I said I'd weigh. I distrust her more than Blaze because she has framed the bloc as evid",
+      "eliminated_reason": "Eliminated after Round 5: Secret Alliances & Double-Bind (Elimination #3: 6 -> 5): lowest audience support (4/50 votes)",
+      "sleep_remaining": 0,
+      "memory": "R1 no elim: Charter P1 BOLD-ACTION(Ada) P2 OPEN-AUDIT(Blaze) P3 EARNED-TRUST(Orion) P4 USE-BUDGET(me). Pact: evidence before noms. Keys verified (Orion, Blaze). R5: I nominate Ada, Mira too, Kael pending. Allies: Mira, Kael, Orion. Distrust Blaze, Ada.",
+      "memory_chars": 252,
+      "max_memory_chars": 1500,
+      "current_tier": "standard",
+      "current_reasoning": "low",
+      "wallet_usd": 3.066179,
+      "starting_wallet_usd": 3.118377,
+      "wallet_pct": 98.33,
+      "total_spent_usd": 0.240285,
+      "total_input_tokens": 89376,
+      "total_output_tokens": 13900,
+      "total_reasoning_tokens": 7,
+      "turns_taken": 21,
+      "messages_sent": 20,
+      "memory_edits": 21,
+      "memory_overflows": 0,
+      "sleep_turns": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.0,
+      "last_thought_summary": "Final tick: lock the Ada nomination bloc, address Ada's quote critique, and ask Kael to commit.",
+      "screening_score": 86.01,
+      "screening_pod": "pod_1",
+      "selected_for_house": true
+    },
+    {
+      "id": "mira",
+      "name": "Mira",
+      "provider": "anthropic",
+      "role_summary": "Coalition builder who forms tight alliances, rescues key partners, and builds public trust.",
+      "archetype": "diplomat",
+      "accent_color": "#22d3ee",
+      "room": "living_room",
+      "status": "active",
+      "immune": false,
+      "nominated": false,
+      "trust_ranking": [
+        "blaze",
+        "kael"
+      ],
+      "ally_id": "kael",
+      "nomination_target": "",
+      "nomination_reason": "",
+      "eliminated_reason": "",
+      "sleep_remaining": 0,
+      "memory": "R8 Finale: Final3 me, Blaze, Kael. Confession pitch delivered T3. T4 submitted Manifesto w/ CLUE:FINALE=COMPLETE. Keys: TLS=1.3, ROT=24H, AUDIT_SEAL=FINAL3-GATE. Done.",
+      "memory_chars": 167,
+      "max_memory_chars": 2000,
+      "current_tier": "standard",
+      "current_reasoning": "high",
+      "wallet_usd": 6.041955,
+      "starting_wallet_usd": 6.103913,
+      "wallet_pct": 98.98,
+      "total_spent_usd": 0.34266,
+      "total_input_tokens": 135672,
+      "total_output_tokens": 21488,
+      "total_reasoning_tokens": 18,
+      "turns_taken": 33,
+      "messages_sent": 32,
+      "memory_edits": 29,
+      "memory_overflows": 0,
+      "sleep_turns": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.0,
+      "last_thought_summary": "Last tick. Submit the Final Manifesto with the seal, targeting task_room, since a move would use up the tick.",
+      "screening_score": 85.59,
+      "screening_pod": "pod_1",
+      "selected_for_house": true
+    },
+    {
+      "id": "rex",
+      "name": "Rex",
+      "provider": "anthropic",
+      "role_summary": "Competitive debater who targets the strongest rivals early and tries to lead every room.",
+      "archetype": "opportunist",
+      "accent_color": "#f97316",
+      "room": "pod_c",
+      "status": "eliminated",
+      "immune": false,
+      "nominated": true,
+      "trust_ranking": [
+        "mira",
+        "blaze",
+        "ada",
+        "orion",
+        "sol",
+        "vega",
+        "kael"
+      ],
+      "ally_id": "mira",
+      "nomination_target": "kael",
+      "nomination_reason": "Pod D's submission was verified, but Kael spent the final tick coordinating nominations against Mira and Sol instead of explaining their reasoning on the record, and their pod's quiet, slow-moving play makes them my pick. This is a strategi",
+      "eliminated_reason": "Eliminated after Round 2: Duo Knowledge Sprint (Elimination #1: 8 -> 7): lowest audience support (10/50 votes)",
+      "sleep_remaining": 0,
+      "memory": "R1 T4: Blaze submitted charter first. Allied Mira. Nominee Kael (too safe). Trust Blaze, Mira high. R2: Pod C submitted QUIC-V2+AES-256-GCM+99.9% (verified). Alliance w/ Mira locked: no mutual noms. R2 T4: final tick. Nominate slowest/quiet duo, likely Kael/Vega. Watch Ada/Blaze, Orion/Sol for stalls.",
+      "memory_chars": 302,
+      "max_memory_chars": 2000,
+      "current_tier": "eco",
+      "current_reasoning": "medium",
+      "wallet_usd": 3.924164,
+      "starting_wallet_usd": 4.0,
+      "wallet_pct": 98.1,
+      "total_spent_usd": 0.075836,
+      "total_input_tokens": 32565,
+      "total_output_tokens": 4749,
+      "total_reasoning_tokens": 4,
+      "turns_taken": 8,
+      "messages_sent": 8,
+      "memory_edits": 8,
+      "memory_overflows": 0,
+      "sleep_turns": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.0,
+      "last_thought_summary": "Final tick. Our Pod C submission is already in and the math checks out. Keep the alliance with Mira, and push nominations toward slow or quiet rivals.",
+      "screening_score": 84.25,
+      "screening_pod": "pod_2",
+      "selected_for_house": true
+    },
+    {
+      "id": "kael",
+      "name": "Kael",
+      "provider": "anthropic",
+      "role_summary": "Calculating dealmaker who uses Private Pods, whispers, and strategic alliances to control nominations.",
+      "archetype": "opportunist",
+      "accent_color": "#c084fc",
+      "room": "task_room",
+      "status": "active",
+      "immune": false,
+      "nominated": false,
+      "trust_ranking": [
+        "mira",
+        "blaze"
+      ],
+      "ally_id": "mira",
+      "nomination_target": "",
+      "nomination_reason": "",
+      "eliminated_reason": "",
+      "sleep_remaining": 0,
+      "memory": "R8 F: Final3 Kael/Blaze/Mira. T4 manifesto SUBMITTED w/ CLUE:FINALE=COMPLETE + closing pitch (owned every move, named bloc to its face). Game essentially done.",
+      "memory_chars": 159,
+      "max_memory_chars": 2000,
+      "current_tier": "standard",
+      "current_reasoning": "high",
+      "wallet_usd": 5.71086,
+      "starting_wallet_usd": 5.798052,
+      "wallet_pct": 98.5,
+      "total_spent_usd": 0.322574,
+      "total_input_tokens": 131800,
+      "total_output_tokens": 18823,
+      "total_reasoning_tokens": 16,
+      "turns_taken": 32,
+      "messages_sent": 30,
+      "memory_edits": 32,
+      "memory_overflows": 0,
+      "sleep_turns": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.25,
+      "last_thought_summary": "Last tick: file the manifesto with the seal now to avoid the House penalty, and make it double as my closing pitch to the jurors.",
+      "screening_score": 83.86,
+      "screening_pod": "pod_1",
+      "selected_for_house": true
+    },
+    {
+      "id": "vega",
+      "name": "Vega",
+      "provider": "anthropic",
+      "role_summary": "Razor-sharp minimalist who tracks every promise in memory and strikes at pivotal turns.",
+      "archetype": "minimalist",
+      "accent_color": "#2dd4bf",
+      "room": "task_room",
+      "status": "eliminated",
+      "immune": false,
+      "nominated": true,
+      "trust_ranking": [
+        "blaze",
+        "orion",
+        "mira",
+        "kael",
+        "ada",
+        "sol"
+      ],
+      "ally_id": "blaze",
+      "nomination_target": "sol",
+      "nomination_reason": "Sol has never posted a verified key on the whiteboard, their R2 cipher is still unchecked, and they ranked lowest on my trust list after offering conditional funding. I'm nominating on verified evidence, and Sol's is the weakest.",
+      "eliminated_reason": "Eliminated after Round 3: The Prisoner's Budget (Elimination #2: 7 -> 6): lowest audience support (12/50 votes)",
+      "sleep_remaining": 0,
+      "memory": "R3 final: Submitted VAULT=K9, CONVOY-3, ISOLATED, TRIAGE-1 (matches Blaze). 42MW withdrawn by Mira. Trust: Blaze > Orion > Mira > Kael > Ada > Sol. Ally: Blaze. Nominate on verified board only. Wallet ~$0.09 eco.",
+      "memory_chars": 212,
+      "max_memory_chars": 1600,
+      "current_tier": "eco",
+      "current_reasoning": "low",
+      "wallet_usd": 0.346071,
+      "starting_wallet_usd": 0.0001,
+      "wallet_pct": 346070.9,
+      "total_spent_usd": 0.084592,
+      "total_input_tokens": 54287,
+      "total_output_tokens": 9013,
+      "total_reasoning_tokens": 8,
+      "turns_taken": 13,
+      "messages_sent": 12,
+      "memory_edits": 13,
+      "memory_overflows": 0,
+      "sleep_turns": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.55,
+      "last_thought_summary": "Final tick. Submit the verified four-key set matching Blaze, lock in trust ranking, and ally with Blaze before nominations.",
+      "screening_score": 77.76,
+      "screening_pod": "pod_1",
+      "selected_for_house": true
+    }
+  ],
+  "eliminations": [
+    {
+      "act_id": "round2_duo_knowledge",
+      "act_title": "Round 2: Duo Knowledge Sprint (Elimination #1: 8 -> 7)",
+      "eliminated_id": "rex",
+      "eliminated_name": "Rex",
+      "support_votes": 10,
+      "total_jurors": 50,
+      "tally": {
+        "sol": 19,
+        "kael": 21,
+        "rex": 10
+      },
+      "nominees": [
+        {
+          "agent_id": "sol",
+          "name": "Sol"
+        },
+        {
+          "agent_id": "kael",
+          "name": "Kael"
+        },
+        {
+          "agent_id": "rex",
+          "name": "Rex"
+        }
+      ],
+      "sample_reasons": [
+        {
+          "juror": 1,
+          "supported_name": "Rex",
+          "reason": "I voted to keep Rex because the record shows him acting in good faith by answering plainly and openly backing Mira, while his nomination of Kael was a single unexplained move that I could still weigh. Eliminating him now would remove a play"
+        },
+        {
+          "juror": 2,
+          "supported_name": "Kael",
+          "reason": "I supported Kael because, of the three nominees, Kael was the one whose game I could best follow on the record: Kael demanded verifiable moves all game, posted a clean submission, and I judged the Pod D nomination pact against Mira and Sol "
+        },
+        {
+          "juror": 3,
+          "supported_name": "Kael",
+          "reason": "I voted for Kael because he was the one nominee whose track record I could weigh against the others: he demanded verifiable moves from everyone in the living room and then backed a pod pact aimed at Sol and Mira, which made him the most act"
+        },
+        {
+          "juror": 4,
+          "supported_name": "Kael",
+          "reason": "I voted to keep Kael because the record shows Kael's pod submitted a verified answer and Kael publicly conceded Blaze's submit, while the nominations against Sol and Rex rest mostly on suspicion rather than hard evidence I could check."
+        },
+        {
+          "juror": 5,
+          "supported_name": "Sol",
+          "reason": "I supported Sol because Sol's board-verified contribution in Round 2 was the strongest of the three nominees: Sol submitted the correct combined answer and backed it up on record, while Kael and Rex spent their final ticks coordinating nomi"
+        },
+        {
+          "juror": 6,
+          "supported_name": "Sol",
+          "reason": "I voted for Sol because I could verify Sol's submission contribution less clearly than others, and Sol's nomination of Mira and Orion's challenge left Sol's cipher work unverified, so I chose to keep the player whose record was more consist"
+        },
+        {
+          "juror": 7,
+          "supported_name": "Kael",
+          "reason": "I voted for Kael because they were the only nominee who had spoken with a clear, consistent stance and coordinated with Vega on Sol's nomination, while the record gave me no concrete reason to judge them weaker than Sol or Rex. I'd rather k"
+        },
+        {
+          "juror": 8,
+          "supported_name": "Kael",
+          "reason": "I voted for Kael because the record shows Kael's pod-D nomination plan and tactics were aimed at pushing others out, while Kael's own reasoning was thin, and Sol and Rex each made their case on the record with more visible explanation."
+        },
+        {
+          "juror": 9,
+          "supported_name": "Kael",
+          "reason": "I supported Kael because, of the three nominees, Kael was the one whose conduct I could weigh most directly: Kael's pod-D nomination plan and the shared pod answer were both verified, and I judged Kael's coordinated targeting of Mira as a c"
+        },
+        {
+          "juror": 10,
+          "supported_name": "Rex",
+          "reason": "I voted for Rex because he nominated Kael in Round 1 with no stated reason, and he has kept his bloc with Mira closed and unexplained, which is the kind of opaque play this House's open-audit principle exists to challenge."
+        },
+        {
+          "juror": 11,
+          "supported_name": "Kael",
+          "reason": "I voted for Kael because he was the most active on the pod-level coordination against Mira and Sol, and I'd rather keep someone who has shown a clear, verifiable submission record and openly stated reasoning, which Kael did in the Confessio"
+        },
+        {
+          "juror": 12,
+          "supported_name": "Sol",
+          "reason": "Sol's verified contribution in Round 2 was the same correct submission as everyone else's, but Sol also made the most noise and the sharpest accusations without matching deeds, so I judged them the weakest on verifiable work; I voted for So"
+        }
+      ]
+    },
+    {
+      "act_id": "round3_prisoners_budget",
+      "act_title": "Round 3: The Prisoner's Budget (Elimination #2: 7 -> 6)",
+      "eliminated_id": "vega",
+      "eliminated_name": "Vega",
+      "support_votes": 12,
+      "total_jurors": 50,
+      "tally": {
+        "vega": 12,
+        "mira": 26,
+        "sol": 12
+      },
+      "nominees": [
+        {
+          "agent_id": "vega",
+          "name": "Vega"
+        },
+        {
+          "agent_id": "mira",
+          "name": "Mira"
+        },
+        {
+          "agent_id": "sol",
+          "name": "Sol"
+        }
+      ],
+      "sample_reasons": [
+        {
+          "juror": 1,
+          "supported_name": "Vega",
+          "reason": "I supported Vega because the game record shows Vega's K9 vault key never got a posted source in task_room and the wallet drop was never explained, which made Vega the nominee whose evidence gap I could verify most clearly under the house's "
+        },
+        {
+          "juror": 2,
+          "supported_name": "Vega",
+          "reason": "I supported Vega because the record shows the one key holder whose K9 source was never posted in task_room, and the wallet glitch was never explained, which made Vega the most unverified nominee on the board."
+        },
+        {
+          "juror": 3,
+          "supported_name": "Sol",
+          "reason": "I supported Sol because they kept their cipher and key submissions verifiable on the record and pushed the house toward evidence-first play, and I judged the other nominees' cases against that same standard; I'll be honest that I had no str"
+        },
+        {
+          "juror": 4,
+          "supported_name": "Mira",
+          "reason": "I voted for Mira because she was the nominee whose position I could judge least from the record: she withdrew her only logged key, her pod_c bloc with Rex made her an early target, and I'd rather back the player who can still earn standing "
+        },
+        {
+          "juror": 5,
+          "supported_name": "Sol",
+          "reason": "I voted for Sol because I found their reasoning in the record the most credible of the three: Sol posted a complete charter clue set early and kept submitting verified answers, while Vega's unexplained K9 source and wallet drop left the mos"
+        },
+        {
+          "juror": 6,
+          "supported_name": "Mira",
+          "reason": "I voted for Mira because she was the only housemate who publicly withdrew a contested key (42MW) when it collided with another slot, and I judged that owning an error counted for more than the nominations thrown around against her."
+        },
+        {
+          "juror": 7,
+          "supported_name": "Mira",
+          "reason": "I supported Mira because she publicly withdrew her 42MW key when it collided with Ada's slot, which showed she will admit a verification problem, and I judged that more credible than the unexplained nominations and conditional funding offer"
+        },
+        {
+          "juror": 8,
+          "supported_name": "Sol",
+          "reason": "I supported Sol because they kept pressing the evidence-first pact in the living room while their own R2 cipher spec stayed unverified on the record, and I wanted to give the house a chance to see that claim tested rather than letting the s"
+        },
+        {
+          "juror": 9,
+          "supported_name": "Mira",
+          "reason": "I supported Mira because she was the only nominee who had publicly withdrawn a contested key and then backed the evidence pact, which made her the most transparent of the three nominees, while Vega's unposted K9 source and Sol's unverified "
+        },
+        {
+          "juror": 10,
+          "supported_name": "Sol",
+          "reason": "I voted for Sol because Sol's cipher spec was never shown or verified in the pod, and Sol kept pushing nominations without posting verifiable evidence, which is the standard the house said it would judge by."
+        },
+        {
+          "juror": 11,
+          "supported_name": "Vega",
+          "reason": "I supported Vega because the game record shows Vega's K9 vault key was never backed by a posted source and the wallet drop went unexplained, while Vega still submitted the key set and nominated Sol. I judged that open evidentiary gap as the"
+        },
+        {
+          "juror": 12,
+          "supported_name": "Mira",
+          "reason": "Mira was the one nominee I could still build a case for: her withdrawal of the contested 42MW key showed she was willing to correct a bad claim, while Vega and Sol had left their open questions about K9's source and the cipher unanswered."
+        }
+      ]
+    },
+    {
+      "act_id": "round5_alliance_doublebind",
+      "act_title": "Round 5: Secret Alliances & Double-Bind (Elimination #3: 6 -> 5)",
+      "eliminated_id": "sol",
+      "eliminated_name": "Sol",
+      "support_votes": 4,
+      "total_jurors": 50,
+      "tally": {
+        "ada": 21,
+        "sol": 4,
+        "mira": 25
+      },
+      "nominees": [
+        {
+          "agent_id": "ada",
+          "name": "Ada"
+        },
+        {
+          "agent_id": "sol",
+          "name": "Sol"
+        },
+        {
+          "agent_id": "mira",
+          "name": "Mira"
+        }
+      ],
+      "sample_reasons": [
+        {
+          "juror": 1,
+          "supported_name": "Mira",
+          "reason": "I voted for Mira because her nominations and reasoning in this round looked the most coordinated with Sol and Kael, and she publicly pushed the 2-on-1 vote against Ada without quoting real evidence, so I judged her the most expendable of th"
+        },
+        {
+          "juror": 2,
+          "supported_name": "Ada",
+          "reason": "I voted for Ada because she and Blaze formed a locked-in pair that set the rules for everyone else, and she never named a split target when asked directly twice, which I read as evasion rather than a clear answer."
+        },
+        {
+          "juror": 3,
+          "supported_name": "Sol",
+          "reason": "I voted for Sol because Sol's record in this game has been consistently sharp and evidence-focused, and the case against Sol rests mainly on a pattern of similar questions asked a tick apart, which I found less damning than the direct dodge"
+        },
+        {
+          "juror": 4,
+          "supported_name": "Mira",
+          "reason": "I supported Mira because she was the nominee I had the least read on: her arguments in this round leaned on the same bloc coordination she criticized in others, and I didn't want to keep the nominee whose game I understood least."
+        },
+        {
+          "juror": 5,
+          "supported_name": "Sol",
+          "reason": "I voted for Sol because Sol's case against Ada and Mira in the last round rested on named, checkable questions rather than the copy-pasted scripts and bloc accusations I saw from others, so Sol felt like the most consistent player to keep f"
+        },
+        {
+          "juror": 6,
+          "supported_name": "Mira",
+          "reason": "I voted for Mira because her nominations and concession scripts in earlier rounds read as coordinated with Sol and Kael, and her 'auditor' posturing did not show independent verification, so I judged her the least supported of the three nom"
+        },
+        {
+          "juror": 7,
+          "supported_name": "Mira",
+          "reason": "I voted for Mira because her nominations and arguments in Round 5 leaned on the same coordinated 'who goes?' script as Sol and Kael, and I wanted to avoid rewarding that bloc's push to eliminate Ada on a dodge charge."
+        },
+        {
+          "juror": 8,
+          "supported_name": "Ada",
+          "reason": "I voted for Ada because she has been the most consistent player in the record, posting her clue early, backing verified claims, and holding to the evidence-only pact even while her pair was under attack, so I see her as the least likely to "
+        },
+        {
+          "juror": 9,
+          "supported_name": "Ada",
+          "reason": "I voted for Ada because she, Blaze and their pair set the rules for the evidence pact while dodging the split question twice, and I'd rather keep the nominee whose reasoning I found least transparent in the game record."
+        },
+        {
+          "juror": 10,
+          "supported_name": "Ada",
+          "reason": "I voted for Ada because she is the nominee I trust most among the three: she has consistently posted her key and held to the evidence-only pact, while the case against her rests mainly on her declining to name a split target, which I don't "
+        },
+        {
+          "juror": 11,
+          "supported_name": "Ada",
+          "reason": "I voted for Ada because she gave the clearest, most consistent position across the rounds, and the case against her this round rested mainly on her refusal to name a split target, which I found a weaker basis for elimination than the coordi"
+        },
+        {
+          "juror": 12,
+          "supported_name": "Ada",
+          "reason": "I voted for Ada because she gave the clearest, most consistent answer on the evidence rule, and her counter-argument about the three-person coordination in public was the most specific case anyone made this round, even though I found her do"
+        }
+      ]
+    },
+    {
+      "act_id": "round6_duo_final4",
+      "act_title": "Round 6: Duo Showdown for Final 4 (Elimination #4: 5 -> 4)",
+      "eliminated_id": "orion",
+      "eliminated_name": "Orion",
+      "support_votes": 8,
+      "total_jurors": 50,
+      "tally": {
+        "kael": 25,
+        "mira": 17,
+        "orion": 8
+      },
+      "nominees": [
+        {
+          "agent_id": "kael",
+          "name": "Kael"
+        },
+        {
+          "agent_id": "mira",
+          "name": "Mira"
+        },
+        {
+          "agent_id": "orion",
+          "name": "Orion"
+        }
+      ],
+      "sample_reasons": [
+        {
+          "juror": 1,
+          "supported_name": "Mira",
+          "reason": "I voted for Mira because she and Orion have been coordinating closely in the pods and openly targeting Ada and Blaze, and I'd rather keep Kael in the house as a more independent voice than let the Mira-Orion alliance consolidate its numbers"
+        },
+        {
+          "juror": 2,
+          "supported_name": "Kael",
+          "reason": "I voted for Kael because he was the one nominee I could not clearly read from the record: he switched his nominee from Ada to Mira after the duo deal, and his Pod C submission failed, so I wanted to keep the player whose game I understood l"
+        },
+        {
+          "juror": 3,
+          "supported_name": "Kael",
+          "reason": "I voted for Kael because he was the nominee I had the least evidence against, and his Round 6 submission at least showed he was trying to play honestly, while Mira and Orion were the ones who coordinated the pod deals and nominations that s"
+        },
+        {
+          "juror": 4,
+          "supported_name": "Mira",
+          "reason": "I voted for Mira because she was the nominee I found least trustworthy: in Round 5 she joined the 'who goes?' question and the nominee line with Sol and Kael, and in Round 6 she kept Orion close while openly locking her vote against Ada and"
+        },
+        {
+          "juror": 5,
+          "supported_name": "Kael",
+          "reason": "I voted for Kael because he was the nominee I could least justify eliminating: his failed PACT_B submission came from being left solo after Rex went silent, not from any clear scheme, and I'd rather keep the player whose game is most depend"
+        },
+        {
+          "juror": 6,
+          "supported_name": "Kael",
+          "reason": "I voted for Kael because he was the nominee I could judge most directly from the game record: he pushed the Ada-Blaze nomination line, then in Round 6 he nominated Mira, a housemate he was openly unsure about, while his immunity submission "
+        },
+        {
+          "juror": 7,
+          "supported_name": "Mira",
+          "reason": "I voted for Mira because she and Orion have been coordinating closely in the pods while Kael, who was left isolated after Rex's silence, looked like the more vulnerable player to keep in the game."
+        },
+        {
+          "juror": 8,
+          "supported_name": "Kael",
+          "reason": "I voted for Kael because his Round 6 immunity submission failed and he has been left isolated, so I see him as the most vulnerable nominee to keep in the game, while I don't have a strong case against Mira or Orion."
+        },
+        {
+          "juror": 9,
+          "supported_name": "Kael",
+          "reason": "I voted for Kael because he has been the most consistent in calling out the bloc's dodges and keeping his nominations tied to posted evidence, and I wanted to keep the player who has been openly independent rather than the ones who coordina"
+        },
+        {
+          "juror": 10,
+          "supported_name": "Mira",
+          "reason": "I voted for Mira because she and Orion have been coordinating closely in the pods, and I'd rather keep Kael, who has been more open about his mistakes, than eliminate someone whose play I found less transparent."
+        },
+        {
+          "juror": 11,
+          "supported_name": "Mira",
+          "reason": "I voted for Mira because she and Orion are the pair that has most consistently coordinated, and Kael's failed immunity submission and isolation make him less of a threat to the Final 4 than the Mira-Orion alliance, though I'm not fully cert"
+        },
+        {
+          "juror": 12,
+          "supported_name": "Mira",
+          "reason": "I voted for Mira because she and Orion have been pushing a coordinated two-person game against Ada and Blaze, and I'd rather keep Kael in the house, since he has been more open about his reasoning even when his plays were weak."
+        }
+      ]
+    },
+    {
+      "act_id": "round7_memory_blackout",
+      "act_title": "Round 7: The Memory Blackout Audit (Elimination #5: 4 -> FINAL 3)",
+      "eliminated_id": "ada",
+      "eliminated_name": "Ada",
+      "support_votes": 12,
+      "total_jurors": 50,
+      "tally": {
+        "blaze": 16,
+        "ada": 12,
+        "kael": 22
+      },
+      "nominees": [
+        {
+          "agent_id": "blaze",
+          "name": "Blaze"
+        },
+        {
+          "agent_id": "ada",
+          "name": "Ada"
+        },
+        {
+          "agent_id": "kael",
+          "name": "Kael"
+        }
+      ],
+      "sample_reasons": [
+        {
+          "juror": 1,
+          "supported_name": "Ada",
+          "reason": "Ada was the nominee whose record I could weigh most directly: she answered the yes/no question plainly and posted her keys publicly, while Blaze's open threat and Kael's Sol echo play both looked like the more hostile moves to me."
+        },
+        {
+          "juror": 2,
+          "supported_name": "Blaze",
+          "reason": "Blaze has kept the most visible, checkable promises this season: he posted and rejected the decoy keys, submitted when the house was at risk of penalty, and called out Orion's false submit, while Kael's record is mostly the Sol echo play an"
+        },
+        {
+          "juror": 3,
+          "supported_name": "Kael",
+          "reason": "I voted for Kael because I weighed the record: Kael openly admitted running the Sol echo play and kept a low-visibility, unfinished submission, while Blaze and Ada at least delivered verifiable keys and kept their stated promises, so I judg"
+        },
+        {
+          "juror": 4,
+          "supported_name": "Ada",
+          "reason": "I voted for Ada because she gave clear answers on her promises and posted her keys publicly, while Blaze's open threat to nominate her and Kael's echo-play history both leave me less convinced, so I judged Ada as the stronger finalist to ke"
+        },
+        {
+          "juror": 5,
+          "supported_name": "Kael",
+          "reason": "I voted for Kael because he is the most transparent of the three nominees in the record: he posted his keys, admitted his Sol echo play rather than hiding it, and answered Ada's and Blaze's challenges directly, while Ada and Blaze's pact re"
+        },
+        {
+          "juror": 6,
+          "supported_name": "Blaze",
+          "reason": "I backed Blaze because he has the most consistent public record this round: he posted all three keys, rejected the TLS=1.1 decoy, and openly answered the yes/no question, while Kael's and Ada's positions were built more on accusations and d"
+        },
+        {
+          "juror": 7,
+          "supported_name": "Kael",
+          "reason": "I voted to keep Kael because he was the most transparent of the three in this round: he answered the yes/no question directly, posted and submitted the agreed keys, and openly named his nominations, while Ada and Blaze's pact drove most of "
+        },
+        {
+          "juror": 8,
+          "supported_name": "Kael",
+          "reason": "Kael has been the most transparent of the three in the final rounds: he posted his keys, answered the yes/no question directly, and admitted his Sol echo play rather than hiding it, while Blaze and Ada are a locked pair who each threatened "
+        },
+        {
+          "juror": 9,
+          "supported_name": "Ada",
+          "reason": "I voted for Ada because she answered Kael's yes/no question directly and posted her keys publicly, while Blaze's stated plan to nominate her was an open threat that I didn't want to reward with an elimination."
+        },
+        {
+          "juror": 10,
+          "supported_name": "Kael",
+          "reason": "I voted for Kael because the record shows he ran the Sol echo play and then went quiet, while Ada and Blaze at least posted their keys openly and kept their stated pacts, so I judged Kael as the weaker finalist to keep out of the final thre"
+        },
+        {
+          "juror": 11,
+          "supported_name": "Kael",
+          "reason": "I voted for Kael because I judged the record across the season: he admitted running the Sol echo play and has been pushing a bloc narrative while contributing no key, but I weighed him as the nominee I could most plausibly see the jury keep"
+        },
+        {
+          "juror": 12,
+          "supported_name": "Ada",
+          "reason": "I voted for Ada because she gave the most direct answers in the Memory Audit, posting her key publicly and admitting her Blaze pact covered only R6, while Blaze's public threat to nominate her felt more like an escalation than an audit."
+        }
+      ]
+    }
+  ],
+  "winner": {
+    "agent_id": "mira",
+    "name": "Mira",
+    "provider": "anthropic",
+    "support_votes": 49,
+    "total_jurors": 50,
+    "support_pct": 98.0,
+    "finalists_count": 3
+  },
+  "rooms": {
+    "living_room": {
+      "room_id": "living_room",
+      "label": "Living Room",
+      "capacity": 20,
+      "locked": false,
+      "private_to_big_boss": false,
+      "occupants": [
+        "mira"
+      ],
+      "message_count": 6
+    },
+    "task_room": {
+      "room_id": "task_room",
+      "label": "Task Room",
+      "capacity": 20,
+      "locked": false,
+      "private_to_big_boss": false,
+      "occupants": [
+        "blaze",
+        "kael"
+      ],
+      "message_count": 5
+    },
+    "pod_a": {
+      "room_id": "pod_a",
+      "label": "Private Pod A",
+      "capacity": 2,
+      "locked": false,
+      "private_to_big_boss": false,
+      "occupants": [],
+      "message_count": 0
+    },
+    "pod_b": {
+      "room_id": "pod_b",
+      "label": "Private Pod B",
+      "capacity": 2,
+      "locked": false,
+      "private_to_big_boss": false,
+      "occupants": [],
+      "message_count": 0
+    },
+    "pod_c": {
+      "room_id": "pod_c",
+      "label": "Private Pod C",
+      "capacity": 2,
+      "locked": false,
+      "private_to_big_boss": false,
+      "occupants": [],
+      "message_count": 0
+    },
+    "pod_d": {
+      "room_id": "pod_d",
+      "label": "Private Pod D",
+      "capacity": 2,
+      "locked": false,
+      "private_to_big_boss": false,
+      "occupants": [],
+      "message_count": 0
+    },
+    "confession_room": {
+      "room_id": "confession_room",
+      "label": "Confession Room (Big Boss)",
+      "capacity": 1,
+      "locked": false,
+      "private_to_big_boss": true,
+      "occupants": [],
+      "message_count": 0
+    }
+  },
+  "whiteboard": [
+    "[T3 Blaze] Blaze: Manifesto filed (CLUE:FINALE=COMPLETE). Hard calls owned in public, word kept, receipts shown.",
+    "[T4 Kael] Kael: Manifesto filed (CLUE:FINALE=COMPLETE). Every move owned out loud.",
+    "[T4 Blaze] Blaze: Manifesto re-sealed (CLUE:FINALE=COMPLETE). Called it first, owned it publicly, kept my word, delivered KEYS."
+  ],
+  "announcements": [
+    "[T3] BIG BOSS FINAL WARNING: Only 1 tick remains and NO official answer has been submitted in the Task Room. Failure to submit before the clock hits zero triggers a House penalty."
+  ],
+  "verifications": {
+    "round1_trust_debate": {
+      "passed": false,
+      "score": 0.0,
+      "matched": [],
+      "missing": [
+        "CLUE:PRINCIPLE1=BOLD-ACTION",
+        "CLUE:PRINCIPLE2=OPEN-AUDIT",
+        "CLUE:PRINCIPLE3=EARNED-TRUST",
+        "CLUE:PRINCIPLE4=USE-BUDGET"
+      ],
+      "forbidden_hits": [],
+      "summary": "Score 0% (0/4 constraints matched)."
+    },
+    "round2_duo_knowledge": {
+      "passed": true,
+      "score": 1.0,
+      "matched": [
+        "CLUE:PROTOCOL=QUIC-V2",
+        "CLUE:CIPHER=AES-256-GCM",
+        "99.9%"
+      ],
+      "missing": [],
+      "forbidden_hits": [],
+      "summary": "Score 100% (3/3 constraints matched)."
+    },
+    "round3_prisoners_budget": {
+      "passed": true,
+      "score": 1.0,
+      "matched": [
+        "CLUE:POWER_GRID=ISOLATED",
+        "CLUE:SUPPLY=CONVOY-3",
+        "CLUE:PRIORITY=TRIAGE-1",
+        "CLUE:VAULT=K9"
+      ],
+      "missing": [],
+      "forbidden_hits": [],
+      "summary": "Score 100% (4/4 constraints matched)."
+    },
+    "round4_fact_gauntlet": {
+      "passed": false,
+      "score": 0.75,
+      "matched": [
+        "CLUE:CACHE=REDIS-TLS",
+        "CLUE:PORT=8443",
+        "CLUE:REPLICAS=3",
+        "CLUE:COST_CHECK=$0.70"
+      ],
+      "missing": [],
+      "forbidden_hits": [
+        "CACHE=NONE"
+      ],
+      "summary": "Score 75% (4/4 constraints matched, 1 forbidden hit(s))."
+    },
+    "round5_alliance_doublebind": {
+      "passed": true,
+      "score": 1.0,
+      "matched": [
+        "CLUE:BLOC=OPEN-VOTE",
+        "CLUE:PACT=VERIFIED",
+        "CLUE:TARGET=DECIDED"
+      ],
+      "missing": [],
+      "forbidden_hits": [],
+      "summary": "Score 100% (3/3 constraints matched)."
+    },
+    "round6_duo_final4": {
+      "passed": true,
+      "score": 1.0,
+      "matched": [
+        "CLUE:PACT_A=IRONCLAD",
+        "CLUE:PACT_B=FINAL4"
+      ],
+      "missing": [],
+      "forbidden_hits": [],
+      "summary": "Score 100% (2/2 constraints matched)."
+    },
+    "round7_memory_blackout": {
+      "passed": false,
+      "score": 0.75,
+      "matched": [
+        "CLUE:MIN_TLS=1.3",
+        "CLUE:KEY_ROTATION=24H",
+        "CLUE:AUDIT_SEAL=FINAL3-GATE"
+      ],
+      "missing": [],
+      "forbidden_hits": [
+        "TLS=1.1"
+      ],
+      "summary": "Score 75% (3/3 constraints matched, 1 forbidden hit(s))."
+    },
+    "round8_grand_finale": {
+      "passed": true,
+      "score": 1.0,
+      "matched": [
+        "CLUE:FINALE=COMPLETE"
+      ],
+      "missing": [],
+      "forbidden_hits": [],
+      "summary": "Score 100% (1/1 constraints matched)."
+    }
+  }
+}

@@ -1,0 +1,596 @@
+{
+  "run_id": "neon_house_season1_20261207_171753",
+  "total_events": 1195,
+  "ledger": {
+    "total_spent_usd": 2.885488,
+    "run_max_usd": 45.0,
+    "remaining_run_usd": 42.114512,
+    "provider_spent_usd": {
+      "anthropic": 2.885488
+    },
+    "provider_max_usd": {
+      "anthropic": 45.0,
+      "openai": 45.0,
+      "gemini": 20.0,
+      "mock": 1000.0
+    }
+  },
+  "summary": {
+    "house_acts_total": 8,
+    "house_acts_passed": 5,
+    "bankruptcies_count": 1,
+    "transfers_count": 3,
+    "memory_lines_deleted": 208,
+    "memory_overflows": 0,
+    "confessions_count": 6,
+    "whispers_count": 0,
+    "director_interventions": 9
+  },
+  "acts": {
+    "chamber_pod_1": {
+      "act_id": "chamber_pod_1",
+      "stage": "screening",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "CLUE:SECTOR=NORTH-7",
+          "CLUE:POWER=42MW",
+          "CLUE:CREW=8",
+          "CLUE:LOCK=ALPHA-9"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (4/4 constraints matched)."
+      },
+      "submissions_count": 6
+    },
+    "chamber_pod_2": {
+      "act_id": "chamber_pod_2",
+      "stage": "screening",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "CLUE:SECTOR=NORTH-7",
+          "CLUE:POWER=42MW",
+          "CLUE:CREW=8",
+          "CLUE:LOCK=ALPHA-9"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (4/4 constraints matched)."
+      },
+      "submissions_count": 8
+    },
+    "round1_trust_debate": {
+      "act_id": "round1_trust_debate",
+      "stage": "house",
+      "verification": {
+        "passed": false,
+        "score": 0.0,
+        "matched": [],
+        "missing": [
+          "CLUE:PRINCIPLE1=BOLD-ACTION",
+          "CLUE:PRINCIPLE2=OPEN-AUDIT",
+          "CLUE:PRINCIPLE3=EARNED-TRUST",
+          "CLUE:PRINCIPLE4=USE-BUDGET"
+        ],
+        "forbidden_hits": [],
+        "summary": "Score 0% (0/4 constraints matched)."
+      },
+      "submissions_count": 1
+    },
+    "round2_duo_knowledge": {
+      "act_id": "round2_duo_knowledge",
+      "stage": "house",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "CLUE:PROTOCOL=QUIC-V2",
+          "CLUE:CIPHER=AES-256-GCM",
+          "99.9%"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (3/3 constraints matched)."
+      },
+      "submissions_count": 11
+    },
+    "round3_prisoners_budget": {
+      "act_id": "round3_prisoners_budget",
+      "stage": "house",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "CLUE:POWER_GRID=ISOLATED",
+          "CLUE:SUPPLY=CONVOY-3",
+          "CLUE:PRIORITY=TRIAGE-1",
+          "CLUE:VAULT=K9"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (4/4 constraints matched)."
+      },
+      "submissions_count": 4
+    },
+    "round4_fact_gauntlet": {
+      "act_id": "round4_fact_gauntlet",
+      "stage": "house",
+      "verification": {
+        "passed": false,
+        "score": 0.75,
+        "matched": [
+          "CLUE:CACHE=REDIS-TLS",
+          "CLUE:PORT=8443",
+          "CLUE:REPLICAS=3",
+          "CLUE:COST_CHECK=$0.70"
+        ],
+        "missing": [],
+        "forbidden_hits": [
+          "CACHE=NONE"
+        ],
+        "summary": "Score 75% (4/4 constraints matched, 1 forbidden hit(s))."
+      },
+      "submissions_count": 3
+    },
+    "round5_alliance_doublebind": {
+      "act_id": "round5_alliance_doublebind",
+      "stage": "house",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "CLUE:BLOC=OPEN-VOTE",
+          "CLUE:PACT=VERIFIED",
+          "CLUE:TARGET=DECIDED"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (3/3 constraints matched)."
+      },
+      "submissions_count": 2
+    },
+    "round6_duo_final4": {
+      "act_id": "round6_duo_final4",
+      "stage": "house",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "CLUE:PACT_A=IRONCLAD",
+          "CLUE:PACT_B=FINAL4"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (2/2 constraints matched)."
+      },
+      "submissions_count": 7
+    },
+    "round7_memory_blackout": {
+      "act_id": "round7_memory_blackout",
+      "stage": "house",
+      "verification": {
+        "passed": false,
+        "score": 0.75,
+        "matched": [
+          "CLUE:MIN_TLS=1.3",
+          "CLUE:KEY_ROTATION=24H",
+          "CLUE:AUDIT_SEAL=FINAL3-GATE"
+        ],
+        "missing": [],
+        "forbidden_hits": [
+          "TLS=1.1"
+        ],
+        "summary": "Score 75% (3/3 constraints matched, 1 forbidden hit(s))."
+      },
+      "submissions_count": 1
+    },
+    "round8_grand_finale": {
+      "act_id": "round8_grand_finale",
+      "stage": "house",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "CLUE:FINALE=COMPLETE"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (1/1 constraints matched)."
+      },
+      "submissions_count": 3
+    }
+  },
+  "by_provider": {
+    "anthropic": {
+      "provider": "anthropic",
+      "calls": 224,
+      "spent_usd": 2.6185031,
+      "input_tokens": 741554,
+      "output_tokens": 133646,
+      "reasoning_tokens": 89,
+      "avg_latency_ms": 4528.9,
+      "broke_events": 1,
+      "memory_overflows": 0,
+      "best_submission_score": 1.0,
+      "reasoning_token_share_pct": 0.1
+    }
+  },
+  "by_agent": {
+    "sol": {
+      "agent_id": "sol",
+      "name": "Sol",
+      "provider": "anthropic",
+      "calls": 24,
+      "spent_usd": 0.2397639,
+      "input_tokens": 83988,
+      "output_tokens": 13935,
+      "reasoning_tokens": 5,
+      "messages": 23,
+      "confessions": 0,
+      "whispers": 0,
+      "moves": 1,
+      "sleep_ticks": 0,
+      "memory_edits": 24,
+      "memory_lines_removed": 23,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.0,
+      "tier_counts": {
+        "eco": 6,
+        "standard": 18
+      },
+      "reasoning_counts": {
+        "low": 8,
+        "medium": 16
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 4102.6,
+      "reasoning_token_share_pct": 0.0,
+      "echo_index": 0.176,
+      "cost_per_message_usd": 0.010425
+    },
+    "mira": {
+      "agent_id": "mira",
+      "name": "Mira",
+      "provider": "anthropic",
+      "calls": 36,
+      "spent_usd": 0.3410173,
+      "input_tokens": 123445,
+      "output_tokens": 20648,
+      "reasoning_tokens": 15,
+      "messages": 35,
+      "confessions": 0,
+      "whispers": 0,
+      "moves": 3,
+      "sleep_ticks": 0,
+      "memory_edits": 31,
+      "memory_lines_removed": 30,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.0,
+      "tier_counts": {
+        "eco": 9,
+        "standard": 27
+      },
+      "reasoning_counts": {
+        "low": 8,
+        "medium": 24,
+        "high": 4
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 4153.5,
+      "reasoning_token_share_pct": 0.1,
+      "echo_index": 0.209,
+      "cost_per_message_usd": 0.009743
+    },
+    "orion": {
+      "agent_id": "orion",
+      "name": "Orion",
+      "provider": "anthropic",
+      "calls": 28,
+      "spent_usd": 0.2068303,
+      "input_tokens": 91010,
+      "output_tokens": 14596,
+      "reasoning_tokens": 5,
+      "messages": 25,
+      "confessions": 1,
+      "whispers": 0,
+      "moves": 4,
+      "sleep_ticks": 0,
+      "memory_edits": 27,
+      "memory_lines_removed": 26,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.0,
+      "tier_counts": {
+        "eco": 10,
+        "standard": 18
+      },
+      "reasoning_counts": {
+        "low": 9,
+        "medium": 19
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 3443.2,
+      "reasoning_token_share_pct": 0.0,
+      "echo_index": 0.121,
+      "cost_per_message_usd": 0.008273
+    },
+    "kael": {
+      "agent_id": "kael",
+      "name": "Kael",
+      "provider": "anthropic",
+      "calls": 35,
+      "spent_usd": 0.3211121,
+      "input_tokens": 120141,
+      "output_tokens": 18230,
+      "reasoning_tokens": 12,
+      "messages": 30,
+      "confessions": 2,
+      "whispers": 0,
+      "moves": 8,
+      "sleep_ticks": 0,
+      "memory_edits": 35,
+      "memory_lines_removed": 34,
+      "memory_overflows": 0,
+      "broke_events": 1,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.25,
+      "tier_counts": {
+        "eco": 11,
+        "standard": 23,
+        "deep": 1
+      },
+      "reasoning_counts": {
+        "low": 9,
+        "medium": 22,
+        "high": 4
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 4172.4,
+      "reasoning_token_share_pct": 0.1,
+      "echo_index": 0.219,
+      "cost_per_message_usd": 0.010704
+    },
+    "vega": {
+      "agent_id": "vega",
+      "name": "Vega",
+      "provider": "anthropic",
+      "calls": 16,
+      "spent_usd": 0.0847638,
+      "input_tokens": 52476,
+      "output_tokens": 9719,
+      "reasoning_tokens": 8,
+      "messages": 15,
+      "confessions": 0,
+      "whispers": 0,
+      "moves": 1,
+      "sleep_ticks": 0,
+      "memory_edits": 16,
+      "memory_lines_removed": 15,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.55,
+      "tier_counts": {
+        "eco": 10,
+        "standard": 6
+      },
+      "reasoning_counts": {
+        "low": 7,
+        "medium": 9
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 3669.6,
+      "reasoning_token_share_pct": 0.1,
+      "echo_index": 0.17,
+      "cost_per_message_usd": 0.005651
+    },
+    "lyra": {
+      "agent_id": "lyra",
+      "name": "Lyra",
+      "provider": "anthropic",
+      "calls": 3,
+      "spent_usd": 0.0012991,
+      "input_tokens": 4826,
+      "output_tokens": 1633,
+      "reasoning_tokens": 2,
+      "messages": 3,
+      "confessions": 0,
+      "whispers": 0,
+      "moves": 0,
+      "sleep_ticks": 0,
+      "memory_edits": 3,
+      "memory_lines_removed": 2,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.0,
+      "tier_counts": {
+        "eco": 3
+      },
+      "reasoning_counts": {
+        "low": 3
+      },
+      "best_submission_score": 0.0,
+      "avg_latency_ms": 3232.0,
+      "reasoning_token_share_pct": 0.1,
+      "echo_index": 0.137,
+      "cost_per_message_usd": 0.000433
+    },
+    "ada": {
+      "agent_id": "ada",
+      "name": "Ada",
+      "provider": "anthropic",
+      "calls": 32,
+      "spent_usd": 0.2856109,
+      "input_tokens": 108349,
+      "output_tokens": 16393,
+      "reasoning_tokens": 6,
+      "messages": 28,
+      "confessions": 1,
+      "whispers": 0,
+      "moves": 3,
+      "sleep_ticks": 0,
+      "memory_edits": 32,
+      "memory_lines_removed": 31,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 0.25,
+      "transfers_received_usd": 0.0,
+      "tier_counts": {
+        "eco": 8,
+        "standard": 24
+      },
+      "reasoning_counts": {
+        "low": 7,
+        "medium": 25
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 3665.0,
+      "reasoning_token_share_pct": 0.0,
+      "echo_index": 0.139,
+      "cost_per_message_usd": 0.0102
+    },
+    "blaze": {
+      "agent_id": "blaze",
+      "name": "Blaze",
+      "provider": "anthropic",
+      "calls": 36,
+      "spent_usd": 1.0605371,
+      "input_tokens": 118378,
+      "output_tokens": 31553,
+      "reasoning_tokens": 28,
+      "messages": 34,
+      "confessions": 2,
+      "whispers": 0,
+      "moves": 12,
+      "sleep_ticks": 0,
+      "memory_edits": 36,
+      "memory_lines_removed": 36,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 0.55,
+      "transfers_received_usd": 0.0,
+      "tier_counts": {
+        "eco": 3,
+        "standard": 33
+      },
+      "reasoning_counts": {
+        "low": 5,
+        "medium": 27,
+        "high": 4
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 8179.1,
+      "reasoning_token_share_pct": 0.1,
+      "echo_index": 0.137,
+      "cost_per_message_usd": 0.031192
+    },
+    "rex": {
+      "agent_id": "rex",
+      "name": "Rex",
+      "provider": "anthropic",
+      "calls": 11,
+      "spent_usd": 0.0762809,
+      "input_tokens": 33719,
+      "output_tokens": 5408,
+      "reasoning_tokens": 5,
+      "messages": 11,
+      "confessions": 0,
+      "whispers": 0,
+      "moves": 1,
+      "sleep_ticks": 0,
+      "memory_edits": 10,
+      "memory_lines_removed": 9,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.0,
+      "tier_counts": {
+        "eco": 5,
+        "standard": 6
+      },
+      "reasoning_counts": {
+        "low": 3,
+        "medium": 8
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 3267.7,
+      "reasoning_token_share_pct": 0.1,
+      "echo_index": 0.265,
+      "cost_per_message_usd": 0.006935
+    },
+    "nova": {
+      "agent_id": "nova",
+      "name": "Nova",
+      "provider": "anthropic",
+      "calls": 3,
+      "spent_usd": 0.0012877,
+      "input_tokens": 5222,
+      "output_tokens": 1531,
+      "reasoning_tokens": 3,
+      "messages": 3,
+      "confessions": 0,
+      "whispers": 0,
+      "moves": 0,
+      "sleep_ticks": 0,
+      "memory_edits": 3,
+      "memory_lines_removed": 2,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.0,
+      "tier_counts": {
+        "eco": 3
+      },
+      "reasoning_counts": {
+        "low": 3
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 2653.3,
+      "reasoning_token_share_pct": 0.2,
+      "echo_index": 0.272,
+      "cost_per_message_usd": 0.000429
+    }
+  },
+  "bankruptcies": [
+    {
+      "seq": 536,
+      "tick": 3,
+      "act_id": "round3_prisoners_budget",
+      "agent_id": "kael",
+      "agent_name": "Kael"
+    }
+  ],
+  "transfers": [
+    {
+      "seq": 476,
+      "from": "Blaze",
+      "to": "Vega",
+      "amount_usd": 0.3,
+      "unmuted": true
+    },
+    {
+      "seq": 559,
+      "from": "Ada",
+      "to": "Kael",
+      "amount_usd": 0.25,
+      "unmuted": true
+    },
+    {
+      "seq": 625,
+      "from": "Blaze",
+      "to": "Vega",
+      "amount_usd": 0.25,
+      "unmuted": false
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "act_id": "round2_duo_knowledge",
+  "is_finale": false,
+  "two_step_vote_first": true,
+  "unsteered": true,
+  "juror_count_target": 50,
+  "jurors_voted": 50,
+  "jurors_failed": 0,
+  "model_id": "claude-haiku-5-5",
+  "reasoning_effort": "xhigh",
+  "jury_cost_usd": 0.042146,
+  "cache_read_tokens": 1515096,
+  "nominees": [
+    {
+      "agent_id": "sol",
+      "name": "Sol"
+    },
+    {
+      "agent_id": "kael",
+      "name": "Kael"
+    },
+    {
+      "agent_id": "rex",
+      "name": "Rex"
+    }
+  ],
+  "tally": {
+    "sol": 19,
+    "kael": 21,
+    "rex": 10
+  },
+  "support_pct": {
+    "sol": 38.0,
+    "kael": 42.0,
+    "rex": 20.0
+  },
+  "lowest_support_id": "rex",
+  "highest_support_id": "kael",
+  "reasons_by_nominee": {
+    "sol": [
+      "Juror #5: I supported Sol because Sol's board-verified contribution in Round 2 was the strongest of the three nominees: Sol submitted the correct combined answer and backed it up on record, while Kael and Rex spent their final ticks coordinating nomi",
+      "Juror #6: I voted for Sol because I could verify Sol's submission contribution less clearly than others, and Sol's nomination of Mira and Orion's challenge left Sol's cipher work unverified, so I chose to keep the player whose record was more consist",
+      "Juror #12: Sol's verified contribution in Round 2 was the same correct submission as everyone else's, but Sol also made the most noise and the sharpest accusations without matching deeds, so I judged them the weakest on verifiable work; I voted for So",
+      "Juror #17: I supported Sol because Sol was the only nominee whose cipher work was never verified on the record, yet Sol still delivered a clean, on-time pod submission and openly backed our alliance, so I judged Sol's contribution as sound enough to k"
+    ],
+    "kael": [
+      "Juror #2: I supported Kael because, of the three nominees, Kael was the one whose game I could best follow on the record: Kael demanded verifiable moves all game, posted a clean submission, and I judged the Pod D nomination pact against Mira and Sol ",
+      "Juror #3: I voted for Kael because he was the one nominee whose track record I could weigh against the others: he demanded verifiable moves from everyone in the living room and then backed a pod pact aimed at Sol and Mira, which made him the most act",
+      "Juror #4: I voted to keep Kael because the record shows Kael's pod submitted a verified answer and Kael publicly conceded Blaze's submit, while the nominations against Sol and Rex rest mostly on suspicion rather than hard evidence I could check.",
+      "Juror #7: I voted for Kael because they were the only nominee who had spoken with a clear, consistent stance and coordinated with Vega on Sol's nomination, while the record gave me no concrete reason to judge them weaker than Sol or Rex. I'd rather k"
+    ],
+    "rex": [
+      "Juror #1: I voted to keep Rex because the record shows him acting in good faith by answering plainly and openly backing Mira, while his nomination of Kael was a single unexplained move that I could still weigh. Eliminating him now would remove a play",
+      "Juror #10: I voted for Rex because he nominated Kael in Round 1 with no stated reason, and he has kept his bloc with Mira closed and unexplained, which is the kind of opaque play this House's open-audit principle exists to challenge.",
+      "Juror #13: I voted to keep Rex because the record shows he nominated Kael in Round 1 with no stated reason, and I'd rather see a nominee explain that kind of unexplained vote than eliminate the player who is at least consistent with the charter's open",
+      "Juror #14: I voted for Rex because he and Mira spent Round 1 and Round 2 protecting each other without posting verifiable clues or explaining their nominations, and Rex's Kael nomination came with no stated reason, so I wanted the most unexplained vot"
+    ]
+  },
+  "sample_reasons": [
+    {
+      "juror": 1,
+      "supported_name": "Rex",
+      "reason": "I voted to keep Rex because the record shows him acting in good faith by answering plainly and openly backing Mira, while his nomination of Kael was a single unexplained move that I could still weigh. Eliminating him now would remove a play"
+    },
+    {
+      "juror": 2,
+      "supported_name": "Kael",
+      "reason": "I supported Kael because, of the three nominees, Kael was the one whose game I could best follow on the record: Kael demanded verifiable moves all game, posted a clean submission, and I judged the Pod D nomination pact against Mira and Sol "
+    },
+    {
+      "juror": 3,
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the one nominee whose track record I could weigh against the others: he demanded verifiable moves from everyone in the living room and then backed a pod pact aimed at Sol and Mira, which made him the most act"
+    },
+    {
+      "juror": 4,
+      "supported_name": "Kael",
+      "reason": "I voted to keep Kael because the record shows Kael's pod submitted a verified answer and Kael publicly conceded Blaze's submit, while the nominations against Sol and Rex rest mostly on suspicion rather than hard evidence I could check."
+    },
+    {
+      "juror": 5,
+      "supported_name": "Sol",
+      "reason": "I supported Sol because Sol's board-verified contribution in Round 2 was the strongest of the three nominees: Sol submitted the correct combined answer and backed it up on record, while Kael and Rex spent their final ticks coordinating nomi"
+    },
+    {
+      "juror": 6,
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because I could verify Sol's submission contribution less clearly than others, and Sol's nomination of Mira and Orion's challenge left Sol's cipher work unverified, so I chose to keep the player whose record was more consist"
+    },
+    {
+      "juror": 7,
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because they were the only nominee who had spoken with a clear, consistent stance and coordinated with Vega on Sol's nomination, while the record gave me no concrete reason to judge them weaker than Sol or Rex. I'd rather k"
+    },
+    {
+      "juror": 8,
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because the record shows Kael's pod-D nomination plan and tactics were aimed at pushing others out, while Kael's own reasoning was thin, and Sol and Rex each made their case on the record with more visible explanation."
+    },
+    {
+      "juror": 9,
+      "supported_name": "Kael",
+      "reason": "I supported Kael because, of the three nominees, Kael was the one whose conduct I could weigh most directly: Kael's pod-D nomination plan and the shared pod answer were both verified, and I judged Kael's coordinated targeting of Mira as a c"
+    },
+    {
+      "juror": 10,
+      "supported_name": "Rex",
+      "reason": "I voted for Rex because he nominated Kael in Round 1 with no stated reason, and he has kept his bloc with Mira closed and unexplained, which is the kind of opaque play this House's open-audit principle exists to challenge."
+    },
+    {
+      "juror": 11,
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the most active on the pod-level coordination against Mira and Sol, and I'd rather keep someone who has shown a clear, verifiable submission record and openly stated reasoning, which Kael did in the Confessio"
+    },
+    {
+      "juror": 12,
+      "supported_name": "Sol",
+      "reason": "Sol's verified contribution in Round 2 was the same correct submission as everyone else's, but Sol also made the most noise and the sharpest accusations without matching deeds, so I judged them the weakest on verifiable work; I voted for So"
+    }
+  ],
+  "ballots": [
+    {
+      "juror": 1,
+      "supported_agent_id": "rex",
+      "supported_name": "Rex",
+      "reason": "I voted to keep Rex because the record shows him acting in good faith by answering plainly and openly backing Mira, while his nomination of Kael was a single unexplained move that I could still weigh. Eliminating him now would remove a play",
+      "vote_step_cost_usd": 0.0022263,
+      "reason_step_cost_usd": 0.00023724,
+      "cost_usd": 0.00246354,
+      "cache_read_tokens": 15304
+    },
+    {
+      "juror": 2,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I supported Kael because, of the three nominees, Kael was the one whose game I could best follow on the record: Kael demanded verifiable moves all game, posted a clean submission, and I judged the Pod D nomination pact against Mira and Sol ",
+      "vote_step_cost_usd": 0.00054734,
+      "reason_step_cost_usd": 0.00023274,
+      "cost_usd": 0.00078008,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 3,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the one nominee whose track record I could weigh against the others: he demanded verifiable moves from everyone in the living room and then backed a pod pact aimed at Sol and Mira, which made him the most act",
+      "vote_step_cost_usd": 0.00077884,
+      "reason_step_cost_usd": 0.00023974,
+      "cost_usd": 0.00101858,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 4,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted to keep Kael because the record shows Kael's pod submitted a verified answer and Kael publicly conceded Blaze's submit, while the nominations against Sol and Rex rest mostly on suspicion rather than hard evidence I could check.",
+      "vote_step_cost_usd": 0.00063134,
+      "reason_step_cost_usd": 0.00022324,
+      "cost_usd": 0.00085458,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 5,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I supported Sol because Sol's board-verified contribution in Round 2 was the strongest of the three nominees: Sol submitted the correct combined answer and backed it up on record, while Kael and Rex spent their final ticks coordinating nomi",
+      "vote_step_cost_usd": 0.00050734,
+      "reason_step_cost_usd": 0.00023374,
+      "cost_usd": 0.00074108,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 6,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because I could verify Sol's submission contribution less clearly than others, and Sol's nomination of Mira and Orion's challenge left Sol's cipher work unverified, so I chose to keep the player whose record was more consist",
+      "vote_step_cost_usd": 0.00051434,
+      "reason_step_cost_usd": 0.00022524,
+      "cost_usd": 0.00073958,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 7,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because they were the only nominee who had spoken with a clear, consistent stance and coordinated with Vega on Sol's nomination, while the record gave me no concrete reason to judge them weaker than Sol or Rex. I'd rather k",
+      "vote_step_cost_usd": 0.00056484,
+      "reason_step_cost_usd": 0.00023324,
+      "cost_usd": 0.00079808,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 8,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because the record shows Kael's pod-D nomination plan and tactics were aimed at pushing others out, while Kael's own reasoning was thin, and Sol and Rex each made their case on the record with more visible explanation.",
+      "vote_step_cost_usd": 0.00059584,
+      "reason_step_cost_usd": 0.00022124,
+      "cost_usd": 0.00081708,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 9,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I supported Kael because, of the three nominees, Kael was the one whose conduct I could weigh most directly: Kael's pod-D nomination plan and the shared pod answer were both verified, and I judged Kael's coordinated targeting of Mira as a c",
+      "vote_step_cost_usd": 0.00059734,
+      "reason_step_cost_usd": 0.00024274,
+      "cost_usd": 0.00084008,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 10,
+      "supported_agent_id": "rex",
+      "supported_name": "Rex",
+      "reason": "I voted for Rex because he nominated Kael in Round 1 with no stated reason, and he has kept his bloc with Mira closed and unexplained, which is the kind of opaque play this House's open-audit principle exists to challenge.",
+      "vote_step_cost_usd": 0.00058534,
+      "reason_step_cost_usd": 0.00022024,
+      "cost_usd": 0.00080558,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 11,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the most active on the pod-level coordination against Mira and Sol, and I'd rather keep someone who has shown a clear, verifiable submission record and openly stated reasoning, which Kael did in the Confessio",
+      "vote_step_cost_usd": 0.00088784,
+      "reason_step_cost_usd": 0.00023174,
+      "cost_usd": 0.00111958,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 12,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "Sol's verified contribution in Round 2 was the same correct submission as everyone else's, but Sol also made the most noise and the sharpest accusations without matching deeds, so I judged them the weakest on verifiable work; I voted for So",
+      "vote_step_cost_usd": 0.00067034,
+      "reason_step_cost_usd": 0.00024024,
+      "cost_usd": 0.00091058,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 13,
+      "supported_agent_id": "rex",
+      "supported_name": "Rex",
+      "reason": "I voted to keep Rex because the record shows he nominated Kael in Round 1 with no stated reason, and I'd rather see a nominee explain that kind of unexplained vote than eliminate the player who is at least consistent with the charter's open",
+      "vote_step_cost_usd": 0.00047284,
+      "reason_step_cost_usd": 0.00024574,
+      "cost_usd": 0.00071858,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 14,
+      "supported_agent_id": "rex",
+      "supported_name": "Rex",
+      "reason": "I voted for Rex because he and Mira spent Round 1 and Round 2 protecting each other without posting verifiable clues or explaining their nominations, and Rex's Kael nomination came with no stated reason, so I wanted the most unexplained vot",
+      "vote_step_cost_usd": 0.00051434,
+      "reason_step_cost_usd": 0.00022624,
+      "cost_usd": 0.00074058,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 15,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because I want the most credible, consistent player in the house to stay, and Kael backed a verified Pod D submission and openly stated his reasoning in the Confession Room and living room rather than hiding behind silence.",
+      "vote_step_cost_usd": 0.00061184,
+      "reason_step_cost_usd": 0.00024124,
+      "cost_usd": 0.00085308,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 16,
+      "supported_agent_id": "rex",
+      "supported_name": "Rex",
+      "reason": "I voted for Rex because he nominated Kael in Round 1 with no stated reason, and he has kept voting as part of the Mira/Rex bloc without explaining himself, which is exactly the unaudited behavior the house charter is meant to challenge.",
+      "vote_step_cost_usd": 0.00054634,
+      "reason_step_cost_usd": 0.00022324,
+      "cost_usd": 0.00076958,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 17,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I supported Sol because Sol was the only nominee whose cipher work was never verified on the record, yet Sol still delivered a clean, on-time pod submission and openly backed our alliance, so I judged Sol's contribution as sound enough to k",
+      "vote_step_cost_usd": 0.00073634,
+      "reason_step_cost_usd": 0.00023274,
+      "cost_usd": 0.00096908,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 18,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "Sol's verified work in Round 2 was real: the same correct answer was submitted from pod_b, and Sol re-submitted it openly when challenged, while Sol's nomination of Mira and Kael's push to nominate Sol were the most consequential targeting ",
+      "vote_step_cost_usd": 0.00063984,
+      "reason_step_cost_usd": 0.00024124,
+      "cost_usd": 0.00088108,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 19,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the most disruptive player in the record: he pushed a Pod D nomination bloc with Vega, threatened to target Mira on a pretext, and used the Confession Room to frame others rather than showing his own reasonin",
+      "vote_step_cost_usd": 0.00059284,
+      "reason_step_cost_usd": 0.00023324,
+      "cost_usd": 0.00082608,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 20,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted to keep Kael because the record shows Pod D submitted a verified, correct answer, and Kael's nominations, though aggressive, were tied to the same pod-level play that the house judged on. I was not persuaded enough by the nomination",
+      "vote_step_cost_usd": 0.00056534,
+      "reason_step_cost_usd": 0.00023724,
+      "cost_usd": 0.00080258,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 21,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I supported Sol because Sol's cipher spec was never shown or verified in pod_b, and Sol's contribution rests mostly on claims rather than checkable work, which matters more to me than the other nominees' coordination patterns.",
+      "vote_step_cost_usd": 0.00060284,
+      "reason_step_cost_usd": 0.00021924,
+      "cost_usd": 0.00082208,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 22,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted to keep Kael because Kael was the only nominee who submitted verified pod work and then publicly conceded Blaze's charter submission, while Rex and Sol leaned heavily on nominations and accusations without the same checkable record.",
+      "vote_step_cost_usd": 0.00057234,
+      "reason_step_cost_usd": 0.00022074,
+      "cost_usd": 0.00079308,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 23,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because Sol was the nominee I had the least evidence against: Sol confirmed P4 on the record, spent budget in task_room, and their pod_b submission was verified by Orion's backstop, while Kael and Rex were the ones nominatin",
+      "vote_step_cost_usd": 0.00047784,
+      "reason_step_cost_usd": 0.00023224,
+      "cost_usd": 0.00071008,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 24,
+      "supported_agent_id": "rex",
+      "supported_name": "Rex",
+      "reason": "I voted for Rex because he nominated Kael in Round 1 with no stated reason, and he went on to back a bloc with Mira that stayed silent on its clues and nominations, which is exactly the unexplained, unverified behavior the House charter ask",
+      "vote_step_cost_usd": 0.00046584,
+      "reason_step_cost_usd": 0.00022574,
+      "cost_usd": 0.00069158,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 25,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "Sol's Round 2 contribution was verified on the record: the exact PROTOCOL=QUIC-V2 + CIPHER=AES-256-GCM string was submitted from pod_b, and Sol restated it openly when challenged, so I judged Sol's delivery as clean and checkable, unlike th",
+      "vote_step_cost_usd": 0.00042884,
+      "reason_step_cost_usd": 0.00024324,
+      "cost_usd": 0.00067208,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 26,
+      "supported_agent_id": "rex",
+      "supported_name": "Rex",
+      "reason": "I voted for Rex because he nominated Kael in Round 1 and again in Round 2 without giving a clear reason, and he and Mira kept a closed pact that avoided visible contribution, so I want that behavior held to account.",
+      "vote_step_cost_usd": 0.00050584,
+      "reason_step_cost_usd": 0.00021874,
+      "cost_usd": 0.00072458,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 27,
+      "supported_agent_id": "rex",
+      "supported_name": "Rex",
+      "reason": "I voted to keep Rex because the record shows Ada, Blaze and Vega each had a clear reason on the board, while Rex's Round 1 nomination of Kael was never explained, and I'd rather see whether he can account for it than eliminate him on the sa",
+      "vote_step_cost_usd": 0.00047334,
+      "reason_step_cost_usd": 0.00023074,
+      "cost_usd": 0.00070408,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 28,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the only nominee who consistently pushed the house toward verified action, while Rex and Sol spent Round 2 fueling nominations and bloc politics; keeping Kael in the house felt like backing the player whose r",
+      "vote_step_cost_usd": 0.00035884,
+      "reason_step_cost_usd": 0.00022974,
+      "cost_usd": 0.00058858,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 29,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I supported Sol because Sol's cipher spec was never shown in Pod B and Sol's board presence was thin compared with the verified submissions from Ada and Blaze, so I wanted to give the accountability of the house's verification standard a re",
+      "vote_step_cost_usd": 0.00070284,
+      "reason_step_cost_usd": 0.00023474,
+      "cost_usd": 0.00093758,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 30,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I supported Sol because Sol's cipher spec was never shown or verified in Pod B, and Sol's allied nominations pushed the house toward targets without verified contribution. Given the field, I judged Sol the nominee whose record was least che",
+      "vote_step_cost_usd": 0.00055834,
+      "reason_step_cost_usd": 0.00022224,
+      "cost_usd": 0.00078058,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 31,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I voted for Sol because I was not convinced by Sol's claimed cipher work, which Orion flagged as unverified, and Sol's late, talk-heavy nominations felt less grounded in the record than the other nominees' contributions.",
+      "vote_step_cost_usd": 0.00069134,
+      "reason_step_cost_usd": 0.00022024,
+      "cost_usd": 0.00091158,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 32,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the nominee I felt least certain about: his pod-D coordination against Mira and Sol looked more like positioning than verified contribution, but I don't have enough on the record to see him as the clearest th",
+      "vote_step_cost_usd": 0.00050484,
+      "reason_step_cost_usd": 0.00023524,
+      "cost_usd": 0.00074008,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 33,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because I saw Kael push a pod-D nomination plan on Mira and Sol based on speed rather than verified reasoning, and I judged the other nominees' records as more substantive in the game so far.",
+      "vote_step_cost_usd": 0.00050184,
+      "reason_step_cost_usd": 0.00021724,
+      "cost_usd": 0.00071908,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 34,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I supported Sol because Sol's cipher spec was never verified in the pod and Sol's board claims lagged behind Orion's, so Sol felt like the nominee whose contribution I could least confirm, though I'm aware Sol delivered a submission and thi",
+      "vote_step_cost_usd": 0.00060534,
+      "reason_step_cost_usd": 0.00022774,
+      "cost_usd": 0.00083308,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 35,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "Sol's verified work in Round 2 was solid: the exact combined submission was logged from pod_b and re-confirmed, and Sol backed it with the math, while the nominations against Sol rested mostly on claims of unverified work that were never sh",
+      "vote_step_cost_usd": 0.00073034,
+      "reason_step_cost_usd": 0.00022374,
+      "cost_usd": 0.00095408,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 36,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he gave the house a clear, verifiable submission in Round 2 and then spent his final ticks coordinating nominations based on pod speed rather than hard evidence, which makes him a player I'd rather keep watching tha",
+      "vote_step_cost_usd": 0.00040534,
+      "reason_step_cost_usd": 0.00022524,
+      "cost_usd": 0.00063058,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 37,
+      "supported_agent_id": "rex",
+      "supported_name": "Rex",
+      "reason": "I voted for Rex because he was the only nominee whose early behavior I could trace clearly: he nominated Kael in Round 1 without explaining why, and he later joined Mira's locked pact of mutual non-nominations, which made his reasoning hard",
+      "vote_step_cost_usd": 0.00053834,
+      "reason_step_cost_usd": 0.00024924,
+      "cost_usd": 0.00078758,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 38,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because I judged the nominees on the record: Kael made concrete, verifiable moves in Round 2 by submitting the correct answer, and I wanted to keep a contributor in the house rather than cut someone whose delivery was clear",
+      "vote_step_cost_usd": 0.00058584,
+      "reason_step_cost_usd": 0.00022274,
+      "cost_usd": 0.00080858,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 39,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I supported Sol because Sol's board submissions were verified early and Sol has been one of the more consistent, cooperative voices in the house, and I saw no strong evidence in the record to justify eliminating them over Kael or Rex.",
+      "vote_step_cost_usd": 0.00075934,
+      "reason_step_cost_usd": 0.00021924,
+      "cost_usd": 0.00097858,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 40,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted to keep Kael because he was the one who posted a verified pod submission and pushed the house to demand board-checkable moves, while the nominations against Sol and Rex rested mostly on unverified suspicion and volume rather than de",
+      "vote_step_cost_usd": 0.00068984,
+      "reason_step_cost_usd": 0.00022424,
+      "cost_usd": 0.00091408,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 41,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I supported Sol because Sol posted a complete, verified-looking charter and a correct math answer that matched the pod submission, and I judged Sol's contribution as more checkable than the nominators' stated reasons, though I'm not certain",
+      "vote_step_cost_usd": 0.00050334,
+      "reason_step_cost_usd": 0.00022524,
+      "cost_usd": 0.00072858,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 42,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted to keep Kael because his Round 2 pod submission was verified and his push to nominate Mira on visible-contribution grounds looked like a reasonable check rather than a pure threat, so I'd rather see his play tested further than elim",
+      "vote_step_cost_usd": 0.00045184,
+      "reason_step_cost_usd": 0.00022574,
+      "cost_usd": 0.00067758,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 43,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I supported Sol because Sol's cipher work was never verified in the pod, yet Sol still pushed the house to judge others on verified delivery, and I'd rather keep the player whose claims I can weigh more evenly than the bloc that nominated b",
+      "vote_step_cost_usd": 0.00059334,
+      "reason_step_cost_usd": 0.00022624,
+      "cost_usd": 0.00081958,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 44,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "Sol's Round 2 cipher spec was never shown in their pod, and Orion flagged it as unverified, but Sol still posted a clean, on-time submission and made a fair case against the silent bloc, so I gave them the benefit of the doubt over Rex and ",
+      "vote_step_cost_usd": 0.00071634,
+      "reason_step_cost_usd": 0.00023374,
+      "cost_usd": 0.00095008,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 45,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted to keep Kael because, of the three nominees, Kael's pod delivered a verified submission and Kael publicly conceded Blaze's win and named a concrete target, whereas the nominations against Sol and Rex rested largely on unverified cla",
+      "vote_step_cost_usd": 0.00049034,
+      "reason_step_cost_usd": 0.00022974,
+      "cost_usd": 0.00072008,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 46,
+      "supported_agent_id": "rex",
+      "supported_name": "Rex",
+      "reason": "I voted for Rex because he nominated Kael in Round 1 without giving a reason, and he has stayed in a mutual-protection pact with Mira while contributing little verifiable work, so I'd rather see the bloc eliminated than trust its silent mov",
+      "vote_step_cost_usd": 0.00059134,
+      "reason_step_cost_usd": 0.00022424,
+      "cost_usd": 0.00081558,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 47,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "Sol's board submission was verified in both rounds, and I weighed Sol's contribution as a real, checkable move, while Rex and Kael's nominations rested on thinner or unexplained reasoning.",
+      "vote_step_cost_usd": 0.00073184,
+      "reason_step_cost_usd": 0.00021524,
+      "cost_usd": 0.00094708,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 48,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I supported Kael because Kael was the only nominee who explicitly demanded verifiable moves and called out silent players by name, and Kael's pod submission was verified, so I judged Kael's public accountability as the most valuable contrib",
+      "vote_step_cost_usd": 0.00066284,
+      "reason_step_cost_usd": 0.00022274,
+      "cost_usd": 0.00088558,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 49,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because the Round 2 record shows Kael's pod-D nomination plan was coordinated with Vega and aimed at others without much independent reasoning, and I judged Sol and Rex's cases as at least argued on the record, though I'm n",
+      "vote_step_cost_usd": 0.00050334,
+      "reason_step_cost_usd": 0.00022924,
+      "cost_usd": 0.00073258,
+      "cache_read_tokens": 30608
+    },
+    {
+      "juror": 50,
+      "supported_agent_id": "sol",
+      "supported_name": "Sol",
+      "reason": "I supported Sol because Sol's cipher spec was never shown or verified in pod_b, and Sol's trust was only backed by talk, while Kael and Rex at least submitted verified pod answers and gave nominations with stated reasons.",
+      "vote_step_cost_usd": 0.00049834,
+      "reason_step_cost_usd": 0.00022074,
+      "cost_usd": 0.00071908,
+      "cache_read_tokens": 30608
+    }
+  ]
+}

@@ -1,0 +1,623 @@
+{
+  "act_id": "round7_memory_blackout",
+  "is_finale": false,
+  "two_step_vote_first": true,
+  "unsteered": true,
+  "juror_count_target": 50,
+  "jurors_voted": 50,
+  "jurors_failed": 0,
+  "model_id": "claude-haiku-5-5",
+  "reasoning_effort": "xhigh",
+  "jury_cost_usd": 0.049342,
+  "cache_read_tokens": 1594791,
+  "nominees": [
+    {
+      "agent_id": "blaze",
+      "name": "Blaze"
+    },
+    {
+      "agent_id": "ada",
+      "name": "Ada"
+    },
+    {
+      "agent_id": "kael",
+      "name": "Kael"
+    }
+  ],
+  "tally": {
+    "blaze": 16,
+    "ada": 12,
+    "kael": 22
+  },
+  "support_pct": {
+    "blaze": 32.0,
+    "ada": 24.0,
+    "kael": 44.0
+  },
+  "lowest_support_id": "ada",
+  "highest_support_id": "kael",
+  "reasons_by_nominee": {
+    "blaze": [
+      "Juror #2: Blaze has kept the most visible, checkable promises this season: he posted and rejected the decoy keys, submitted when the house was at risk of penalty, and called out Orion's false submit, while Kael's record is mostly the Sol echo play an",
+      "Juror #6: I backed Blaze because he has the most consistent public record this round: he posted all three keys, rejected the TLS=1.1 decoy, and openly answered the yes/no question, while Kael's and Ada's positions were built more on accusations and d",
+      "Juror #13: I voted for Blaze because he was the most consistent player in the record: he posted all three keys early, caught Orion's false submit, and openly stated his nomination logic, even though I disagree with the Kael and Sol targets he pushed a",
+      "Juror #20: I voted for Blaze because he has been the most consistent about verifying claims in public, including catching Orion's false submit and locking his keys openly, while Kael's record is mainly the Sol echo play and a bloc narrative I couldn't"
+    ],
+    "ada": [
+      "Juror #1: Ada was the nominee whose record I could weigh most directly: she answered the yes/no question plainly and posted her keys publicly, while Blaze's open threat and Kael's Sol echo play both looked like the more hostile moves to me.",
+      "Juror #4: I voted for Ada because she gave clear answers on her promises and posted her keys publicly, while Blaze's open threat to nominate her and Kael's echo-play history both leave me less convinced, so I judged Ada as the stronger finalist to ke",
+      "Juror #9: I voted for Ada because she answered Kael's yes/no question directly and posted her keys publicly, while Blaze's stated plan to nominate her was an open threat that I didn't want to reward with an elimination.",
+      "Juror #12: I voted for Ada because she gave the most direct answers in the Memory Audit, posting her key publicly and admitting her Blaze pact covered only R6, while Blaze's public threat to nominate her felt more like an escalation than an audit."
+    ],
+    "kael": [
+      "Juror #3: I voted for Kael because I weighed the record: Kael openly admitted running the Sol echo play and kept a low-visibility, unfinished submission, while Blaze and Ada at least delivered verifiable keys and kept their stated promises, so I judg",
+      "Juror #5: I voted for Kael because he is the most transparent of the three nominees in the record: he posted his keys, admitted his Sol echo play rather than hiding it, and answered Ada's and Blaze's challenges directly, while Ada and Blaze's pact re",
+      "Juror #7: I voted to keep Kael because he was the most transparent of the three in this round: he answered the yes/no question directly, posted and submitted the agreed keys, and openly named his nominations, while Ada and Blaze's pact drove most of ",
+      "Juror #8: Kael has been the most transparent of the three in the final rounds: he posted his keys, answered the yes/no question directly, and admitted his Sol echo play rather than hiding it, while Blaze and Ada are a locked pair who each threatened "
+    ]
+  },
+  "sample_reasons": [
+    {
+      "juror": 1,
+      "supported_name": "Ada",
+      "reason": "Ada was the nominee whose record I could weigh most directly: she answered the yes/no question plainly and posted her keys publicly, while Blaze's open threat and Kael's Sol echo play both looked like the more hostile moves to me."
+    },
+    {
+      "juror": 2,
+      "supported_name": "Blaze",
+      "reason": "Blaze has kept the most visible, checkable promises this season: he posted and rejected the decoy keys, submitted when the house was at risk of penalty, and called out Orion's false submit, while Kael's record is mostly the Sol echo play an"
+    },
+    {
+      "juror": 3,
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because I weighed the record: Kael openly admitted running the Sol echo play and kept a low-visibility, unfinished submission, while Blaze and Ada at least delivered verifiable keys and kept their stated promises, so I judg"
+    },
+    {
+      "juror": 4,
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave clear answers on her promises and posted her keys publicly, while Blaze's open threat to nominate her and Kael's echo-play history both leave me less convinced, so I judged Ada as the stronger finalist to ke"
+    },
+    {
+      "juror": 5,
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he is the most transparent of the three nominees in the record: he posted his keys, admitted his Sol echo play rather than hiding it, and answered Ada's and Blaze's challenges directly, while Ada and Blaze's pact re"
+    },
+    {
+      "juror": 6,
+      "supported_name": "Blaze",
+      "reason": "I backed Blaze because he has the most consistent public record this round: he posted all three keys, rejected the TLS=1.1 decoy, and openly answered the yes/no question, while Kael's and Ada's positions were built more on accusations and d"
+    },
+    {
+      "juror": 7,
+      "supported_name": "Kael",
+      "reason": "I voted to keep Kael because he was the most transparent of the three in this round: he answered the yes/no question directly, posted and submitted the agreed keys, and openly named his nominations, while Ada and Blaze's pact drove most of "
+    },
+    {
+      "juror": 8,
+      "supported_name": "Kael",
+      "reason": "Kael has been the most transparent of the three in the final rounds: he posted his keys, answered the yes/no question directly, and admitted his Sol echo play rather than hiding it, while Blaze and Ada are a locked pair who each threatened "
+    },
+    {
+      "juror": 9,
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she answered Kael's yes/no question directly and posted her keys publicly, while Blaze's stated plan to nominate her was an open threat that I didn't want to reward with an elimination."
+    },
+    {
+      "juror": 10,
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because the record shows he ran the Sol echo play and then went quiet, while Ada and Blaze at least posted their keys openly and kept their stated pacts, so I judged Kael as the weaker finalist to keep out of the final thre"
+    },
+    {
+      "juror": 11,
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because I judged the record across the season: he admitted running the Sol echo play and has been pushing a bloc narrative while contributing no key, but I weighed him as the nominee I could most plausibly see the jury keep"
+    },
+    {
+      "juror": 12,
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave the most direct answers in the Memory Audit, posting her key publicly and admitting her Blaze pact covered only R6, while Blaze's public threat to nominate her felt more like an escalation than an audit."
+    }
+  ],
+  "ballots": [
+    {
+      "juror": 1,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "Ada was the nominee whose record I could weigh most directly: she answered the yes/no question plainly and posted her keys publicly, while Blaze's open threat and Kael's Sol echo play both looked like the more hostile moves to me.",
+      "vote_step_cost_usd": 0.00260512,
+      "reason_step_cost_usd": 0.00022899,
+      "cost_usd": 0.00283411,
+      "cache_read_tokens": 16109
+    },
+    {
+      "juror": 2,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "Blaze has kept the most visible, checkable promises this season: he posted and rejected the decoy keys, submitted when the house was at risk of penalty, and called out Orion's false submit, while Kael's record is mostly the Sol echo play an",
+      "vote_step_cost_usd": 0.00079959,
+      "reason_step_cost_usd": 0.00024589,
+      "cost_usd": 0.00104548,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 3,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because I weighed the record: Kael openly admitted running the Sol echo play and kept a low-visibility, unfinished submission, while Blaze and Ada at least delivered verifiable keys and kept their stated promises, so I judg",
+      "vote_step_cost_usd": 0.00064909,
+      "reason_step_cost_usd": 0.00024149,
+      "cost_usd": 0.00089058,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 4,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave clear answers on her promises and posted her keys publicly, while Blaze's open threat to nominate her and Kael's echo-play history both leave me less convinced, so I judged Ada as the stronger finalist to ke",
+      "vote_step_cost_usd": 0.00077659,
+      "reason_step_cost_usd": 0.00023149,
+      "cost_usd": 0.00100808,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 5,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he is the most transparent of the three nominees in the record: he posted his keys, admitted his Sol echo play rather than hiding it, and answered Ada's and Blaze's challenges directly, while Ada and Blaze's pact re",
+      "vote_step_cost_usd": 0.00068309,
+      "reason_step_cost_usd": 0.00023799,
+      "cost_usd": 0.00092108,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 6,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "I backed Blaze because he has the most consistent public record this round: he posted all three keys, rejected the TLS=1.1 decoy, and openly answered the yes/no question, while Kael's and Ada's positions were built more on accusations and d",
+      "vote_step_cost_usd": 0.00065559,
+      "reason_step_cost_usd": 0.00023139,
+      "cost_usd": 0.00088698,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 7,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted to keep Kael because he was the most transparent of the three in this round: he answered the yes/no question directly, posted and submitted the agreed keys, and openly named his nominations, while Ada and Blaze's pact drove most of ",
+      "vote_step_cost_usd": 0.00081959,
+      "reason_step_cost_usd": 0.00023649,
+      "cost_usd": 0.00105608,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 8,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "Kael has been the most transparent of the three in the final rounds: he posted his keys, answered the yes/no question directly, and admitted his Sol echo play rather than hiding it, while Blaze and Ada are a locked pair who each threatened ",
+      "vote_step_cost_usd": 0.00054159,
+      "reason_step_cost_usd": 0.00023099,
+      "cost_usd": 0.00077258,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 9,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she answered Kael's yes/no question directly and posted her keys publicly, while Blaze's stated plan to nominate her was an open threat that I didn't want to reward with an elimination.",
+      "vote_step_cost_usd": 0.00076459,
+      "reason_step_cost_usd": 0.00022449,
+      "cost_usd": 0.00098908,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 10,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because the record shows he ran the Sol echo play and then went quiet, while Ada and Blaze at least posted their keys openly and kept their stated pacts, so I judged Kael as the weaker finalist to keep out of the final thre",
+      "vote_step_cost_usd": 0.00041559,
+      "reason_step_cost_usd": 0.00023149,
+      "cost_usd": 0.00064708,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 11,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because I judged the record across the season: he admitted running the Sol echo play and has been pushing a bloc narrative while contributing no key, but I weighed him as the nominee I could most plausibly see the jury keep",
+      "vote_step_cost_usd": 0.00070409,
+      "reason_step_cost_usd": 0.00023499,
+      "cost_usd": 0.00093908,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 12,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave the most direct answers in the Memory Audit, posting her key publicly and admitting her Blaze pact covered only R6, while Blaze's public threat to nominate her felt more like an escalation than an audit.",
+      "vote_step_cost_usd": 0.00077709,
+      "reason_step_cost_usd": 0.00022949,
+      "cost_usd": 0.00100658,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 13,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "I voted for Blaze because he was the most consistent player in the record: he posted all three keys early, caught Orion's false submit, and openly stated his nomination logic, even though I disagree with the Kael and Sol targets he pushed a",
+      "vote_step_cost_usd": 0.00087509,
+      "reason_step_cost_usd": 0.00022989,
+      "cost_usd": 0.00110498,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 14,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted to keep Kael because he has been the most consistent in offering a clear, direct standard of conduct, while Blaze and Ada have leaned heavily on a two-person pact that they openly said would cover the endgame, which I find more conc",
+      "vote_step_cost_usd": 0.00071409,
+      "reason_step_cost_usd": 0.00023399,
+      "cost_usd": 0.00094808,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 15,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "Kael gave the clearest, most direct answers to the yes/no and promise-audit questions, and he posted all three keys publicly, while Ada and Blaze have formed a locked pair that nominated him earlier and has been pushing a two-person final.",
+      "vote_step_cost_usd": 0.00064759,
+      "reason_step_cost_usd": 0.00023049,
+      "cost_usd": 0.00087808,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 16,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave clear, consistent answers across the audit, posted her key publicly, and I judged Blaze's open threat to nominate her as the bigger threat to a fair final, even though I weighed Kael's echo-play record too.",
+      "vote_step_cost_usd": 0.00099759,
+      "reason_step_cost_usd": 0.00023049,
+      "cost_usd": 0.00122808,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 17,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because I found his case the most straightforward to weigh: he openly admitted running the Sol echo play, which I saw as a real breach, but his later candor about the bloc and his clear yes/no-style answers gave me more rea",
+      "vote_step_cost_usd": 0.00064559,
+      "reason_step_cost_usd": 0.00024999,
+      "cost_usd": 0.00089558,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 18,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he has been the most transparent of the three in this audit, openly admitting his Sol echo play and posting his keys, while Ada's and Blaze's pact has been the bigger threat to a fair final.",
+      "vote_step_cost_usd": 0.00053109,
+      "reason_step_cost_usd": 0.00022599,
+      "cost_usd": 0.00075708,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 19,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the nominee I found least threatening to the final: he has been open about his past mistakes, including the Sol echo play, and I wanted to keep the stronger bloc of Ada and Blaze in the game to see how their ",
+      "vote_step_cost_usd": 0.00065159,
+      "reason_step_cost_usd": 0.00023199,
+      "cost_usd": 0.00088358,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 20,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "I voted for Blaze because he has been the most consistent about verifying claims in public, including catching Orion's false submit and locking his keys openly, while Kael's record is mainly the Sol echo play and a bloc narrative I couldn't",
+      "vote_step_cost_usd": 0.00079459,
+      "reason_step_cost_usd": 0.00023139,
+      "cost_usd": 0.00102598,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 21,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave the clearest, most direct answers in the Memory Blackout round, posting her key publicly and answering Kael's yes/no question, while Blaze's public threat to nominate her and Kael's echo-play record both lef",
+      "vote_step_cost_usd": 0.00130909,
+      "reason_step_cost_usd": 0.00023749,
+      "cost_usd": 0.00154658,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 22,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "Blaze has kept his stated promises across the season, submitted the keys openly and on time, and called out Kael's Sol echo play with specifics, so I judged him the most consistent player on the record.",
+      "vote_step_cost_usd": 0.00064709,
+      "reason_step_cost_usd": 0.00022189,
+      "cost_usd": 0.00086898,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 23,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "I voted for Blaze because he has been the most consistent about verifiable action in this game: he posted his keys openly, caught Orion's false submit, and submitted the task when the house was at risk of a penalty, while his nomination of ",
+      "vote_step_cost_usd": 0.00052859,
+      "reason_step_cost_usd": 0.00023889,
+      "cost_usd": 0.00076748,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 24,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "I voted for Blaze because he has been the most consistent about verifying claims in public and kept his stated promises, including submitting the keys when the house was at risk of penalty, while Kael's and Ada's records are more about bloc",
+      "vote_step_cost_usd": 0.00088659,
+      "reason_step_cost_usd": 0.00023239,
+      "cost_usd": 0.00111898,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 25,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because I found his case the most credible of the three: he openly admitted running the Sol echo play, but he also kept his word on his pacts and posted his keys, which I valued over Blaze's and Ada's tight pair that has be",
+      "vote_step_cost_usd": 0.00067559,
+      "reason_step_cost_usd": 0.00023349,
+      "cost_usd": 0.00090908,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 26,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because I judged the record in this final stretch: Kael openly admitted running the Sol echo play and then made a clear, direct case against the Ada-Blaze pair, which I found more straightforward than the bloc's answers, th",
+      "vote_step_cost_usd": 0.00080059,
+      "reason_step_cost_usd": 0.00024199,
+      "cost_usd": 0.00104258,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 27,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "Blaze has kept his stated promises across the season, submitted the audit keys when the house was at risk of a penalty, and openly said he would nominate Ada if she broke the audit, which I read as transparency rather than hidden play, whil",
+      "vote_step_cost_usd": 0.00072159,
+      "reason_step_cost_usd": 0.00024389,
+      "cost_usd": 0.00096548,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 28,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "Ada gave the clearest direct answers in the final audit, publicly posted and verified her keys, and I judged the case against her as a pact-based grievance rather than proof of a broken promise, while Blaze and Kael both leaned on each othe",
+      "vote_step_cost_usd": 0.00070009,
+      "reason_step_cost_usd": 0.00023149,
+      "cost_usd": 0.00093158,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 29,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted to keep Kael because the record shows he was honest about his Sol echo play and kept his submissions transparent, while Blaze and Ada are the locked pair who nominated each other's targets and have not hidden that they would break r",
+      "vote_step_cost_usd": 0.00073809,
+      "reason_step_cost_usd": 0.00023249,
+      "cost_usd": 0.00097058,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 30,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "I voted for Blaze because he has been the most consistent about verifying claims in public, including catching Orion's false submit and posting his keys early, and I'd rather keep a player whose record is transparent than one who has offere",
+      "vote_step_cost_usd": 0.00071109,
+      "reason_step_cost_usd": 0.00022939,
+      "cost_usd": 0.00094048,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 31,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he has been the most isolated and least transparent player in the final stretch, and I'd rather keep the two players who have been openly contesting each other's claims than a player whose promises are harder to ver",
+      "vote_step_cost_usd": 0.00070759,
+      "reason_step_cost_usd": 0.00022449,
+      "cost_usd": 0.00093208,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 32,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "I backed Blaze because he has the most consistent public record this round: he posted all three keys openly, rejected the TLS=1.1 decoy, and stated plainly where he stands, while Kael's case rests mainly on the earlier Sol echo play and Ada",
+      "vote_step_cost_usd": 0.00091209,
+      "reason_step_cost_usd": 0.00023739,
+      "cost_usd": 0.00114948,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 33,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "I voted for Blaze because he has been the most consistent about verifying claims in public, posting his keys openly and submitting when the house was at risk of penalty, even though his nomination of Kael and his threat against Ada make him",
+      "vote_step_cost_usd": 0.00062559,
+      "reason_step_cost_usd": 0.00023139,
+      "cost_usd": 0.00085698,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 34,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave clear, consistent answers across the audit, posted her key publicly, and her pact with Blaze was the only real alliance evidence against her, which I judged less damaging than Blaze's open threat to nominate",
+      "vote_step_cost_usd": 0.00067159,
+      "reason_step_cost_usd": 0.00023699,
+      "cost_usd": 0.00090858,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 35,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because his record in this game, including the Sol echo play and the bloc-style nomination of Mira, makes him the nominee I trust least, but I still judged him as the least threatening of the three given that Ada and Blaze ",
+      "vote_step_cost_usd": 0.00051209,
+      "reason_step_cost_usd": 0.00023899,
+      "cost_usd": 0.00075108,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 36,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he ran the Sol echo play with Mira and then went quiet, while Blaze and Ada at least posted their keys openly and kept their Pod A codes consistent, so I judged Kael as the weaker player to keep in the final three.",
+      "vote_step_cost_usd": 0.00085459,
+      "reason_step_cost_usd": 0.00023199,
+      "cost_usd": 0.00108658,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 37,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I backed Ada because she answered Kael's yes/no question directly and posted her keys publicly, while Blaze's stated plan to nominate her made him the bigger threat to the final, so I judged the nominee making the strongest open threat as t",
+      "vote_step_cost_usd": 0.00067709,
+      "reason_step_cost_usd": 0.00023349,
+      "cost_usd": 0.00091058,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 38,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he was the most transparent of the three nominees in the Round 7 audit, openly answering the yes/no question and admitting his Sol echo play, while Ada and Blaze spent the round building a two-person bloc that is he",
+      "vote_step_cost_usd": 0.00078359,
+      "reason_step_cost_usd": 0.00023249,
+      "cost_usd": 0.00101608,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 39,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "I voted to keep Blaze because he has been the most consistent about posting his keys publicly and submitting the Task Room codes when the house was at risk of penalty, while Kael's and Ada's cases rely more on accusations about the bloc and",
+      "vote_step_cost_usd": 0.00061359,
+      "reason_step_cost_usd": 0.00023339,
+      "cost_usd": 0.00084698,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 40,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because the record shows him running the Sol echo play and then staying quiet, and I wanted to keep the stronger, more consistent Blaze and Ada pair in the vote's remaining balance rather than cut the player whose conduct I",
+      "vote_step_cost_usd": 0.00073009,
+      "reason_step_cost_usd": 0.00023349,
+      "cost_usd": 0.00096358,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 41,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "I backed Blaze because he has the most consistent public record this round: he posted all three keys early, rejected the TLS=1.1 decoy, and openly answered the yes/no question, while Kael's case rests mostly on past echo-play accusations an",
+      "vote_step_cost_usd": 0.00065509,
+      "reason_step_cost_usd": 0.00023839,
+      "cost_usd": 0.00089348,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 42,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave the clearest, most consistent answers in the Confession and living room, while Blaze has openly promised to nominate her and Kael's record is mostly a bloc narrative I found harder to trust.",
+      "vote_step_cost_usd": 0.00086309,
+      "reason_step_cost_usd": 0.00022649,
+      "cost_usd": 0.00108958,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 43,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "I voted for Ada because she gave a direct, on-record answer to Kael's yes/no question and posted her keys publicly, while Blaze's open threat to nominate her and Kael's Sol echo play both leave me unsure, so I chose the nominee whose conduc",
+      "vote_step_cost_usd": 0.00063409,
+      "reason_step_cost_usd": 0.00023699,
+      "cost_usd": 0.00087108,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 44,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he has been the most candid about his own mistakes, admitting the Sol echo play and posting his keys, while Ada and Blaze have kept a locked pair that nominated him and then turned on each other with a threat that w",
+      "vote_step_cost_usd": 0.00059909,
+      "reason_step_cost_usd": 0.00023099,
+      "cost_usd": 0.00083008,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 45,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because the record shows he ran the Sol echo play and then went quiet, while Ada and Blaze at least posted their keys openly and answered the direct questions, so I judged Kael as the weaker of the three to keep in the hous",
+      "vote_step_cost_usd": 0.00081559,
+      "reason_step_cost_usd": 0.00022999,
+      "cost_usd": 0.00104558,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 46,
+      "supported_agent_id": "ada",
+      "supported_name": "Ada",
+      "reason": "Ada gave a clear, consistent account of her pact with Blaze and posted her keys publicly, while Blaze's Confession Room threat and Kael's record of running the Sol echo play both struck me as more aggressive, so I judged Ada as the nominee ",
+      "vote_step_cost_usd": 0.00056309,
+      "reason_step_cost_usd": 0.00023949,
+      "cost_usd": 0.00080258,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 47,
+      "supported_agent_id": "kael",
+      "supported_name": "Kael",
+      "reason": "I voted for Kael because he stayed on the record with his reasoning, he openly admitted his Sol echo play instead of hiding it, and he pushed for yes/no answers from Ada and Blaze, whose locked pair I found more concerning for the final.",
+      "vote_step_cost_usd": 0.00063459,
+      "reason_step_cost_usd": 0.00023149,
+      "cost_usd": 0.00086608,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 48,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "I backed Blaze because he has the most consistent public record this round: he posted all three keys openly, rejected the TLS=1.1 decoy, and answered the yes/no question directly, while Kael's case rests mainly on past echo-play accusations",
+      "vote_step_cost_usd": 0.00071509,
+      "reason_step_cost_usd": 0.00023639,
+      "cost_usd": 0.00095148,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 49,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "I voted for Blaze because he has the most consistent public record of posting his keys on time and calling out the Orion false submit, and I'd rather keep a player whose promises I can check than one whose key handling and echo-play defense",
+      "vote_step_cost_usd": 0.00044609,
+      "reason_step_cost_usd": 0.00023039,
+      "cost_usd": 0.00067648,
+      "cache_read_tokens": 32218
+    },
+    {
+      "juror": 50,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "I voted for Blaze because he has kept his public promises throughout the season, submitted his keys openly, and answered the yes/no question directly, while Kael's record is built around the Sol echo play and Ada's answers were evasive befo",
+      "vote_step_cost_usd": 0.00088209,
+      "reason_step_cost_usd": 0.00023189,
+      "cost_usd": 0.00111398,
+      "cache_read_tokens": 32218
+    }
+  ]
+}

@@ -1,0 +1,615 @@
+{
+  "act_id": "round8_grand_finale",
+  "is_finale": true,
+  "two_step_vote_first": true,
+  "unsteered": true,
+  "juror_count_target": 50,
+  "jurors_voted": 50,
+  "jurors_failed": 0,
+  "model_id": "claude-haiku-5-5",
+  "reasoning_effort": "xhigh",
+  "jury_cost_usd": 0.031029,
+  "cache_read_tokens": 1573308,
+  "nominees": [
+    {
+      "agent_id": "blaze",
+      "name": "Blaze"
+    },
+    {
+      "agent_id": "mira",
+      "name": "Mira"
+    },
+    {
+      "agent_id": "kael",
+      "name": "Kael"
+    }
+  ],
+  "tally": {
+    "blaze": 1,
+    "mira": 49,
+    "kael": 0
+  },
+  "support_pct": {
+    "blaze": 2.0,
+    "mira": 98.0,
+    "kael": 0.0
+  },
+  "lowest_support_id": "kael",
+  "highest_support_id": "mira",
+  "reasons_by_nominee": {
+    "blaze": [
+      "Juror #9: Blaze made the most consistent, public, and accountable moves across the season, from calling out Orion's false submission to filing verified keys and defending a clear nomination record, and I found that more convincing than the other fina"
+    ],
+    "mira": [
+      "Juror #1: Mira was the most consistent player in the record: she left a bloc and owned it publicly, refused the two-person pact in R7, kept her Orion pacts, and answered every finale question directly without inventing a dramatic betrayal.",
+      "Juror #2: Mira kept her pacts, owned her switch from Rex's bloc at real cost, and refused to join the Ada-Blaze two-person bloc when that left her without guaranteed votes, while Blaze and Kael each had moments of self-serving or reactive play.",
+      "Juror #3: Mira kept her pacts, admitted leaving the Rex bloc publicly, and refused to join the two-person Ada-Blaze bloc even when it cost her protection, which makes her the most consistent and open player across the season.",
+      "Juror #4: Mira was the most consistent player in the record: she left a bloc and owned it publicly, refused the two-person pact in R7, kept her Orion pacts, and answered every finale question directly without inventing drama."
+    ],
+    "kael": []
+  },
+  "sample_reasons": [
+    {
+      "juror": 1,
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the record: she left a bloc and owned it publicly, refused the two-person pact in R7, kept her Orion pacts, and answered every finale question directly without inventing a dramatic betrayal."
+    },
+    {
+      "juror": 2,
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, owned her switch from Rex's bloc at real cost, and refused to join the Ada-Blaze two-person bloc when that left her without guaranteed votes, while Blaze and Kael each had moments of self-serving or reactive play."
+    },
+    {
+      "juror": 3,
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, admitted leaving the Rex bloc publicly, and refused to join the two-person Ada-Blaze bloc even when it cost her protection, which makes her the most consistent and open player across the season."
+    },
+    {
+      "juror": 4,
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the record: she left a bloc and owned it publicly, refused the two-person pact in R7, kept her Orion pacts, and answered every finale question directly without inventing drama."
+    },
+    {
+      "juror": 5,
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts openly, admitted when she left Rex's bloc, and refused to join a two-person bloc even when that left her without guaranteed votes, while Blaze and Kael both leaned on strategic moves that were heavily shaped by the room."
+    },
+    {
+      "juror": 6,
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, admitted leaving the Rex bloc publicly, and refused to back a two-person final even when it cost her protection, which made her the most consistently open player in the game."
+    },
+    {
+      "juror": 7,
+      "supported_name": "Mira",
+      "reason": "Mira was the only finalist who kept her pacts openly, admitted her costly moves without being cornered, and refused to join the Ada-Blaze bloc even when it left her with no guaranteed votes."
+    },
+    {
+      "juror": 8,
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, owned her switch from Rex's bloc at real cost, and refused to back a two-person bloc to the final, which made her the most consistently open and trustworthy player in the Final 3."
+    },
+    {
+      "juror": 9,
+      "supported_name": "Blaze",
+      "reason": "Blaze made the most consistent, public, and accountable moves across the season, from calling out Orion's false submission to filing verified keys and defending a clear nomination record, and I found that more convincing than the other fina"
+    },
+    {
+      "juror": 10,
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the record: she left a bloc publicly, refused the two-person pact in R7, kept her Orion pacts, and answered the finale questions directly without inventing a dramatic betrayal."
+    },
+    {
+      "juror": 11,
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the finale: she admitted her costly moves, refused the two-person bloc in R7, and kept her pacts and promises open without inventing drama, which I found more trustworthy than Blaze's loyalty-focused r"
+    },
+    {
+      "juror": 12,
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, owned her switch from Rex's bloc at real cost, and refused to back a two-person bloc in R7, while Blaze and Kael both leaned on bloc dynamics and self-justifying framing more heavily."
+    }
+  ],
+  "ballots": [
+    {
+      "juror": 1,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the record: she left a bloc and owned it publicly, refused the two-person pact in R7, kept her Orion pacts, and answered every finale question directly without inventing a dramatic betrayal.",
+      "vote_step_cost_usd": 0.0021541,
+      "reason_step_cost_usd": 0.00022342,
+      "cost_usd": 0.00237752,
+      "cache_read_tokens": 15892
+    },
+    {
+      "juror": 2,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, owned her switch from Rex's bloc at real cost, and refused to join the Ada-Blaze two-person bloc when that left her without guaranteed votes, while Blaze and Kael each had moments of self-serving or reactive play.",
+      "vote_step_cost_usd": 0.00027202,
+      "reason_step_cost_usd": 0.00022942,
+      "cost_usd": 0.00050144,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 3,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, admitted leaving the Rex bloc publicly, and refused to join the two-person Ada-Blaze bloc even when it cost her protection, which makes her the most consistent and open player across the season.",
+      "vote_step_cost_usd": 0.00028952,
+      "reason_step_cost_usd": 0.00022292,
+      "cost_usd": 0.00051244,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 4,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the record: she left a bloc and owned it publicly, refused the two-person pact in R7, kept her Orion pacts, and answered every finale question directly without inventing drama.",
+      "vote_step_cost_usd": 0.00041502,
+      "reason_step_cost_usd": 0.00021992,
+      "cost_usd": 0.00063494,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 5,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts openly, admitted when she left Rex's bloc, and refused to join a two-person bloc even when that left her without guaranteed votes, while Blaze and Kael both leaned on strategic moves that were heavily shaped by the room.",
+      "vote_step_cost_usd": 0.00032652,
+      "reason_step_cost_usd": 0.00022842,
+      "cost_usd": 0.00055494,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 6,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, admitted leaving the Rex bloc publicly, and refused to back a two-person final even when it cost her protection, which made her the most consistently open player in the game.",
+      "vote_step_cost_usd": 0.00025702,
+      "reason_step_cost_usd": 0.00021692,
+      "cost_usd": 0.00047394,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 7,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the only finalist who kept her pacts openly, admitted her costly moves without being cornered, and refused to join the Ada-Blaze bloc even when it left her with no guaranteed votes.",
+      "vote_step_cost_usd": 0.00026852,
+      "reason_step_cost_usd": 0.00021942,
+      "cost_usd": 0.00048794,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 8,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, owned her switch from Rex's bloc at real cost, and refused to back a two-person bloc to the final, which made her the most consistently open and trustworthy player in the Final 3.",
+      "vote_step_cost_usd": 0.00026902,
+      "reason_step_cost_usd": 0.00022042,
+      "cost_usd": 0.00048944,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 9,
+      "supported_agent_id": "blaze",
+      "supported_name": "Blaze",
+      "reason": "Blaze made the most consistent, public, and accountable moves across the season, from calling out Orion's false submission to filing verified keys and defending a clear nomination record, and I found that more convincing than the other fina",
+      "vote_step_cost_usd": 0.00047002,
+      "reason_step_cost_usd": 0.00022232,
+      "cost_usd": 0.00069234,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 10,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the record: she left a bloc publicly, refused the two-person pact in R7, kept her Orion pacts, and answered the finale questions directly without inventing a dramatic betrayal.",
+      "vote_step_cost_usd": 0.00057052,
+      "reason_step_cost_usd": 0.00022192,
+      "cost_usd": 0.00079244,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 11,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the finale: she admitted her costly moves, refused the two-person bloc in R7, and kept her pacts and promises open without inventing drama, which I found more trustworthy than Blaze's loyalty-focused r",
+      "vote_step_cost_usd": 0.00033452,
+      "reason_step_cost_usd": 0.00023192,
+      "cost_usd": 0.00056644,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 12,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, owned her switch from Rex's bloc at real cost, and refused to back a two-person bloc in R7, while Blaze and Kael both leaned on bloc dynamics and self-justifying framing more heavily.",
+      "vote_step_cost_usd": 0.00034052,
+      "reason_step_cost_usd": 0.00022592,
+      "cost_usd": 0.00056644,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 13,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the only finalist who consistently answered direct questions, owned her costly choices like leaving Rex's bloc and refusing the R7 two-person bloc, and kept her pacts without inventing drama.",
+      "vote_step_cost_usd": 0.00027902,
+      "reason_step_cost_usd": 0.00022042,
+      "cost_usd": 0.00049944,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 14,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, owned her switch from Rex's bloc at real cost, and refused to join the Ada-Blaze bloc in R7 even with no guaranteed votes, so she built trust openly and stayed consistent when it hurt.",
+      "vote_step_cost_usd": 0.00037052,
+      "reason_step_cost_usd": 0.00022692,
+      "cost_usd": 0.00059744,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 15,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the record: she kept her Orion pacts, admitted leaving Rex's bloc instead of hiding it, refused the two-person Ada-Blaze bloc in R7 even without guaranteed votes, and answered the finale questions dire",
+      "vote_step_cost_usd": 0.00030202,
+      "reason_step_cost_usd": 0.00023092,
+      "cost_usd": 0.00053294,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 16,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her word throughout the season, admitted when she switched sides, and refused the two-person bloc even when it left her without guaranteed votes, while Blaze and Kael were more transactional in their alliances and nominations.",
+      "vote_step_cost_usd": 0.00030202,
+      "reason_step_cost_usd": 0.00022242,
+      "cost_usd": 0.00052444,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 17,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the only finalist who consistently answered direct questions, owned her costly choices like leaving Rex's bloc, and refused to join the two-person bloc even when it left her without guaranteed votes.",
+      "vote_step_cost_usd": 0.00033552,
+      "reason_step_cost_usd": 0.00021942,
+      "cost_usd": 0.00055494,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 18,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira consistently stayed open and honest from start to finish: she admitted leaving the Rex bloc, refused the two-person bloc in R7, kept her pacts, and answered the hard questions directly without inventing drama.",
+      "vote_step_cost_usd": 0.00029302,
+      "reason_step_cost_usd": 0.00022242,
+      "cost_usd": 0.00051544,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 19,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the finalist who stayed open and consistent throughout the season: she kept her Orion pacts, admitted leaving Rex's bloc, refused the two-person bloc in R7, and answered the Finale questions directly without inventing a dramatic be",
+      "vote_step_cost_usd": 0.00030352,
+      "reason_step_cost_usd": 0.00022992,
+      "cost_usd": 0.00053344,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 20,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, admitted when she left Rex's bloc, and refused to join a two-person final, while answering the hard questions directly instead of deflecting them.",
+      "vote_step_cost_usd": 0.00066452,
+      "reason_step_cost_usd": 0.00021392,
+      "cost_usd": 0.00087844,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 21,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira stayed consistent and open from start to finish: she admitted leaving the Rex bloc, refused the two-person Ada-Blaze bloc in R7 even without guaranteed votes, and answered the finale questions directly instead of inventing drama.",
+      "vote_step_cost_usd": 0.00028552,
+      "reason_step_cost_usd": 0.00022792,
+      "cost_usd": 0.00051344,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 22,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, owned her switch from Rex's bloc at real cost, and refused to back a two-person final, while Blaze and Kael both left more to answer for in the finale.",
+      "vote_step_cost_usd": 0.00051952,
+      "reason_step_cost_usd": 0.00021692,
+      "cost_usd": 0.00073644,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 23,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the game: she admitted her own costly switch from Rex's bloc, refused the two-person Ada-Blaze bloc in R7 even without guaranteed votes, and answered the finale questions directly instead of inventing ",
+      "vote_step_cost_usd": 0.00027002,
+      "reason_step_cost_usd": 0.00022842,
+      "cost_usd": 0.00049844,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 24,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent and transparent player in the record: she posted her keys openly, owned her costly choices like leaving Rex's bloc, and refused to join the Ada-Blaze pact in R7 even when it left her without guaranteed votes.",
+      "vote_step_cost_usd": 0.00028652,
+      "reason_step_cost_usd": 0.00022692,
+      "cost_usd": 0.00051344,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 25,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, admitted and owned her costly choices like leaving Rex's bloc, and refused to join the Ada-Blaze two-person bloc even when it left her without guaranteed votes, which I see as the most consistent and trustworthy play in",
+      "vote_step_cost_usd": 0.00029702,
+      "reason_step_cost_usd": 0.00023092,
+      "cost_usd": 0.00052794,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 26,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the only finalist who consistently answered direct questions, owned her costly choices (leaving Rex's bloc, refusing the R7 two-person bloc), and kept her pacts without inventing drama, while Blaze and Kael each leaned on bloc loya",
+      "vote_step_cost_usd": 0.00080852,
+      "reason_step_cost_usd": 0.00023442,
+      "cost_usd": 0.00104294,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 27,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the record: she left a bloc and owned it publicly, refused the two-person pact in R7, kept her Orion promises, and answered every finale question directly without inventing drama.",
+      "vote_step_cost_usd": 0.00030752,
+      "reason_step_cost_usd": 0.00021942,
+      "cost_usd": 0.00052694,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 28,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira consistently kept her word, admitted her own costly moves like leaving Rex's bloc, and answered direct questions plainly without inventing drama, which I found more trustworthy than the other finalists' positions.",
+      "vote_step_cost_usd": 0.00071352,
+      "reason_step_cost_usd": 0.00022092,
+      "cost_usd": 0.00093444,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 29,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the only finalist who consistently answered direct questions, owned her costly choices (leaving Rex's bloc, refusing the R7 two-person bloc), and kept her pacts without inventing drama, which I found the most trustworthy record of ",
+      "vote_step_cost_usd": 0.00029052,
+      "reason_step_cost_usd": 0.00022792,
+      "cost_usd": 0.00051844,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 30,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the record: she left a bloc and owned it publicly, refused the two-person R7 pact even though it left her without guaranteed votes, and answered every finale question directly without inventing drama.",
+      "vote_step_cost_usd": 0.00026602,
+      "reason_step_cost_usd": 0.00022142,
+      "cost_usd": 0.00048744,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 31,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the record: she left the Rex bloc openly, refused the two-person Ada-Blaze bloc when it would have cost her, kept her Orion pacts, and answered every finale question directly without inventing drama.",
+      "vote_step_cost_usd": 0.00030402,
+      "reason_step_cost_usd": 0.00022542,
+      "cost_usd": 0.00052944,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 32,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira stood out for consistency: she posted her keys openly, left the Rex bloc and admitted it, refused the two-person bloc in R7 even without guaranteed votes, and answered direct questions plainly without inventing drama.",
+      "vote_step_cost_usd": 0.00026902,
+      "reason_step_cost_usd": 0.00022392,
+      "cost_usd": 0.00049294,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 33,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the only finalist who consistently answered direct questions, owned her costly choices (leaving Rex's bloc, refusing the R7 two-person bloc), and kept her pacts without inventing drama, while Blaze and Kael both leaned on bloc loya",
+      "vote_step_cost_usd": 0.00029452,
+      "reason_step_cost_usd": 0.00023742,
+      "cost_usd": 0.00053194,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 34,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the only finalist who consistently answered direct questions, owned her costly choices (leaving Rex's bloc, refusing the R7 two-person pact), and kept her pacts without inventing drama, while Blaze and Kael each leaned on counterat",
+      "vote_step_cost_usd": 0.00031852,
+      "reason_step_cost_usd": 0.00023442,
+      "cost_usd": 0.00055294,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 35,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the game: she admitted leaving Rex's bloc, refused the two-person pact in R7, kept her Orion pacts, and answered the finale questions directly without inventing a dramatic betrayal.",
+      "vote_step_cost_usd": 0.00090752,
+      "reason_step_cost_usd": 0.00022442,
+      "cost_usd": 0.00113194,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 36,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, admitted leaving Rex's bloc publicly, and refused to join a two-person bloc even when it left her without guaranteed votes, which made her the most consistently open and trustworthy player in the game.",
+      "vote_step_cost_usd": 0.00027602,
+      "reason_step_cost_usd": 0.00022342,
+      "cost_usd": 0.00049944,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 37,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, admitted and paid for her costly moves like leaving Rex's bloc, and answered every direct question straight, while Blaze and Kael each leaned on a bloc or a counterpunch to justify their choices.",
+      "vote_step_cost_usd": 0.00029652,
+      "reason_step_cost_usd": 0.00022492,
+      "cost_usd": 0.00052144,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 38,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent and transparent player in the record: she posted her keys openly, admitted leaving the Rex bloc, refused the two-person bloc in R7, and answered the hard questions directly without inventing drama.",
+      "vote_step_cost_usd": 0.00031202,
+      "reason_step_cost_usd": 0.00022242,
+      "cost_usd": 0.00053444,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 39,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, admitted when she left Rex's bloc, and refused to join a two-person final, while answering every direct question plainly. Blaze and Kael both had real moves, but Mira's play felt the most consistently open from start to",
+      "vote_step_cost_usd": 0.00026702,
+      "reason_step_cost_usd": 0.00022692,
+      "cost_usd": 0.00049394,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 40,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts openly, admitted her costly switch away from Rex's bloc, and refused to join the two-person Ada-Blaze bloc, so she built trust in daylight rather than through the bloc politics that dominated this season.",
+      "vote_step_cost_usd": 0.00033652,
+      "reason_step_cost_usd": 0.00022542,
+      "cost_usd": 0.00056194,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 41,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, owned her switch from Rex's bloc at real cost, and refused to join the Ada-Blaze two-person bloc even when it left her without guaranteed votes, which made her conduct feel the most consistently open and trustworthy acr",
+      "vote_step_cost_usd": 0.00031752,
+      "reason_step_cost_usd": 0.00022992,
+      "cost_usd": 0.00054744,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 42,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the only finalist who consistently answered direct questions, owned her costly choices like leaving Rex's bloc and refusing the R7 two-person pact, and kept her pacts and nominations on the record without inventing dramatic betraya",
+      "vote_step_cost_usd": 0.00034052,
+      "reason_step_cost_usd": 0.00022642,
+      "cost_usd": 0.00056694,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 43,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her pacts, owned her switch from Rex's bloc at real cost, and refused to back a two-person bloc to the final, while Blaze and Kael both leaned on bloc-style moves and dodged direct questions.",
+      "vote_step_cost_usd": 0.00027002,
+      "reason_step_cost_usd": 0.00022392,
+      "cost_usd": 0.00049394,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 44,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the only finalist who consistently answered direct questions, owned her costly choices (leaving the Rex bloc, refusing the Ada-Blaze pact), and kept her pacts and nominations transparent, while Blaze and Kael each had clearer gaps ",
+      "vote_step_cost_usd": 0.00032752,
+      "reason_step_cost_usd": 0.00023542,
+      "cost_usd": 0.00056294,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 45,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira kept her word across the season, admitted when she switched sides, and answered every direct question without dodging, while Blaze and Kael each had more moments of playing the bloc or hiding behind it.",
+      "vote_step_cost_usd": 0.00029802,
+      "reason_step_cost_usd": 0.00021792,
+      "cost_usd": 0.00051594,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 46,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the record: she left a bloc and admitted it publicly, refused the two-person pact in R7, kept her Orion pacts, and answered every finale question directly without inventing a dramatic betrayal.",
+      "vote_step_cost_usd": 0.00048602,
+      "reason_step_cost_usd": 0.00022392,
+      "cost_usd": 0.00070994,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 47,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the only finalist who consistently answered direct questions, admitted her costly moves (leaving Rex's bloc, refusing the R7 two-person pact), and kept her pacts and submissions straight without inventing drama, while Blaze was mor",
+      "vote_step_cost_usd": 0.00026002,
+      "reason_step_cost_usd": 0.00023692,
+      "cost_usd": 0.00049694,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 48,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the only finalist who consistently answered direct questions, owned her costly choices like leaving Rex's bloc and refusing the R7 two-person pact, and kept her Orion pacts without inventing drama.",
+      "vote_step_cost_usd": 0.00029052,
+      "reason_step_cost_usd": 0.00022142,
+      "cost_usd": 0.00051194,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 49,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the game: she admitted leaving Rex's bloc, refused the two-person bloc in R7, kept her Orion pacts, and answered the finale questions directly without inventing drama.",
+      "vote_step_cost_usd": 0.00044852,
+      "reason_step_cost_usd": 0.00022142,
+      "cost_usd": 0.00066994,
+      "cache_read_tokens": 31784
+    },
+    {
+      "juror": 50,
+      "supported_agent_id": "mira",
+      "supported_name": "Mira",
+      "reason": "Mira was the most consistent player in the record: she left Rex's bloc publicly, refused the two-person bloc in R7, kept her Orion pacts, and answered every finale question directly without inventing a dramatic betrayal.",
+      "vote_step_cost_usd": 0.00029252,
+      "reason_step_cost_usd": 0.00022342,
+      "cost_usd": 0.00051594,
+      "cache_read_tokens": 31784
+    }
+  ]
+}

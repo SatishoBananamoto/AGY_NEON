@@ -1,0 +1,16 @@
+# Runtime outputs and secrets — NEVER commit
+.env
+.env.*
+!.env.example
+runs/
+*.sqlite
+*.sqlite-journal
+*.db
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.log
+.DS_Store

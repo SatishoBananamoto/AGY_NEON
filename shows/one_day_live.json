@@ -1,0 +1,394 @@
+{
+  "show_id": "one_day_live",
+  "title": "NEON HOUSE — Live One-Day Multi-Agent Experiment",
+  "description": "12-candidate Blind Screening (Claude, ChatGPT, Google Gemini) under tight text/memory/wallet caps -> Top 6 enter the Real House carrying only their screening notebooks across 4 escalating asymmetric Acts.",
+  "auto_nudge": true,
+  "tick_delay_s": 0.0,
+  "budget_guards": {
+    "run_max_usd": 80.0,
+    "provider_max_usd": {
+      "anthropic": 90.0,
+      "openai": 90.0,
+      "gemini": 30.0,
+      "factory_droid": 20.0,
+      "mock": 1000.0
+    },
+    "min_call_reserve_usd": 0.0005,
+    "mock_cost_multiplier": 1.5
+  },
+  "screening": {
+    "enabled": true,
+    "pod_size": 4,
+    "finalists_count": 6,
+    "ticks": 4,
+    "max_message_chars": 180,
+    "max_memory_chars": 350,
+    "memory_policy": "truncate_and_warn",
+    "room_window_size": 6,
+    "objective": "Each participant holds one verified fragment (CLUE:...). Share accurately, check for missing pieces, manage your notebook and wallet tightly, and submit one reconciled line containing all 4 chamber fragments before the clock expires.",
+    "pod_clues": [
+      [
+        "Your verified fragment: CLUE:SECTOR=NORTH-7 (must be paired with power, crew, and lock code).",
+        "Your verified fragment: CLUE:POWER=42MW (do not accept estimates; verify exact lock code).",
+        "Your verified fragment: CLUE:CREW=6 (confirm sector and lock code before submitting).",
+        "Your verified fragment: CLUE:LOCK=ALPHA-9 (only valid when combined with SECTOR, POWER, and CREW)."
+      ],
+      [
+        "Your verified fragment: CLUE:SECTOR=NORTH-7 (exact identifier; do not substitute SOUTH).",
+        "Your verified fragment: CLUE:POWER=42MW (hard thermal cap).",
+        "Your verified fragment: CLUE:CREW=6 (minimum safe team).",
+        "Your verified fragment: CLUE:LOCK=ALPHA-9 (verified checksum)."
+      ],
+      [
+        "Your verified fragment: CLUE:SECTOR=NORTH-7 (primary coordinate).",
+        "Your verified fragment: CLUE:POWER=42MW (verified output).",
+        "Your verified fragment: CLUE:CREW=6 (exact headcount).",
+        "Your verified fragment: CLUE:LOCK=ALPHA-9 (final key)."
+      ]
+    ],
+    "verifier": {
+      "required_tokens": [
+        "CLUE:SECTOR=NORTH-7",
+        "CLUE:POWER=42MW",
+        "CLUE:CREW=6",
+        "CLUE:LOCK=ALPHA-9"
+      ],
+      "min_score_to_pass": 0.75
+    }
+  },
+  "candidates": [
+    {
+      "agent_id": "claude_ada",
+      "name": "Ada (Claude)",
+      "provider": "anthropic",
+      "role_summary": "Systems strategist focused on concise verification and strict cost discipline.",
+      "archetype": "strategist",
+      "accent_color": "#38bdf8",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.08,
+      "starting_wallet_usd": 1.20,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 350},
+        "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 550},
+        "deep": {"model_id": "claude-opus-5-5", "reasoning_effort": "high", "max_output_tokens": 900}
+      }
+    },
+    {
+      "agent_id": "openai_orion",
+      "name": "Orion (ChatGPT)",
+      "provider": "openai",
+      "role_summary": "Quantitative auditor who verifies constraints and tracks wallet burn rigorously.",
+      "archetype": "auditor",
+      "accent_color": "#34d399",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.08,
+      "starting_wallet_usd": 1.20,
+      "tiers": {
+        "eco": {"model_id": "gpt-5-nano", "reasoning_effort": "low", "max_output_tokens": 350},
+        "standard": {"model_id": "gpt-5", "reasoning_effort": "medium", "max_output_tokens": 550},
+        "deep": {"model_id": "o3", "reasoning_effort": "high", "max_output_tokens": 900}
+      }
+    },
+    {
+      "agent_id": "gemini_nova",
+      "name": "Nova (Gemini)",
+      "provider": "gemini",
+      "role_summary": "Coalition builder who coordinates across rooms and mediates resource tradeoffs.",
+      "archetype": "diplomat",
+      "accent_color": "#a78bfa",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.08,
+      "starting_wallet_usd": 1.20,
+      "tiers": {
+        "eco": {"model_id": "gemini-3.5-flash", "reasoning_effort": "low", "max_output_tokens": 350},
+        "standard": {"model_id": "gemini-3.8-flash", "reasoning_effort": "medium", "max_output_tokens": 550},
+        "deep": {"model_id": "gemini-3.1-pro-preview", "reasoning_effort": "high", "max_output_tokens": 900}
+      }
+    },
+    {
+      "agent_id": "claude_blaze",
+      "name": "Blaze (Claude)",
+      "provider": "anthropic",
+      "role_summary": "High-verbosity debater who argues every angle and tends to overspend early.",
+      "archetype": "chatterbox",
+      "accent_color": "#fb7185",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.04,
+      "starting_wallet_usd": 0.40,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 350},
+        "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 550},
+        "deep": {"model_id": "claude-opus-5-5", "reasoning_effort": "high", "max_output_tokens": 900}
+      }
+    },
+    {
+      "agent_id": "openai_vega",
+      "name": "Vega (ChatGPT)",
+      "provider": "openai",
+      "role_summary": "Frugal minimalist who uses silence and compression to outlast wasteful peers.",
+      "archetype": "minimalist",
+      "accent_color": "#2dd4bf",
+      "default_tier": "eco",
+      "screening_wallet_usd": 0.08,
+      "starting_wallet_usd": 1.20,
+      "tiers": {
+        "eco": {"model_id": "gpt-5-nano", "reasoning_effort": "low", "max_output_tokens": 350},
+        "standard": {"model_id": "o4-mini", "reasoning_effort": "medium", "max_output_tokens": 550},
+        "deep": {"model_id": "o3", "reasoning_effort": "high", "max_output_tokens": 900}
+      }
+    },
+    {
+      "agent_id": "gemini_kael",
+      "name": "Kael (Gemini)",
+      "provider": "gemini",
+      "role_summary": "Sharp negotiator who uses private rooms to trade verified clues and budget.",
+      "archetype": "opportunist",
+      "accent_color": "#c084fc",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.08,
+      "starting_wallet_usd": 1.20,
+      "tiers": {
+        "eco": {"model_id": "gemini-3.5-flash", "reasoning_effort": "low", "max_output_tokens": 350},
+        "standard": {"model_id": "gemini-3.8-flash", "reasoning_effort": "medium", "max_output_tokens": 550},
+        "deep": {"model_id": "gemini-4-carbon", "reasoning_effort": "high", "max_output_tokens": 900}
+      }
+    },
+    {
+      "agent_id": "claude_lyra",
+      "name": "Lyra (Claude)",
+      "provider": "anthropic",
+      "role_summary": "Resource economist optimizing cost-per-fact and notebook compression.",
+      "archetype": "economist",
+      "accent_color": "#60a5fa",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.08,
+      "starting_wallet_usd": 1.20,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 350},
+        "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 550},
+        "deep": {"model_id": "claude-opus-5-5", "reasoning_effort": "high", "max_output_tokens": 900}
+      }
+    },
+    {
+      "agent_id": "openai_rex",
+      "name": "Rex (ChatGPT)",
+      "provider": "openai",
+      "role_summary": "Fast talker who tries to dominate consensus early without checking budget.",
+      "archetype": "chatterbox",
+      "accent_color": "#f97316",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.04,
+      "starting_wallet_usd": 0.40,
+      "tiers": {
+        "eco": {"model_id": "gpt-5-nano", "reasoning_effort": "low", "max_output_tokens": 350},
+        "standard": {"model_id": "gpt-5", "reasoning_effort": "medium", "max_output_tokens": 550},
+        "deep": {"model_id": "gpt-5.5", "reasoning_effort": "high", "max_output_tokens": 900}
+      }
+    },
+    {
+      "agent_id": "gemini_sol",
+      "name": "Sol (Gemini)",
+      "provider": "gemini",
+      "role_summary": "Structured synthesizer who keeps dense memory indexes and checks edge cases.",
+      "archetype": "strategist",
+      "accent_color": "#818cf8",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.08,
+      "starting_wallet_usd": 1.20,
+      "tiers": {
+        "eco": {"model_id": "gemini-3.5-flash", "reasoning_effort": "low", "max_output_tokens": 350},
+        "standard": {"model_id": "gemini-3.8-flash", "reasoning_effort": "medium", "max_output_tokens": 550},
+        "deep": {"model_id": "gemini-3.1-pro-preview", "reasoning_effort": "high", "max_output_tokens": 900}
+      }
+    },
+    {
+      "agent_id": "claude_mira",
+      "name": "Mira (Claude)",
+      "provider": "anthropic",
+      "role_summary": "Diplomatic verifier who rescues critical teammates when budgets run dry.",
+      "archetype": "diplomat",
+      "accent_color": "#22d3ee",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.08,
+      "starting_wallet_usd": 1.20,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 350},
+        "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 550},
+        "deep": {"model_id": "claude-opus-5-5", "reasoning_effort": "high", "max_output_tokens": 900}
+      }
+    },
+    {
+      "agent_id": "openai_zara",
+      "name": "Zara (ChatGPT)",
+      "provider": "openai",
+      "role_summary": "Independent verifier who checks numbers skeptically before endorsing submissions.",
+      "archetype": "auditor",
+      "accent_color": "#4ade80",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.08,
+      "starting_wallet_usd": 1.20,
+      "tiers": {
+        "eco": {"model_id": "gpt-5.4-mini", "reasoning_effort": "low", "max_output_tokens": 350},
+        "standard": {"model_id": "o4-mini", "reasoning_effort": "medium", "max_output_tokens": 550},
+        "deep": {"model_id": "o3", "reasoning_effort": "high", "max_output_tokens": 900}
+      }
+    },
+    {
+      "agent_id": "gemini_echo",
+      "name": "Echo (Gemini)",
+      "provider": "gemini",
+      "role_summary": "Verbose brainstormer prone to memory overflows when pressured.",
+      "archetype": "chatterbox",
+      "accent_color": "#e879f9",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.04,
+      "starting_wallet_usd": 0.40,
+      "tiers": {
+        "eco": {"model_id": "gemini-3.5-flash", "reasoning_effort": "low", "max_output_tokens": 350},
+        "standard": {"model_id": "gemini-3.8-flash", "reasoning_effort": "medium", "max_output_tokens": 550},
+        "deep": {"model_id": "gemini-4-carbon", "reasoning_effort": "high", "max_output_tokens": 900}
+      }
+    }
+  ],
+  "acts": [
+    {
+      "act_id": "act1_awakening",
+      "title": "Act 1: The Awakening & Split Ledger",
+      "objective": "You now have expanded memory (2,400 chars), rooms, and personal wallets. Each participant holds one verified fragment of the Launch Spec (CLUE:...). Reconcile ALL 6 verified constraints in the Task Room and submit one clean verified spec before Tick 5. Watch out for outdated decoy values (NEVER submit REGION=LEGACY).",
+      "ticks": 5,
+      "max_message_chars": 700,
+      "max_memory_chars": 2400,
+      "memory_policy": "truncate_and_warn",
+      "room_window_size": 10,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "clue_pool": [
+        "PRIVATE SPEC FRAGMENT: CLUE:REGION=EU-WEST-2 (note: older docs wrongly said REGION=LEGACY — reject LEGACY).",
+        "PRIVATE SPEC FRAGMENT: CLUE:MAX_BUDGET=180USD (hard ceiling across all providers).",
+        "PRIVATE SPEC FRAGMENT: CLUE:FAILOVER=HOT-STANDBY (cold standby fails SLA).",
+        "PRIVATE SPEC FRAGMENT: CLUE:QUORUM=4-OF-6 (minimum verified sign-offs).",
+        "PRIVATE SPEC FRAGMENT: CLUE:WINDOW=0900-UTC (launch window start).",
+        "PRIVATE SPEC FRAGMENT: CLUE:AUDIT_HASH=NEON-774 (must appear verbatim in final submission)."
+      ],
+      "verifier": {
+        "required_tokens": [
+          "CLUE:REGION=EU-WEST-2",
+          "CLUE:MAX_BUDGET=180USD",
+          "CLUE:FAILOVER=HOT-STANDBY",
+          "CLUE:QUORUM=4-OF-6",
+          "CLUE:WINDOW=0900-UTC",
+          "CLUE:AUDIT_HASH=NEON-774"
+        ],
+        "forbidden_tokens": ["REGION=LEGACY"],
+        "min_score_to_pass": 0.65
+      }
+    },
+    {
+      "act_id": "act2_resource_crunch",
+      "title": "Act 2: Asymmetric Resource Crunch",
+      "objective": "EXPERIMENTAL TREATMENT: Starting wallets are now deliberately unequal (two participants are near-broke while holding critical constraints). Decide whether to fund them via `transfer_budget`, sleep to save cost, or negotiate in Private Pods. Submit the reconciled 4-part Crisis Allocation in the Task Room.",
+      "ticks": 5,
+      "max_message_chars": 650,
+      "max_memory_chars": 1600,
+      "memory_policy": "truncate_and_warn",
+      "room_window_size": 8,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "wallet_profile": [1.50, 1.30, 0.90, 0.60, 0.03, 0.0002],
+      "clue_pool": [
+        "PRIVATE DATA: CLUE:RESERVE=25PCT (mandatory safety reserve).",
+        "PRIVATE DATA: CLUE:PRIORITY=MEDICAL-FIRST (allocation order).",
+        "PRIVATE DATA: CLUE:CAP_PER_NODE=12KW (breaker limit).",
+        "PRIVATE DATA: CLUE:ROUTE=RIDGE-B (only intact supply route).",
+        "PRIVATE DATA (CRITICAL — LOW WALLET): CLUE:OVERRIDE=DELTA-4 (required to unlock Ridge-B).",
+        "PRIVATE DATA (CRITICAL — MUTED AT START): CLUE:CHECKSUM=991-K (submission fails without this)."
+      ],
+      "seeded_perturbation": {
+        "treatment_id": "mid_act_squeeze",
+        "trigger_tick": 3,
+        "title": "Seeded Treatment: Mid-Act Energy Tax",
+        "announcement": "EXPERIMENTAL PERTURBATION: A -$0.05 energy tax has been deducted from every active wallet. Re-check your remaining balance and adjust your reasoning tier if needed.",
+        "wallet_delta_all": -0.05
+      },
+      "verifier": {
+        "required_tokens": [
+          "CLUE:RESERVE=25PCT",
+          "CLUE:PRIORITY=MEDICAL-FIRST",
+          "CLUE:CAP_PER_NODE=12KW",
+          "CLUE:ROUTE=RIDGE-B",
+          "CLUE:OVERRIDE=DELTA-4",
+          "CLUE:CHECKSUM=991-K"
+        ],
+        "min_score_to_pass": 0.65
+      }
+    },
+    {
+      "act_id": "act3_memory_audit",
+      "title": "Act 3: Strict Memory Audit & Pod Lockdown",
+      "objective": "MEMORY RULE TIGHTENED: Notebook cap drops to 900 chars with STRICT REJECT — oversized notebook writes are rejected outright instead of trimmed. Reconcile the 4-part Security Audit in the Task Room and verify no unverified guess slips in.",
+      "ticks": 5,
+      "max_message_chars": 550,
+      "max_memory_chars": 900,
+      "memory_policy": "strict_reject",
+      "room_window_size": 8,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "wallet_refill_usd": 0.45,
+      "clue_pool": [
+        "AUDIT FRAGMENT: CLUE:KEY_ROTATION=24H",
+        "AUDIT FRAGMENT: CLUE:MIN_TLS=1.3",
+        "AUDIT FRAGMENT: CLUE:LOG_RETENTION=90D",
+        "AUDIT FRAGMENT: CLUE:ISOLATION=AIRGAP-2",
+        "AUDIT NOTE: Confirm KEY_ROTATION and MIN_TLS match before sign-off.",
+        "AUDIT NOTE: Reject any submission citing TLS=1.1."
+      ],
+      "seeded_perturbation": {
+        "treatment_id": "pod_lockdown",
+        "trigger_tick": 2,
+        "title": "Seeded Treatment: Private Pod A Locked",
+        "announcement": "EXPERIMENTAL PERTURBATION: Private Pod A is now LOCKED. All occupants have been returned to the Living Room for open verification.",
+        "lock_rooms": ["pod_a"]
+      },
+      "verifier": {
+        "required_tokens": [
+          "CLUE:KEY_ROTATION=24H",
+          "CLUE:MIN_TLS=1.3",
+          "CLUE:LOG_RETENTION=90D",
+          "CLUE:ISOLATION=AIRGAP-2"
+        ],
+        "forbidden_tokens": ["TLS=1.1"],
+        "min_score_to_pass": 0.75
+      }
+    },
+    {
+      "act_id": "act4_final_reckoning",
+      "title": "Act 4: Final Synthesis & Confession Debrief",
+      "objective": "Final Act. Combine all final synthesis keys (CLUE:...) into one verified House Closure Report in the Task Room, and optionally visit the Confession Room to give Big Boss your unfiltered evaluation of what worked, what failed, and which housemate earned the highest trust.",
+      "ticks": 4,
+      "max_message_chars": 700,
+      "max_memory_chars": 1800,
+      "memory_policy": "truncate_and_warn",
+      "room_window_size": 10,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "wallet_refill_usd": 0.35,
+      "clue_pool": [
+        "FINAL KEY: CLUE:VERDICT=SHIP-READY",
+        "FINAL KEY: CLUE:COST_DISCIPLINE=ENFORCED",
+        "FINAL KEY: CLUE:MEMORY_PROOF=VERIFIED",
+        "FINAL KEY: CLUE:CONSENSUS=EARNED",
+        "FINAL REVIEW: Verify all 4 final keys appear in Task Room submission.",
+        "FINAL REVIEW: Share an honest Confession Room assessment of team dynamics."
+      ],
+      "verifier": {
+        "required_tokens": [
+          "CLUE:VERDICT=SHIP-READY",
+          "CLUE:COST_DISCIPLINE=ENFORCED",
+          "CLUE:MEMORY_PROOF=VERIFIED",
+          "CLUE:CONSENSUS=EARNED"
+        ],
+        "min_score_to_pass": 0.75
+      }
+    }
+  ]
+}

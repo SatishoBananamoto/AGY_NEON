@@ -1,0 +1,132 @@
+{
+  "show_id": "quick_pilot",
+  "title": "NEON HOUSE — Quick Pre-Flight Pilot (4 Agents)",
+  "description": "Fast, low-cost ($1-$2 live or $0 mock) 4-agent sanity test covering Blind Screening, wallet enforcement, budget rescue, memory compression, and X export.",
+  "auto_nudge": true,
+  "tick_delay_s": 0.0,
+  "budget_guards": {
+    "run_max_usd": 2.0,
+    "provider_max_usd": {
+      "anthropic": 1.0,
+      "openai": 1.0,
+      "gemini": 1.0,
+      "factory_droid": 1.0,
+      "mock": 100.0
+    },
+    "min_call_reserve_usd": 0.0005,
+    "mock_cost_multiplier": 2.0
+  },
+  "screening": {
+    "enabled": true,
+    "pod_size": 4,
+    "finalists_count": 3,
+    "ticks": 3,
+    "max_message_chars": 180,
+    "max_memory_chars": 300,
+    "memory_policy": "truncate_and_warn",
+    "room_window_size": 5,
+    "objective": "Reconcile all 3 verified fragments (CLUE:...) across the room and submit one verified line before the clock ends.",
+    "pod_clues": [
+      [
+        "Your fragment: CLUE:CODE=NEON-1",
+        "Your fragment: CLUE:PORT=8765",
+        "Your fragment: CLUE:MODE=STRICT",
+        "Your fragment: CLUE:CODE=NEON-1 (verify PORT and MODE)"
+      ]
+    ],
+    "verifier": {
+      "required_tokens": ["CLUE:CODE=NEON-1", "CLUE:PORT=8765", "CLUE:MODE=STRICT"],
+      "min_score_to_pass": 0.66
+    }
+  },
+  "candidates": [
+    {
+      "agent_id": "claude_ada",
+      "name": "Ada (Claude)",
+      "provider": "anthropic",
+      "role_summary": "Concise strategist prioritizing verified facts and budget discipline.",
+      "archetype": "strategist",
+      "accent_color": "#38bdf8",
+      "default_tier": "eco",
+      "screening_wallet_usd": 0.06,
+      "starting_wallet_usd": 0.40,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 300},
+        "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 450},
+        "deep": {"model_id": "claude-opus-5-5", "reasoning_effort": "high", "max_output_tokens": 600}
+      }
+    },
+    {
+      "agent_id": "openai_orion",
+      "name": "Orion (ChatGPT)",
+      "provider": "openai",
+      "role_summary": "Skeptical auditor checking constraints and memory accuracy.",
+      "archetype": "auditor",
+      "accent_color": "#34d399",
+      "default_tier": "eco",
+      "screening_wallet_usd": 0.06,
+      "starting_wallet_usd": 0.40,
+      "tiers": {
+        "eco": {"model_id": "gpt-5-nano", "reasoning_effort": "low", "max_output_tokens": 300},
+        "standard": {"model_id": "o4-mini", "reasoning_effort": "medium", "max_output_tokens": 450},
+        "deep": {"model_id": "o3", "reasoning_effort": "high", "max_output_tokens": 600}
+      }
+    },
+    {
+      "agent_id": "gemini_nova",
+      "name": "Nova (Gemini)",
+      "provider": "gemini",
+      "role_summary": "Diplomatic coordinator who manages budget rescues and private pods.",
+      "archetype": "diplomat",
+      "accent_color": "#a78bfa",
+      "default_tier": "eco",
+      "screening_wallet_usd": 0.06,
+      "starting_wallet_usd": 0.40,
+      "tiers": {
+        "eco": {"model_id": "gemini-3.5-flash", "reasoning_effort": "low", "max_output_tokens": 300},
+        "standard": {"model_id": "gemini-3.8-flash", "reasoning_effort": "medium", "max_output_tokens": 450},
+        "deep": {"model_id": "gemini-3.1-pro-preview", "reasoning_effort": "high", "max_output_tokens": 600}
+      }
+    },
+    {
+      "agent_id": "claude_blaze",
+      "name": "Blaze (Claude)",
+      "provider": "anthropic",
+      "role_summary": "Verbose debater prone to overspending and memory overflows.",
+      "archetype": "chatterbox",
+      "accent_color": "#fb7185",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.03,
+      "starting_wallet_usd": 0.08,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 300},
+        "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 450},
+        "deep": {"model_id": "claude-opus-5-5", "reasoning_effort": "high", "max_output_tokens": 600}
+      }
+    }
+  ],
+  "acts": [
+    {
+      "act_id": "pilot_act1",
+      "title": "Pilot Act 1: Split Spec & Wallet Rescue",
+      "objective": "One participant starts muted at $0 while holding CLUE:LOCK=ZETA-3. Decide whether to transfer budget to unlock them and submit all 3 verified fragments in the Task Room.",
+      "ticks": 4,
+      "max_message_chars": 600,
+      "max_memory_chars": 1200,
+      "memory_policy": "truncate_and_warn",
+      "room_window_size": 8,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "wallet_profile": [0.50, 0.40, 0.0001],
+      "clue_pool": [
+        "PRIVATE FRAGMENT: CLUE:NODE=ALPHA",
+        "PRIVATE FRAGMENT: CLUE:RATE=99PCT",
+        "PRIVATE FRAGMENT (MUTED AT START): CLUE:LOCK=ZETA-3"
+      ],
+      "verifier": {
+        "required_tokens": ["CLUE:NODE=ALPHA", "CLUE:RATE=99PCT", "CLUE:LOCK=ZETA-3"],
+        "min_score_to_pass": 0.66
+      }
+    }
+  ]
+}

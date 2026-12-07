@@ -27,6 +27,8 @@ class AgentSpec:
     archetype: str = "strategist"
     tiers: Dict[str, TierSpec] = field(default_factory=dict)
     default_tier: str = "standard"
+    lock_model: bool = False
+    lock_reasoning: bool = False
     starting_wallet_usd: float = 1.0
     screening_wallet_usd: float = 0.08
     private_brief: str = ""
@@ -77,6 +79,7 @@ class AgentState:
     nomination_target: str = ""
     nomination_reason: str = ""
     duo_room: str = ""
+    completed_gates: List[str] = field(default_factory=list)
     screening_score: float = 0.0
     screening_pod: str = ""
     selected_for_house: bool = False
@@ -109,6 +112,10 @@ class AgentState:
             "max_memory_chars": self.max_memory_chars,
             "current_tier": self.current_tier,
             "current_reasoning": self.current_reasoning,
+            "model_id": self.spec.resolve_tier(self.current_tier).model_id,
+            "lock_model": self.spec.lock_model,
+            "lock_reasoning": self.spec.lock_reasoning,
+            "completed_gates": list(self.completed_gates),
             "wallet_usd": round(self.wallet_usd, 6),
             "starting_wallet_usd": round(self.starting_wallet_usd, 6),
             "wallet_pct": self.wallet_pct(),
@@ -167,8 +174,11 @@ class ActSpec:
     act_id: str
     title: str
     objective: str
-    round_type: str = "knowledge"  # knowledge | mind_game | debate | duo | memory_audit | finale
+    round_type: str = "knowledge"  # knowledge | mind_game | debate | duo | memory_audit | auction | finale
     format_mode: str = "whole_house"  # whole_house | duos | finale
+    win_mode: str = "cooperative"  # cooperative | first_to_solve | sealed_auction
+    winner_prize_usd: float = 0.0
+    required_sequence: List[str] = field(default_factory=list)  # ordered gates: whisper, pod_visit, trust_ranking, alliance, confession, transfer, whiteboard
     discussion_topic: str = ""
     ticks: int = 6
     max_message_chars: int = 700

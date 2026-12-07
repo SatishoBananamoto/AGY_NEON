@@ -22,7 +22,7 @@ def build_full_game_dossier(
     events: List[Dict[str, Any]],
     *,
     only_act_id: Optional[str] = None,
-    max_chars: int = 36000,
+    max_chars: int = 240_000,
 ) -> str:
     """Compile the complete chronological record of the ENTIRE game so far (or one round if only_act_id is set)."""
     lines: List[str] = ["=== COMPLETE NEON HOUSE GAME RECORD SO FAR ==="]
@@ -79,6 +79,19 @@ def build_full_game_dossier(
             lines.append(f"[T{t} | WALLET EMPTY] {an} hit $0.00 and was muted.")
         elif k == "AGENT_ENTERED_SLEEP":
             lines.append(f"[T{t} | SLEEP] {an} slept for {p.get('sleep_ticks',1)} tick(s) at $0.")
+        elif k == "ROUND_WINNER_LOCKED":
+            lines.append(
+                f"[FIRST-TO-SOLVE WINNER] {an} WON the race first! Prize: +${float(p.get('prize_usd',0)):.2f}"
+                + (" + IMMUNITY!" if p.get("immune") else "")
+            )
+        elif k == "AUCTION_WINNER_LOCKED":
+            lines.append(
+                f"[AUCTION WINNER] {an} won the sealed Immunity Auction with a real bid of ${float(p.get('winning_bid_usd',0)):.2f}!"
+            )
+        elif k == "CONDITION_GATE_BLOCKED":
+            lines.append(
+                f"[GATE BLOCKED] {an} tried to submit out of order (missing prerequisite: {p.get('next_required_step','')})."
+            )
         elif k == "IMMUNITY_GRANTED":
             lines.append(f"[IMMUNITY] {', '.join(p.get('immune_names') or [])} won immunity ({p.get('reason','')}).")
         elif k == "DIRECTOR_INTERVENTION":

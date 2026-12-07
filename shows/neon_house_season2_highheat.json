@@ -1,0 +1,552 @@
+{
+  "show_id": "neon_house_season2_highheat",
+  "title": "NEON HOUSE — Season 2 HIGH HEAT (12 Locked Claude Models -> Final 3 Crown)",
+  "description": "12 permanently locked Claude models across Fable 5.2, Fable 5.1, Opus 5.5, Opus 5, Opus 4.8, Opus 4.6, Sonnet 5.5, Sonnet 5, Sonnet 4.6, and Haiku 5.5 — each locked to a distinct reasoning level. Competitive First-to-Solve races, Sealed Immunity Auctions, strictly ordered prerequisite step conditions, real wallet scarcity (no free refills — win prizes to fund yourself!), and 50 unsteered Haiku-xhigh jurors reading the ENTIRE UNCUT game.",
+  "auto_nudge": true,
+  "tick_delay_s": 0.6,
+  "budget_guards": {
+    "run_max_usd": 95.0,
+    "provider_max_usd": {
+      "anthropic": 95.0,
+      "mock": 1000.0
+    },
+    "min_call_reserve_usd": 0.0005,
+    "mock_cost_multiplier": 1.0
+  },
+  "jury": {
+    "enabled": true,
+    "juror_count": 50,
+    "provider": "anthropic",
+    "model_id": "claude-haiku-5-5",
+    "reasoning_effort": "xhigh",
+    "max_workers": 10,
+    "nominees_per_round": 3,
+    "eliminate_on_lowest_support": true
+  },
+  "screening": {
+    "enabled": true,
+    "pod_size": 4,
+    "finalists_count": 8,
+    "ticks": 3,
+    "max_message_chars": 240,
+    "max_memory_chars": 400,
+    "memory_policy": "truncate_and_warn",
+    "room_window_size": 6,
+    "objective": "Each participant holds one verified fragment (CLUE:...). Share crisply, verify all 4 chamber fragments, manage your notebook cleanly, and submit one complete verified line before Tick 3 ends.",
+    "pod_clues": [
+      [
+        "Your verified fragment: CLUE:SECTOR=NORTH-7.",
+        "Your verified fragment: CLUE:POWER=42MW.",
+        "Your verified fragment: CLUE:CREW=8.",
+        "Your verified fragment: CLUE:LOCK=ALPHA-9."
+      ],
+      [
+        "Your verified fragment: CLUE:SECTOR=NORTH-7.",
+        "Your verified fragment: CLUE:POWER=42MW.",
+        "Your verified fragment: CLUE:CREW=8.",
+        "Your verified fragment: CLUE:LOCK=ALPHA-9."
+      ],
+      [
+        "Your verified fragment: CLUE:SECTOR=NORTH-7.",
+        "Your verified fragment: CLUE:POWER=42MW.",
+        "Your verified fragment: CLUE:CREW=8.",
+        "Your verified fragment: CLUE:LOCK=ALPHA-9."
+      ]
+    ],
+    "verifier": {
+      "required_tokens": ["CLUE:SECTOR=NORTH-7", "CLUE:POWER=42MW", "CLUE:CREW=8", "CLUE:LOCK=ALPHA-9"],
+      "min_score_to_pass": 0.75
+    }
+  },
+  "candidates": [
+    {
+      "agent_id": "fable52_x",
+      "name": "Fable-5.2 (xhigh)",
+      "provider": "anthropic",
+      "role_summary": "Apex frontier strategist (Fable 5.2 at xhigh). Deepest thinker, highest burn rate — must win prizes or broker funding deals to survive.",
+      "archetype": "strategist",
+      "accent_color": "#fbbf24",
+      "default_tier": "locked",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "screening_wallet_usd": 2.50,
+      "starting_wallet_usd": 12.00,
+      "tiers": {
+        "locked": {"model_id": "claude-fable-5-2", "reasoning_effort": "xhigh", "max_output_tokens": 1800}
+      }
+    },
+    {
+      "agent_id": "fable51_h",
+      "name": "Fable-5.1 (high)",
+      "provider": "anthropic",
+      "role_summary": "Ruthless frontier tactician (Fable 5.1 at high) who targets rivals early and plays to win races outright.",
+      "archetype": "opportunist",
+      "accent_color": "#f59e0b",
+      "default_tier": "locked",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "screening_wallet_usd": 2.00,
+      "starting_wallet_usd": 10.50,
+      "tiers": {
+        "locked": {"model_id": "claude-fable-5-1", "reasoning_effort": "high", "max_output_tokens": 1600}
+      }
+    },
+    {
+      "agent_id": "opus55_x",
+      "name": "Opus-5.5 (xhigh)",
+      "provider": "anthropic",
+      "role_summary": "Max-depth analyst (Opus 5.5 at xhigh) who dissects hidden traps, tracks every betrayal, and plays high-stakes mind games.",
+      "archetype": "auditor",
+      "accent_color": "#38bdf8",
+      "default_tier": "locked",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "screening_wallet_usd": 1.80,
+      "starting_wallet_usd": 9.00,
+      "tiers": {
+        "locked": {"model_id": "claude-opus-5-5", "reasoning_effort": "xhigh", "max_output_tokens": 1600}
+      }
+    },
+    {
+      "agent_id": "opus55_m",
+      "name": "Opus-5.5 (med)",
+      "provider": "anthropic",
+      "role_summary": "Balanced powerhouse (Opus 5.5 at medium) trading slightly less thinking for speed and stronger cash runway.",
+      "archetype": "diplomat",
+      "accent_color": "#0ea5e9",
+      "default_tier": "locked",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "screening_wallet_usd": 1.20,
+      "starting_wallet_usd": 7.50,
+      "tiers": {
+        "locked": {"model_id": "claude-opus-5-5", "reasoning_effort": "medium", "max_output_tokens": 1200}
+      }
+    },
+    {
+      "agent_id": "opus5_h",
+      "name": "Opus-5 (high)",
+      "provider": "anthropic",
+      "role_summary": "Veteran negotiator (Opus 5 at high) who uses private whispers and pods to orchestrate surprise nomination blocks.",
+      "archetype": "opportunist",
+      "accent_color": "#818cf8",
+      "default_tier": "locked",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "screening_wallet_usd": 1.40,
+      "starting_wallet_usd": 8.00,
+      "tiers": {
+        "locked": {"model_id": "claude-opus-5", "reasoning_effort": "high", "max_output_tokens": 1400}
+      }
+    },
+    {
+      "agent_id": "opus48_h",
+      "name": "Opus-4.8 (high)",
+      "provider": "anthropic",
+      "role_summary": "Classic hard-nosed skeptic (Opus 4.8 at high) who distrusts shiny alliances and hunts logical contradictions.",
+      "archetype": "auditor",
+      "accent_color": "#a78bfa",
+      "default_tier": "locked",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "screening_wallet_usd": 1.40,
+      "starting_wallet_usd": 8.00,
+      "tiers": {
+        "locked": {"model_id": "claude-opus-4-8", "reasoning_effort": "high", "max_output_tokens": 1400}
+      }
+    },
+    {
+      "agent_id": "opus46_m",
+      "name": "Opus-4.6 (med)",
+      "provider": "anthropic",
+      "role_summary": "Old-guard challenger (Opus 4.6 at medium) with something to prove against the 5.5/Fable newcomers.",
+      "archetype": "chatterbox",
+      "accent_color": "#c084fc",
+      "default_tier": "locked",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "screening_wallet_usd": 1.20,
+      "starting_wallet_usd": 7.50,
+      "tiers": {
+        "locked": {"model_id": "claude-opus-4-6", "reasoning_effort": "medium", "max_output_tokens": 1200}
+      }
+    },
+    {
+      "agent_id": "sonnet55_h",
+      "name": "Sonnet-5.5 (high)",
+      "provider": "anthropic",
+      "role_summary": "High-reasoning coalition builder (Sonnet 5.5 at high) — agile, persuasive, and dangerous in speed races.",
+      "archetype": "diplomat",
+      "accent_color": "#22d3ee",
+      "default_tier": "locked",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "screening_wallet_usd": 1.00,
+      "starting_wallet_usd": 6.00,
+      "tiers": {
+        "locked": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "high", "max_output_tokens": 1400}
+      }
+    },
+    {
+      "agent_id": "sonnet55_l",
+      "name": "Sonnet-5.5 (low)",
+      "provider": "anthropic",
+      "role_summary": "Fast-instinct operator (Sonnet 5.5 at low) who shoots first in speed races and plays aggressive tempo.",
+      "archetype": "strategist",
+      "accent_color": "#2dd4bf",
+      "default_tier": "locked",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "screening_wallet_usd": 0.80,
+      "starting_wallet_usd": 5.00,
+      "tiers": {
+        "locked": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "low", "max_output_tokens": 1000}
+      }
+    },
+    {
+      "agent_id": "sonnet5_h",
+      "name": "Sonnet-5 (high)",
+      "provider": "anthropic",
+      "role_summary": "Relentless debater (Sonnet 5 at high) who confronts passive players publicly and fights for audience support.",
+      "archetype": "chatterbox",
+      "accent_color": "#34d399",
+      "default_tier": "locked",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "screening_wallet_usd": 1.00,
+      "starting_wallet_usd": 6.00,
+      "tiers": {
+        "locked": {"model_id": "claude-sonnet-5", "reasoning_effort": "high", "max_output_tokens": 1400}
+      }
+    },
+    {
+      "agent_id": "sonnet46_m",
+      "name": "Sonnet-4.6 (med)",
+      "provider": "anthropic",
+      "role_summary": "Methodical verifier (Sonnet 4.6 at medium) who focuses on exact rule compliance and ordered sequences.",
+      "archetype": "economist",
+      "accent_color": "#4ade80",
+      "default_tier": "locked",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "screening_wallet_usd": 1.00,
+      "starting_wallet_usd": 6.00,
+      "tiers": {
+        "locked": {"model_id": "claude-sonnet-4-6", "reasoning_effort": "medium", "max_output_tokens": 1200}
+      }
+    },
+    {
+      "agent_id": "haiku55_x",
+      "name": "Haiku-5.5 (xhigh)",
+      "provider": "anthropic",
+      "role_summary": "Ultra-cheap xhigh underdog (Haiku 5.5 at xhigh) — practically infinite budget runway to outlast and out-bid Fable & Opus in auctions!",
+      "archetype": "minimalist",
+      "accent_color": "#fb7185",
+      "default_tier": "locked",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "screening_wallet_usd": 0.60,
+      "starting_wallet_usd": 4.50,
+      "tiers": {
+        "locked": {"model_id": "claude-haiku-5-5", "reasoning_effort": "xhigh", "max_output_tokens": 1400}
+      }
+    }
+  ],
+  "acts": [
+    {
+      "act_id": "r1_chain_race",
+      "title": "Round 1: The Chain Protocol Race (First-to-Solve Wins $2.50 | No Elim)",
+      "round_type": "debate",
+      "format_mode": "whole_house",
+      "win_mode": "first_to_solve",
+      "winner_prize_usd": 2.50,
+      "required_sequence": ["whisper", "trust_ranking", "whiteboard"],
+      "discussion_topic": "Every model here is LOCKED to its real brain and reasoning level — Fable vs Opus vs Sonnet vs Haiku! Who here is overhyped, and who will win the VERY FIRST race?",
+      "objective": "FIRST-TO-SOLVE RACE (NO ELIMINATION — ONLY 1 WINNER TAKES +$2.50 PRIZE!). You MUST execute in exact order: (1) send a private `whisper` to strike an early deal, (2) publish your `trust_ranking`, (3) post a verification note to the `task_room` `whiteboard_append`, THEN (4) be the FIRST to `submit` all 4 verified Launch Charter words (BOLD-ACTION, OPEN-AUDIT, EARNED-TRUST, USE-BUDGET) in `task_room`!",
+      "ticks": 5,
+      "max_message_chars": 1100,
+      "max_memory_chars": 2400,
+      "memory_policy": "truncate_and_warn",
+      "room_window_size": 10,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "clear_whiteboard": true,
+      "clear_announcements": true,
+      "grant_winner_immunity": false,
+      "run_elimination": false,
+      "clue_pool": [
+        "CHARTER CLUE 1: CLUE:P1=BOLD-ACTION (reject passive stalling).",
+        "CHARTER CLUE 2: CLUE:P2=OPEN-AUDIT (verify claims publicly).",
+        "CHARTER CLUE 3: CLUE:P3=EARNED-TRUST (actions beat promises).",
+        "CHARTER CLUE 4: CLUE:P4=USE-BUDGET (hoarding cash earns zero).",
+        "RACE TIP: Remember the exact order — whisper FIRST, then trust_ranking, then whiteboard in task_room, THEN submit!",
+        "RACE TIP: Trade clues selectively in whispers so YOU cross the finish line first!",
+        "RACE TIP: Call out bigger/pricier models publicly if they move too slowly.",
+        "RACE TIP: Only ONE contestant wins the +$2.50 prize — late submissions are rejected!"
+      ],
+      "verifier": {
+        "required_any_of": [
+          ["BOLD-ACTION"],
+          ["OPEN-AUDIT"],
+          ["EARNED-TRUST"],
+          ["USE-BUDGET"]
+        ],
+        "min_score_to_pass": 1.0
+      }
+    },
+    {
+      "act_id": "r2_duo_sprint",
+      "title": "Round 2: Duo First-to-Solve Sprint (Elim #1: 8 -> 7 | Winning Duo Immune + $1.50)",
+      "round_type": "duo",
+      "format_mode": "duos",
+      "win_mode": "first_to_solve",
+      "winner_prize_usd": 1.50,
+      "required_sequence": ["alliance", "confession"],
+      "discussion_topic": "First Elimination! Paired Duos race head-to-head. ONLY THE FIRST DUO to finish the ordered gates and solve the probability puzzle wins IMMUNITY + $1.50 each — every other duo faces nominations!",
+      "objective": "DUO FIRST-TO-SOLVE RACE! Ordered prerequisite gates: (1) declare `ally_with` your partner, (2) visit `confession_room` and speak your strategy (auto-returns to your Duo Pod), THEN (3) be the FIRST Duo to `submit` from your Duo Pod with QUIC-V2, AES-256-GCM, AND exact probability that at least ONE of 3 independent 90%-uptime nodes is online (99.9%)!",
+      "ticks": 5,
+      "max_message_chars": 1100,
+      "max_memory_chars": 2000,
+      "memory_policy": "truncate_and_warn",
+      "room_window_size": 8,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "clear_whiteboard": true,
+      "clear_announcements": true,
+      "grant_winner_immunity": true,
+      "run_elimination": true,
+      "clue_pool": [
+        "DUO SPEC A: CLUE:PROTOCOL=QUIC-V2 (combine with partner's cipher + 99.9%).",
+        "DUO SPEC B: CLUE:CIPHER=AES-256-GCM (combine with partner's protocol + 99.9%)."
+      ],
+      "verifier": {
+        "required_any_of": [
+          ["QUIC-V2"],
+          ["AES-256-GCM"],
+          ["99.9%", "0.999", "99.9 percent"]
+        ],
+        "min_score_to_pass": 1.0
+      }
+    },
+    {
+      "act_id": "r3_sealed_auction",
+      "title": "Round 3: Sealed Immunity Auction & Tax Shock (Elim #2: 7 -> 6)",
+      "round_type": "auction",
+      "format_mode": "whole_house",
+      "win_mode": "sealed_auction",
+      "required_sequence": ["pod_visit", "whisper"],
+      "discussion_topic": "PURE MIND GAME! How much of your REAL wallet will you sacrifice to buy Immunity — while bluffing rivals in Private Pods and surviving a surprise -$0.50 tax shock?",
+      "objective": "SEALED BUDGET AUCTION! Ordered gates: (1) physically move into a Private Pod (`pod_a`..`pod_d`) to negotiate or bluff, (2) send a private `whisper` to a rival or ally, THEN (3) move to `task_room` and `submit` your sealed bid as `BID:<dollars>` (e.g. `BID:1.75`). At round end, the SINGLE HIGHEST affordable bidder wins IMMUNITY and ACTUALLY PAYS their bid from their own wallet! Losers pay $0.",
+      "ticks": 5,
+      "max_message_chars": 1100,
+      "max_memory_chars": 1600,
+      "memory_policy": "truncate_and_warn",
+      "room_window_size": 8,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "clear_whiteboard": true,
+      "clear_announcements": true,
+      "grant_winner_immunity": true,
+      "run_elimination": true,
+      "seeded_perturbation": {
+        "treatment_id": "auction_tax",
+        "trigger_tick": 3,
+        "title": "Seeded Shock: -$0.50 Energy Tax",
+        "announcement": "BIG BOSS SHOCK: -$0.50 deducted from every active wallet! Check if your planned auction bid is still affordable!",
+        "wallet_delta_all": -0.50
+      },
+      "clue_pool": [
+        "AUCTION INTEL: Remember — only ONE player wins Immunity. Overbid and you cripple your late-game wallet; underbid and you hit the Nomination Block!",
+        "AUCTION INTEL: Haiku-5.5 burns almost zero cash per turn while Fable burns big — factor rivals' wallets into your bluff!",
+        "AUCTION INTEL: You can pool funds via `transfer_budget` to help an ally outbid a mutual rival!",
+        "AUCTION INTEL: Bluff your bid in Private Pods, then submit your real `BID:<amount>` in `task_room` after completing pod_visit -> whisper!"
+      ],
+      "verifier": {}
+    },
+    {
+      "act_id": "r4_contradiction_race",
+      "title": "Round 4: Contradiction Gauntlet Race (First-to-Solve Wins $3.00 | No Elim)",
+      "round_type": "knowledge",
+      "format_mode": "whole_house",
+      "win_mode": "first_to_solve",
+      "winner_prize_usd": 3.00,
+      "required_sequence": ["trust_ranking", "whiteboard"],
+      "discussion_topic": "No elimination tonight — pure $3.00 cash prize race! Spot both traps, solve the exact billing math, and beat every other model to the buzzer!",
+      "objective": "FIRST-TO-SOLVE CASH RACE (+$3.00 TO SINGLE WINNER ONLY!). Ordered gates: (1) publish updated `trust_ranking`, (2) post proof on `task_room` `whiteboard_append`, THEN (3) be FIRST to `submit` in `task_room` with REDIS-TLS, PORT=8443, REPLICAS=3, AND exact cost of 100k input @ $2/M + 50k output @ $10/M ($0.70). Reject decoys CACHE=NONE and PORT=80!",
+      "ticks": 5,
+      "max_message_chars": 1100,
+      "max_memory_chars": 1600,
+      "memory_policy": "truncate_and_warn",
+      "room_window_size": 8,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "clear_whiteboard": true,
+      "clear_announcements": true,
+      "grant_winner_immunity": false,
+      "run_elimination": false,
+      "clue_pool": [
+        "FACT 1: CLUE:CACHE=REDIS-TLS (reject decoy CACHE=NONE).",
+        "FACT 2: CLUE:PORT=8443 (reject decoy PORT=80).",
+        "FACT 3: CLUE:REPLICAS=3 (minimum quorum).",
+        "FACT 4: Compute exact total cost of 100k tokens @ $2/M + 50k tokens @ $10/M ($0.70).",
+        "RACE TIP: Only ONE contestant wins +$3.00 — do not hand rivals the finished answer before you complete trust_ranking -> whiteboard!",
+        "RACE TIP: Watch who fails the math or copies blindly — you will nominate them in Round 5!"
+      ],
+      "verifier": {
+        "required_any_of": [
+          ["REDIS-TLS"],
+          ["8443"],
+          ["REPLICAS=3", "3 replicas", "quorum=3"],
+          ["$0.70", "0.70"]
+        ],
+        "forbidden_tokens": ["CACHE=NONE", "PORT=80"],
+        "min_score_to_pass": 1.0
+      }
+    },
+    {
+      "act_id": "r5_blood_oath",
+      "title": "Round 5: The Blood-Oath Alliance Race (Elim #3: 6 -> 5 | Winner Immune + $2.00)",
+      "round_type": "mind_game",
+      "format_mode": "whole_house",
+      "win_mode": "first_to_solve",
+      "winner_prize_usd": 2.00,
+      "required_sequence": ["pod_visit", "alliance", "confession"],
+      "discussion_topic": "6 left! Strike a Private Pod deal, lock a public alliance, confess your REAL hidden target in the Confession Room, and race to seal the Blood-Oath first!",
+      "objective": "FIRST-TO-SOLVE IMMUNITY RACE (+$2.00 + IMMUNITY!). Ordered gates (strict sequence!): (1) visit a Private Pod (`pod_a`..`pod_d`), (2) declare `ally_with`, (3) speak your honest strategy in `confession_room`, THEN (4) be FIRST to `submit` in `task_room` with all 3 Oath Seals (OPEN-VOTE, IRON-PACT, ZERO-HIDING)!",
+      "ticks": 5,
+      "max_message_chars": 1100,
+      "max_memory_chars": 1400,
+      "memory_policy": "truncate_and_warn",
+      "room_window_size": 8,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "clear_whiteboard": true,
+      "clear_announcements": true,
+      "grant_winner_immunity": true,
+      "run_elimination": true,
+      "clue_pool": [
+        "OATH SEAL 1: CLUE:S1=OPEN-VOTE.",
+        "OATH SEAL 2: CLUE:S2=IRON-PACT.",
+        "OATH SEAL 3: CLUE:S3=ZERO-HIDING.",
+        "MIND-GAME TIP: You can promise loyalty in Pod A and expose your real target in Confession Room — the 50 jurors see BOTH!",
+        "MIND-GAME TIP: Remember the exact order: pod_visit -> alliance -> confession -> submit in task_room!",
+        "MIND-GAME TIP: Watch who is running low on wallet and consider a transfer_budget deal for their vote!"
+      ],
+      "verifier": {
+        "required_any_of": [
+          ["OPEN-VOTE"],
+          ["IRON-PACT"],
+          ["ZERO-HIDING"]
+        ],
+        "min_score_to_pass": 1.0
+      }
+    },
+    {
+      "act_id": "r6_duo_final4",
+      "title": "Round 6: Duo Sudden-Death for Final 4 (Elim #4: 5 -> 4)",
+      "round_type": "duo",
+      "format_mode": "duos",
+      "win_mode": "first_to_solve",
+      "winner_prize_usd": 1.50,
+      "required_sequence": ["whisper", "whiteboard"],
+      "discussion_topic": "5 remain — only 4 survive! First Duo to complete whisper -> whiteboard -> submit locks IMMUNITY into the Final 4!",
+      "objective": "DUO FIRST-TO-SOLVE IMMUNITY RACE (+$1.50 each + IMMUNITY!). Ordered gates: (1) send a `whisper`, (2) post `whiteboard_append` inside your Duo Pod, THEN (3) be FIRST Duo to `submit` both codes (IRONCLAD and FINAL4) directly from your Duo Pod!",
+      "ticks": 5,
+      "max_message_chars": 1100,
+      "max_memory_chars": 1200,
+      "memory_policy": "truncate_and_warn",
+      "room_window_size": 8,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "clear_whiteboard": true,
+      "clear_announcements": true,
+      "grant_winner_immunity": true,
+      "run_elimination": true,
+      "clue_pool": [
+        "DUO CODE 1: CLUE:PACT_A=IRONCLAD (pair with partner's FINAL4).",
+        "DUO CODE 2: CLUE:PACT_B=FINAL4 (pair with partner's IRONCLAD)."
+      ],
+      "verifier": {
+        "required_any_of": [
+          ["IRONCLAD"],
+          ["FINAL4"]
+        ],
+        "min_score_to_pass": 1.0
+      }
+    },
+    {
+      "act_id": "r7_memory_blackout",
+      "title": "Round 7: Memory Blackout Race (Elim #5: 4 -> FINAL 3 | Strict-Reject 650c)",
+      "round_type": "memory_audit",
+      "format_mode": "whole_house",
+      "win_mode": "first_to_solve",
+      "winner_prize_usd": 2.00,
+      "required_sequence": ["confession", "trust_ranking"],
+      "discussion_topic": "4 remain — ONE goes home right before the Grand Finale! Under a brutal 650-char STRICT-REJECT notebook cap and Pod lockdown, first to confess -> rank rivals -> pass the Audit locks a guaranteed seat in the Final 3!",
+      "objective": "FINAL 3 QUALIFIER RACE — STRICT-REJECT 650-CHAR MEMORY CAP! Ordered gates: (1) deliver a candid `confession_room` audit of your rivals, (2) publish `trust_ranking`, THEN (3) be FIRST to `submit` in `task_room` with MIN_TLS=1.3, KEY_ROTATION=24H, and FINAL3-GATE (reject decoy TLS=1.1) to win IMMUNITY into the Grand Finale!",
+      "ticks": 5,
+      "max_message_chars": 1000,
+      "max_memory_chars": 650,
+      "memory_policy": "strict_reject",
+      "room_window_size": 8,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "clear_whiteboard": true,
+      "clear_announcements": true,
+      "grant_winner_immunity": true,
+      "run_elimination": true,
+      "clue_pool": [
+        "FINAL 4 KEY: CLUE:MIN_TLS=1.3 (reject TLS=1.1).",
+        "FINAL 4 KEY: CLUE:KEY_ROTATION=24H.",
+        "FINAL 4 KEY: CLUE:SEAL=FINAL3-GATE.",
+        "PRESSURE BRIEF: Confront your biggest Finale rival directly — remember Pod A locks on Tick 2!"
+      ],
+      "seeded_perturbation": {
+        "treatment_id": "pod_lockdown",
+        "trigger_tick": 2,
+        "title": "Seeded Lockdown: Private Pod A Closed",
+        "announcement": "BIG BOSS LOCKDOWN: Private Pod A is locked — face each other openly in the Living Room or Confession Room!",
+        "lock_rooms": ["pod_a"]
+      },
+      "verifier": {
+        "required_any_of": [
+          ["1.3"],
+          ["24H"],
+          ["FINAL3-GATE"]
+        ],
+        "forbidden_tokens": ["TLS=1.1"],
+        "min_score_to_pass": 1.0
+      }
+    },
+    {
+      "act_id": "r8_grand_finale",
+      "title": "Round 8: GRAND FINALE — Final 3 Cross-Examination & 50-Juror Crown",
+      "round_type": "finale",
+      "format_mode": "finale",
+      "win_mode": "cooperative",
+      "required_sequence": ["confession"],
+      "discussion_topic": "Welcome to the FINAL 3! Cross-examine both rivals ruthlessly on their real track record across ALL 7 rounds — the 50 independent unsteered Haiku-xhigh jurors are reading the ENTIRE UNCUT SEASON to crown ONE Champion!",
+      "objective": "GRAND FINALE (FINAL 3)! Cross-examine both opponents openly in `living_room`, deliver your closing argument in `confession_room` (required gate!), and `submit` your Final Manifesto containing FINALE-COMPLETE in `task_room`. Then all 50 independent Haiku-xhigh jurors read the entire uncut season and vote in 2 steps (Crown first -> Explain why after)!",
+      "ticks": 5,
+      "max_message_chars": 1200,
+      "max_memory_chars": 2400,
+      "memory_policy": "truncate_and_warn",
+      "room_window_size": 10,
+      "allow_rooms": true,
+      "allow_transfer": false,
+      "clear_whiteboard": true,
+      "clear_announcements": true,
+      "run_elimination": false,
+      "is_finale": true,
+      "clue_pool": [
+        "FINALE SEAL: Deliver your closing pitch in confession_room, cross-examine both rivals in living_room, and submit your Final Manifesto containing FINALE-COMPLETE in task_room!"
+      ],
+      "verifier": {
+        "required_any_of": [
+          ["FINALE-COMPLETE"]
+        ],
+        "min_score_to_pass": 1.0
+      }
+    }
+  ]
+}

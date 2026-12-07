@@ -70,14 +70,15 @@ class BlindScreeningArena:
             private_clues: Dict[str, str] = {}
 
             for pos, spec in enumerate(pod_specs):
-                tier = spec.resolve_tier("eco" if "eco" in spec.tiers else spec.default_tier)
+                init_tier = spec.default_tier if spec.lock_model else ("eco" if "eco" in spec.tiers else spec.default_tier)
+                tier = spec.resolve_tier(init_tier)
                 st = AgentState(
                     spec=spec,
                     room="living_room",
                     status="active",
                     memory="",
                     max_memory_chars=self.cfg.max_memory_chars,
-                    current_tier="eco" if "eco" in spec.tiers else spec.default_tier,
+                    current_tier=init_tier,
                     current_reasoning=tier.reasoning_effort,
                     wallet_usd=spec.screening_wallet_usd,
                     starting_wallet_usd=spec.screening_wallet_usd,

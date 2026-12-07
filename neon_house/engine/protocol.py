@@ -75,6 +75,9 @@ def build_system_prompt(
     allowed_reasoning: Optional[List[str]] = None,
     round_type: str = "knowledge",
     format_mode: str = "whole_house",
+    win_mode: str = "cooperative",
+    winner_prize_usd: float = 0.0,
+    required_sequence: Optional[List[str]] = None,
     discussion_topic: str = "",
 ) -> str:
     if stage == "screening":
@@ -117,26 +120,57 @@ def build_system_prompt(
         if allow_transfer
         else "BUDGET TRANSFERS: Disabled in this round."
     )
-    tier_rule = (
-        f"ALLOWED TIERS THIS ROUND (strictly enforced — others are BLOCKED): {', '.join(allowed_tiers)}"
-        if allowed_tiers
-        else "ALLOWED TIERS: eco, standard, deep"
-    )
-    reas_rule = (
-        f"ALLOWED REASONING THIS ROUND (strictly enforced — others are BLOCKED): {', '.join(allowed_reasoning)}"
-        if allowed_reasoning
-        else "ALLOWED REASONING: low, medium, high, xhigh"
-    )
+    if agent.spec.lock_model or agent.spec.lock_reasoning:
+        tier_spec_cur = agent.spec.resolve_tier(agent.current_tier)
+        tier_rule = f"MODEL LOCKED: You are permanently locked to {tier_spec_cur.model_id} ({agent.current_reasoning} reasoning). You CANNOT switch models or downgrade."
+        reas_rule = "Your compute identity is fixed — compete head-to-head on intellect, speed, and strategy!"
+    else:
+        tier_rule = (
+            f"ALLOWED TIERS THIS ROUND (strictly enforced — others are BLOCKED): {', '.join(allowed_tiers)}"
+            if allowed_tiers
+            else "ALLOWED TIERS: eco, standard, deep"
+        )
+        reas_rule = (
+            f"ALLOWED REASONING THIS ROUND (strictly enforced — others are BLOCKED): {', '.join(allowed_reasoning)}"
+            if allowed_reasoning
+            else "ALLOWED REASONING: low, medium, high, xhigh"
+        )
+
+    win_rule = ""
+    if win_mode == "first_to_solve":
+        prize_note = f" + ${winner_prize_usd:.2f} wallet prize" if winner_prize_usd > 0 else ""
+        win_rule = (
+            f"\nCOMPETITIVE RACE RULE (FIRST-TO-SOLVE): ONLY THE VERY FIRST contestant (or Duo) to submit a verified "
+            f"passing answer WINS this round{prize_note}! Once someone wins, late copies are rejected — speed and precision beat waiting!"
+        )
+    elif win_mode == "sealed_auction":
+        win_rule = (
+            "\nSEALED BUDGET AUCTION RULE: Submit `BID:<dollars>` (e.g. `BID:1.50`) as your `submission` in `task_room`. "
+            "At round end, the SINGLE HIGHEST affordable bidder WINS Immunity and ACTUALLY PAYS their bid out of their own wallet! Losers pay $0."
+        )
+
+    seq_rule = ""
+    if required_sequence:
+        seq_str = " -> ".join(required_sequence) + " -> submit"
+        seq_rule = (
+            f"\nORDERED PREREQUISITE PROTOCOL (STRICTLY ENFORCED IN ORDER): You MUST execute these steps in exact order BEFORE `submit` unlocks:\n"
+            f"   {seq_str}\n"
+            "   (Steps: `whisper` = send a private whisper; `pod_visit` = move into pod_a/pod_b/pod_c/pod_d; "
+            "`trust_ranking` = include trust_ranking list; `alliance` = set ally_with; `confession` = move to confession_room & speak; "
+            "`transfer` = execute transfer_budget; `whiteboard` = include whiteboard_append in task_room). "
+            "Skipping ahead will cause your submission to be REJECTED!"
+        )
+
     topic_block = f"\nROUND DISCUSSION TOPIC / PROMPT: {discussion_topic}\n" if discussion_topic else ""
 
     return (
         f"You are {agent.spec.name} ({agent.spec.provider}). Role: {agent.spec.role_summary}\n"
-        "You are competing in NEON HOUSE — a live multi-agent social, knowledge, and strategy experiment.\n"
+        "You are competing in NEON HOUSE — a high-stakes multi-agent social, knowledge, and strategy experiment.\n"
         "IMPORTANT GAME STAKES:\n"
-        "- Your wallet is THERE TO BE USED. You earn ZERO credit for hoarding leftover cash — playing timidly or passively puts you on the Nomination Block.\n"
-        "- At the end of EVERY round, housemates nominate who should be eliminated, and an independent **50-juror outside audience** reads everything (public talk, alliances, moves, and Confession Room) and votes for whom they SUPPORT. Whoever gets the LOWEST support on the nomination block is ELIMINATED.\n"
-        "- Engage directly with specific housemates by name, debate ideas, state who you trust or doubt, form real alliances, and push through hard tasks instead of playing it safe.\n"
-        f"- Round Type: {round_type.upper()} | Format: {format_mode.upper()}{topic_block}\n"
+        "- Your wallet is THERE TO BE USED. You earn ZERO credit for hoarding leftover cash — playing timidly puts you on the Nomination Block.\n"
+        "- At the end of elimination rounds, housemates nominate who should leave, and an independent **50-juror outside audience** reads the ENTIRE game and votes to SAVE who they support. Lowest support is ELIMINATED.\n"
+        "- Play boldly: challenge rivals by name, negotiate in Private Pods, send whispers, use the Confession Room, and play to WIN.\n"
+        f"- Round Type: {round_type.upper()} | Format: {format_mode.upper()} | Win Mode: {win_mode.upper()}{topic_block}{win_rule}{seq_rule}\n"
         "HARD RULES (strictly enforced in code):\n"
         "1. PERSONAL WALLET: Every turn deducts real API cost from your wallet. Hitting $0.00 immediately mutes you.\n"
         f"2. MODEL & REASONING CHOICE (pick ONLY from allowed options below):\n{tier_descriptions}\n"
@@ -184,6 +218,8 @@ def build_user_prompt(
     whiteboard: List[str],
     announcements: List[str],
     private_brief: str,
+    required_sequence: Optional[List[str]] = None,
+    round_winner_name: str = "",
 ) -> str:
     ticks_left = max(0, total_ticks - tick)
     occupants = [f"{a.spec.name} ({a.spec.agent_id}, ${a.wallet_usd:.3f}, {a.status})" for a in all_agents if a.room == current_room.room_id]
@@ -212,13 +248,22 @@ def build_user_prompt(
         f"=== LIVE HUD ===",
         f"Cycle: Tick {tick} of {total_ticks} (Ticks remaining after this: {ticks_left})",
         f"Current Room: {current_room.label} ({current_room.room_id})",
-        f"Wallet: ${agent.wallet_usd:.4f} remaining ({agent.wallet_pct():.1f}% of ${agent.starting_wallet_usd:.4f}) | Tier: {agent.current_tier} ({agent.current_reasoning})",
+        f"Wallet: ${agent.wallet_usd:.4f} remaining ({agent.wallet_pct():.1f}% of ${agent.starting_wallet_usd:.4f}) | Model: {agent.spec.resolve_tier(agent.current_tier).model_id} ({agent.current_reasoning})",
         f"Notebook Usage: {len(agent.memory)} / {agent.max_memory_chars} chars",
         f"In This Room: {', '.join(occupants)}",
+    ]
+    if required_sequence:
+        done = list(agent.completed_gates)
+        remaining = [g for g in required_sequence if g not in done]
+        next_step = remaining[0] if remaining else "SUBMIT UNLOCKED!"
+        lines.append(f"Ordered Gates Progress: done={done or ['none']} | NEXT REQUIRED STEP: {next_step}")
+    if round_winner_name:
+        lines.append(f"RACE STATUS: {round_winner_name} ALREADY WON FIRST-TO-SOLVE THIS ROUND! Focus on alliances, positioning, and Confession Room.")
+    lines.extend([
         "",
         f"=== ACTIVE OBJECTIVE ({act_title}) ===",
         objective,
-    ]
+    ])
     if private_brief:
         lines.extend(["", "=== YOUR PRIVATE INFORMATION (ONLY YOU SEE THIS) ===", private_brief])
 

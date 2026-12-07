@@ -37,7 +37,7 @@
       "cache_read_per_mtok": 0.10,
       "cache_write_per_mtok": 2.50,
       "reasoning_mode": "anthropic_effort",
-      "supported_efforts": ["low", "medium", "high", "max"],
+      "supported_efforts": ["low", "medium", "high", "xhigh", "max"],
       "default_effort": "medium"
     },
     "claude-sonnet-4-6": {
@@ -59,7 +59,7 @@
       "cache_read_per_mtok": 0.20,
       "cache_write_per_mtok": 5.00,
       "reasoning_mode": "anthropic_effort",
-      "supported_efforts": ["low", "medium", "high", "max"],
+      "supported_efforts": ["low", "medium", "high", "xhigh", "max"],
       "default_effort": "medium"
     },
     "claude-fable-5-1": {
@@ -70,7 +70,7 @@
       "cache_read_per_mtok": 0.50,
       "cache_write_per_mtok": 12.50,
       "reasoning_mode": "anthropic_effort",
-      "supported_efforts": ["low", "medium", "high", "max"],
+      "supported_efforts": ["low", "medium", "high", "xhigh", "max"],
       "default_effort": "high"
     },
     "claude-fable-5-2": {
@@ -81,7 +81,7 @@
       "cache_read_per_mtok": 0.50,
       "cache_write_per_mtok": 12.50,
       "reasoning_mode": "anthropic_effort",
-      "supported_efforts": ["low", "medium", "high", "max"],
+      "supported_efforts": ["low", "medium", "high", "xhigh", "max"],
       "default_effort": "high"
     },
     "claude-sonnet-5": {
@@ -92,7 +92,7 @@
       "cache_read_per_mtok": 0.10,
       "cache_write_per_mtok": 2.50,
       "reasoning_mode": "anthropic_effort",
-      "supported_efforts": ["low", "medium", "high", "max"],
+      "supported_efforts": ["low", "medium", "high", "xhigh", "max"],
       "default_effort": "medium"
     },
     "claude-opus-5": {
@@ -103,7 +103,29 @@
       "cache_read_per_mtok": 0.20,
       "cache_write_per_mtok": 5.00,
       "reasoning_mode": "anthropic_effort",
-      "supported_efforts": ["low", "medium", "high", "max"],
+      "supported_efforts": ["low", "medium", "high", "xhigh", "max"],
+      "default_effort": "medium"
+    },
+    "claude-opus-4-8": {
+      "provider": "anthropic",
+      "display_name": "Claude Opus 4.8",
+      "input_per_mtok": 5.00,
+      "output_per_mtok": 25.00,
+      "cache_read_per_mtok": 0.50,
+      "cache_write_per_mtok": 6.25,
+      "reasoning_mode": "anthropic_thinking_budget",
+      "supported_efforts": ["off", "low", "medium", "high"],
+      "default_effort": "high"
+    },
+    "claude-opus-4-6": {
+      "provider": "anthropic",
+      "display_name": "Claude Opus 4.6",
+      "input_per_mtok": 5.00,
+      "output_per_mtok": 25.00,
+      "cache_read_per_mtok": 0.50,
+      "cache_write_per_mtok": 6.25,
+      "reasoning_mode": "anthropic_thinking_budget",
+      "supported_efforts": ["off", "low", "medium", "high"],
       "default_effort": "medium"
     },
     "gpt-5-nano": {

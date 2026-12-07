@@ -335,7 +335,7 @@ async function loadMeta() {
   const res = await fetch('/api/meta');
   const m = await res.json();
   const sel = document.getElementById('launchShow');
-  sel.innerHTML = m.shows.map(s => `<option value="${s}" ${s.includes('season1') ? 'selected' : ''}>${s.replace('shows/','').replace('.json','')}</option>`).join('');
+  sel.innerHTML = m.shows.map(s => `<option value="${s}" ${s.includes('season2') ? 'selected' : ''}>${s.replace('shows/','').replace('.json','')}</option>`).join('');
   const ready = Object.entries(m.providers || {}).filter(([k,v]) => v && k !== 'mock').map(([k]) => k.toUpperCase());
   document.getElementById('providerStatus').textContent = 'Ready live platforms: ' + (ready.length ? ready.join(', ') : 'None yet');
 }
@@ -411,9 +411,12 @@ function renderAll() {
   const aliveCount = agents.filter(a => a.status !== 'eliminated').length;
   document.getElementById('roundMeta').textContent = `${(st.round_type || phase).replace('_',' ')} • ${(st.round_format || 'house').replace('_',' ')} • ${aliveCount} / ${agents.length || 0} Contestants Still In`;
   document.getElementById('roundTitle').textContent = st.act_title || stateData.show_title || 'Open Big Boss Controls to launch a show';
-  const at = st.allowed_tiers && st.allowed_tiers.length ? st.allowed_tiers.join(', ') : 'All tiers';
-  const ar = st.allowed_reasoning && st.allowed_reasoning.length ? st.allowed_reasoning.join(', ') : 'All reasoning levels';
-  document.getElementById('computeRulesBox').innerHTML = `<div><strong>Allowed Models:</strong> ${esc(at)}</div><div><strong>Allowed Thinking:</strong> ${esc(ar)}</div>`;
+  const at = st.allowed_tiers && st.allowed_tiers.length ? st.allowed_tiers.join(', ') : 'Locked / All';
+  const ar = st.allowed_reasoning && st.allowed_reasoning.length ? st.allowed_reasoning.join(', ') : 'Locked / All';
+  const wm = (st.win_mode || 'cooperative').replace(/_/g, ' ').toUpperCase();
+  const seq = (st.required_sequence && st.required_sequence.length) ? `<div><strong>Required Order:</strong> ${esc(st.required_sequence.join(' → ') + ' → submit')}</div>` : '';
+  const rw = st.round_winner ? `<div style="color:var(--amber);font-weight:800;">🏆 Round Winner: ${esc(st.round_winner.name)}</div>` : '';
+  document.getElementById('computeRulesBox').innerHTML = `<div><strong>Mode:</strong> ${esc(wm)}</div>${seq}${rw}<div><strong>Compute:</strong> ${esc(at)} (${esc(ar)})</div>`;
 
   // Rooms
   const rooms = st.rooms || {};
@@ -480,9 +483,10 @@ function renderAll() {
         <strong style="font-size:16px;color:${a.accent_color || 'var(--cyan)'};">${esc(a.name)}</strong>
         <span class="badge ${a.status === 'eliminated' ? 'eliminated' : (a.immune ? 'immune' : (a.nominated ? 'nominated' : ''))}">${a.status === 'eliminated' ? 'ELIMINATED' : (a.immune ? 'IMMUNE' : (a.nominated ? 'NOMINATED' : a.status.toUpperCase()))}</span>
       </div>
-      <div style="font-size:12px;color:var(--muted);margin:4px 0;">In <strong>${esc(roomLabel(a.room))}</strong> • Brain: <strong>${esc(a.current_tier)} (${esc(a.current_reasoning)})</strong></div>
+      <div style="font-size:12px;color:var(--muted);margin:4px 0;">In <strong>${esc(roomLabel(a.room))}</strong> • Model: <strong>${esc(a.model_id || a.current_tier)} (${esc(a.current_reasoning)})${a.lock_model ? ' 🔒' : ''}</strong></div>
       <div style="font-size:12px;">Wallet: <strong>$${Number(a.wallet_usd).toFixed(2)}</strong> left • Used: $${Number(a.total_spent_usd).toFixed(3)}</div>
       <div class="bar"><div style="width:${pct}%;background:${a.accent_color || 'var(--cyan)'};"></div></div>
+      ${(a.completed_gates && a.completed_gates.length) ? `<div style="font-size:11px;color:var(--green);margin-bottom:4px;">Gates unlocked: ${esc(a.completed_gates.join(' ✓ → ') + ' ✓')}</div>` : ''}
       <div style="font-size:12px;margin:6px 0;"><strong>Ally:</strong> ${esc(allyName)}${trustNames ? `<br/><strong>Trust order:</strong> ${esc(trustNames)}` : ''}</div>
       ${a.eliminated_reason ? `<div style="font-size:12px;color:var(--red);margin-bottom:6px;">${esc(a.eliminated_reason)}</div>` : ''}
       <div style="font-size:11px;color:var(--muted);margin-bottom:4px;">Personal Notebook (${a.memory_chars}/${a.max_memory_chars} chars)</div>
@@ -562,6 +566,21 @@ function renderFeed() {
     } else if (e.kind === 'SEASON_WINNER_CROWNED') {
       cls = 'alert'; title = `🏆 SEASON WINNER: ${p.name}`; loc = 'Grand Finale';
       body = `<strong>${esc(p.name)}</strong> won NEON HOUSE with ${p.support_votes}/${p.total_jurors} independent juror votes (${p.support_pct}%)!`;
+    } else if (e.kind === 'ROUND_WINNER_LOCKED') {
+      cls = 'alert'; title = `🏆 RACE WON: ${e.agent_name}`; loc = 'First-to-Solve';
+      body = `<strong>${esc(e.agent_name)}</strong> crossed the finish line FIRST on Turn ${p.tick}!` + (p.prize_usd ? ` Won <strong>+$${Number(p.prize_usd).toFixed(2)}</strong>` : '') + (p.immune ? ' + <strong>IMMUNITY</strong>!' : '');
+    } else if (e.kind === 'AUCTION_WINNER_LOCKED') {
+      cls = 'alert'; title = `🔨 AUCTION WON: ${e.agent_name}`; loc = 'Sealed Auction';
+      body = `<strong>${esc(e.agent_name)}</strong> won Immunity with a real bid of <strong>$${Number(p.winning_bid_usd).toFixed(2)}</strong>!`;
+    } else if (e.kind === 'AUCTION_BID_SEALED') {
+      cls = 'whisper'; loc = 'Sealed Bid';
+      body = `Submitted a sealed auction bid of <strong>$${Number(p.bid_usd).toFixed(2)}</strong>.`;
+    } else if (e.kind === 'CONDITION_GATE_UNLOCKED') {
+      cls = 'transfer'; loc = 'Gate Unlocked';
+      body = `Unlocked ordered step <strong>${esc(p.gate)}</strong> (${(p.completed||[]).length}/${(p.required_sequence||[]).length}).`;
+    } else if (e.kind === 'CONDITION_GATE_BLOCKED') {
+      cls = 'elim'; loc = 'Blocked Out-of-Order';
+      body = `Tried to submit out of order! Must complete <strong>${esc(p.next_required_step)}</strong> first.`;
     } else if (e.kind === 'IMMUNITY_GRANTED') {
       cls = 'transfer'; title = 'Immunity Won!'; loc = 'Challenge';
       body = `<strong>${esc((p.immune_names || []).join(' & '))}</strong> won immunity from nomination this round!`;

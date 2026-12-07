@@ -47,6 +47,7 @@ def verify_submission(submission: str, verifier_cfg: Dict[str, Any]) -> Verifica
 
     low = text.lower()
     req_tokens = list(verifier_cfg.get("required_tokens") or [])
+    req_any_groups = list(verifier_cfg.get("required_any_of") or [])
     req_patterns = list(verifier_cfg.get("required_patterns") or [])
     forb_tokens = list(verifier_cfg.get("forbidden_tokens") or [])
     threshold = float(verifier_cfg.get("min_score_to_pass", 0.75))
@@ -56,10 +57,23 @@ def verify_submission(submission: str, verifier_cfg: Dict[str, Any]) -> Verifica
     for tok in req_tokens:
         tlow = tok.lower()
         alt = tlow[5:] if tlow.startswith("clue:") else None
-        if tlow in low or (alt and alt in low):
+        # Also match the RHS value if token has KEY=VALUE and value is distinctive (>= 5 chars)
+        val_alt = None
+        if alt and "=" in alt:
+            rhs = alt.split("=", 1)[1].strip()
+            if len(rhs) >= 5:
+                val_alt = rhs
+        if tlow in low or (alt and alt in low) or (val_alt and val_alt in low):
             matched.append(tok)
         else:
             missing.append(tok)
+
+    for grp in req_any_groups:
+        opts = [str(o) for o in grp]
+        if any(o.lower() in low for o in opts):
+            matched.append(opts[0])
+        else:
+            missing.append(" OR ".join(opts))
 
     for pat in req_patterns:
         if re.search(pat, text, flags=re.IGNORECASE):
@@ -72,19 +86,17 @@ def verify_submission(submission: str, verifier_cfg: Dict[str, Any]) -> Verifica
         tlow = tok.lower()
         if tlow not in low:
             continue
-        # Ignore explicit negations like "rejecting TLS=1.1", "TLS=1.1 rejected", "not TLS=1.1", "ignore REGION=LEGACY"
         esc = re.escape(tlow)
         neg_pattern = (
             rf"(?:reject(?:ed|ing)?|ignore(?:d|ing)?|not|avoid(?:ed|ing)?|exclude(?:d|ing)?|no)\s+{esc}"
             rf"|{esc}\s+(?:rejected|ignored|decoy|excluded|invalid)"
         )
-        # Count occurrences that are NOT negated
         total_occ = len(re.findall(esc, low))
         neg_occ = len(re.findall(neg_pattern, low))
         if total_occ > neg_occ:
             forbidden_hits.append(tok)
 
-    total_checks = len(req_tokens) + len(req_patterns)
+    total_checks = len(req_tokens) + len(req_any_groups) + len(req_patterns)
     if total_checks == 0:
         base_score = 1.0 if len(text) >= 20 else 0.3
     else:

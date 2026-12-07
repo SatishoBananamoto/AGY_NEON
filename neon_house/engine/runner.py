@@ -661,8 +661,8 @@ class HouseRunner:
                     },
                 )
         if parsed.ally_with and parsed.ally_with in self.agents and parsed.ally_with != ag.spec.agent_id:
-            if ag.ally_with != parsed.ally_with:
-                ag.ally_with = parsed.ally_with
+            if ag.ally_id != parsed.ally_with:
+                ag.ally_id = parsed.ally_with
                 self._emit(
                     "ALLIANCE_DECLARED",
                     room=ag.room,

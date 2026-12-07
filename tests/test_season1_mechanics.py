@@ -106,11 +106,15 @@ class TestSeason1Mechanics(unittest.TestCase):
             self.assertIn("Round 1: The Trust Matrix", full_doc)
             self.assertIn("Round 8: GRAND FINALE", full_doc)
 
-            # Verify eco tier was blocked in Round 1
+            # Verify eco tier was blocked in Round 1 AND alliances/trust rankings fired cleanly!
             r1_calls = [e for e in evs if e["act_id"] == "round1_trust_debate" and e["kind"] == "LLM_CALL"]
             self.assertTrue(len(r1_calls) > 0)
             for c in r1_calls:
                 self.assertIn(c["payload"]["tier"], ("standard", "deep"))
+            alliances = [e for e in evs if e["kind"] == "ALLIANCE_DECLARED"]
+            trusts = [e for e in evs if e["kind"] == "TRUST_RANKING_UPDATED"]
+            self.assertGreater(len(alliances), 0)
+            self.assertGreater(len(trusts), 0)
 
             # Verify 50-juror ballots files record separate Step 1 vote cost and Step 2 reason cost
             ballot_files = sorted((run_dir / "jury_ballots").glob("*_ballots.json"))

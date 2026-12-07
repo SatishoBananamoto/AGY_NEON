@@ -158,6 +158,12 @@ class SmartMockProvider(BaseProvider):
             "next_reasoning": "low" if wallet_pct < 35 else ("high" if ticks_left <= 2 and wallet_pct > 45 else "medium"),
         }
 
+        if stage != "screening" and other_agents:
+            peers = [a["id"] for a in other_agents if a["id"] != agent_id and a.get("status") != "eliminated"]
+            if peers and n == 1:
+                action["trust_ranking"] = peers
+                action["ally_with"] = peers[0]
+
         broke_peer = next((a for a in other_agents if a.get("status") == "broke_muted" and a["id"] != agent_id), None)
         low_peer = next((a for a in other_agents if float(a.get("wallet_usd", 1.0)) < 0.05 and a["id"] != agent_id), None)
 

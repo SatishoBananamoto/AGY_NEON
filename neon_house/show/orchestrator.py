@@ -152,8 +152,10 @@ class ShowOrchestrator:
             if res["status"] in ("budget_halted", "stopped"):
                 break
 
+        res_export = self.finalize_exports()
         self.phase = "completed"
-        return self.finalize_exports()
+        res_export["phase"] = self.phase
+        return res_export
 
     def run_full(self, *, override_finalist_ids: Optional[List[str]] = None) -> Dict[str, Any]:
         if self.config.screening.enabled:

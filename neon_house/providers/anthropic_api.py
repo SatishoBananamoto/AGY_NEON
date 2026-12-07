@@ -53,11 +53,21 @@ class AnthropicProvider(BaseProvider):
         # Anthropic 5.5 thinking tokens count inside max_tokens: guarantee enough headroom so JSON never truncates
         min_headroom = {"low": 1400, "medium": 2400, "high": 3600, "xhigh": 4800, "max": 5600}.get(effort, 1400)
         max_tokens = max(min_headroom if spec.reasoning_mode == "anthropic_effort" else 256, int(req.max_output_tokens))
+
+        if req.cached_context:
+            system_field: Any = [
+                {"type": "text", "text": req.system_prompt},
+                {"type": "text", "text": req.cached_context, "cache_control": {"type": "ephemeral"}},
+            ]
+        else:
+            system_field = req.system_prompt
+
+        messages_field = list(req.messages) if req.messages else [{"role": "user", "content": req.user_prompt}]
         payload: Dict[str, Any] = {
             "model": req.model_id,
             "max_tokens": max_tokens,
-            "system": req.system_prompt,
-            "messages": [{"role": "user", "content": req.user_prompt}],
+            "system": system_field,
+            "messages": messages_field,
         }
 
         thinking_enabled = False

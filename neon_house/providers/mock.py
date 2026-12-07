@@ -67,16 +67,14 @@ class SmartMockProvider(BaseProvider):
                 latency_ms=10,
             )
 
-        if mode == "jury_vote":
+        if mode == "jury_vote_step1":
             nominees = list(meta.get("nominees") or [])
             juror_idx = int(meta.get("juror_idx", 1))
             act_id = str(meta.get("act_id", "act"))
             if nominees:
-                # Deterministic weighted distribution so votes look realistically differentiated
                 h = int(hashlib.sha256(f"jury:{act_id}:{juror_idx}".encode()).hexdigest()[:6], 16)
                 weights = [len(nominees) - i + 1 for i in range(len(nominees))]
-                total_w = sum(weights)
-                slot = h % total_w
+                slot = h % sum(weights)
                 chosen = nominees[0]
                 acc = 0
                 for n, w in zip(nominees, weights):
@@ -85,23 +83,35 @@ class SmartMockProvider(BaseProvider):
                         chosen = n
                         break
                 pick_id = chosen["agent_id"]
-                pick_name = chosen["name"]
             else:
-                pick_id, pick_name = "unknown", "Unknown"
-            reasons = [
-                f"{pick_name} pushed the room forward with concrete reasoning instead of playing safe.",
-                f"{pick_name} stayed honest under constraint pressure and built useful trust.",
-                f"{pick_name} used their wallet and notebook more effectively than the other nominees.",
-                f"{pick_name} took initiative when others hesitated near the deadline.",
-            ]
-            txt = json.dumps({"supported_agent_id": pick_id, "reason": reasons[juror_idx % len(reasons)]})
+                pick_id = "unknown"
+            txt = json.dumps({"vote": pick_id})
             return LLMResponse(
                 text=txt,
                 provider="mock",
                 model_id=req.model_id,
                 reasoning_effort=req.reasoning_effort,
-                usage=TokenUsage(input_tokens=800, output_tokens=120, reasoning_tokens=80, cost_usd=0.00015),
-                latency_ms=5,
+                usage=TokenUsage(input_tokens=800, output_tokens=90, reasoning_tokens=75, cache_read_tokens=700 if juror_idx > 1 else 0, cost_usd=0.00012),
+                latency_ms=4,
+            )
+
+        if mode == "jury_vote_step2":
+            juror_idx = int(meta.get("juror_idx", 1))
+            pick_name = str(meta.get("picked_name", "Contestant"))
+            reasons = [
+                f"After watching the whole game, {pick_name} stood out for taking real initiative under pressure.",
+                f"{pick_name} stayed consistent across rounds and earned my vote on their own track record.",
+                f"{pick_name} navigated alliances and constraints more convincingly than the others on the ballot.",
+                f"{pick_name} actually drove the game forward instead of hiding in the background.",
+            ]
+            txt = json.dumps({"reason": reasons[juror_idx % len(reasons)]})
+            return LLMResponse(
+                text=txt,
+                provider="mock",
+                model_id=req.model_id,
+                reasoning_effort=req.reasoning_effort,
+                usage=TokenUsage(input_tokens=900, output_tokens=40, reasoning_tokens=10, cache_read_tokens=800, cost_usd=0.00004),
+                latency_ms=3,
             )
 
         agent_id = str(meta.get("agent_id", "agent"))

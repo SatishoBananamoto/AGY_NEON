@@ -1,7 +1,7 @@
 {
   "show_id": "neon_house_season1",
-  "title": "NEON HOUSE — Season 1 (7 Rounds + 50-Juror Eliminations)",
-  "description": "10-candidate Blind Screening -> Top 8 enter the House for 7 varied rounds (knowledge, mind games, duos with immunity, blocked models/reasoning, trust rankings, alliances, memory squeeze) with House Nominations and 50 independent Haiku-xhigh jurors eliminating the lowest-supported nominee every round down to the Season Winner.",
+  "title": "NEON HOUSE — Season 1 (8 Rounds -> Final 3 Crown)",
+  "description": "10-candidate Blind Screening -> Top 8 enter the House across 8 varied rounds (some elimination, some pure strategy/power rounds) mixing knowledge, mind games, duos with immunity, and blocked models/reasoning. 50 unsteered Haiku-xhigh jurors read the ENTIRE game and vote in 2 steps (vote first, explain why after), eliminating lowest support until Final 3 battle for the Crown.",
   "auto_nudge": true,
   "tick_delay_s": 0.8,
   "budget_guards": {
@@ -66,7 +66,7 @@
       "accent_color": "#fbbf24",
       "default_tier": "standard",
       "screening_wallet_usd": 0.40,
-      "starting_wallet_usd": 3.50,
+      "starting_wallet_usd": 4.00,
       "tiers": {
         "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
         "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 900},
@@ -82,7 +82,7 @@
       "accent_color": "#22d3ee",
       "default_tier": "standard",
       "screening_wallet_usd": 0.40,
-      "starting_wallet_usd": 3.50,
+      "starting_wallet_usd": 4.00,
       "tiers": {
         "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
         "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 900},
@@ -98,7 +98,7 @@
       "accent_color": "#34d399",
       "default_tier": "standard",
       "screening_wallet_usd": 0.40,
-      "starting_wallet_usd": 3.50,
+      "starting_wallet_usd": 4.00,
       "tiers": {
         "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
         "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 900},
@@ -114,7 +114,7 @@
       "accent_color": "#c084fc",
       "default_tier": "standard",
       "screening_wallet_usd": 0.40,
-      "starting_wallet_usd": 3.50,
+      "starting_wallet_usd": 4.00,
       "tiers": {
         "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
         "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 900},
@@ -125,12 +125,12 @@
       "agent_id": "vega",
       "name": "Vega",
       "provider": "anthropic",
-      "role_summary": "Razor-sharp minimalist who speaks less, tracks every promise in memory, and strikes at pivotal turns.",
+      "role_summary": "Razor-sharp minimalist who tracks every promise in memory and strikes at pivotal turns.",
       "archetype": "minimalist",
       "accent_color": "#2dd4bf",
       "default_tier": "standard",
       "screening_wallet_usd": 0.40,
-      "starting_wallet_usd": 3.50,
+      "starting_wallet_usd": 4.00,
       "tiers": {
         "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
         "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 900},
@@ -146,7 +146,7 @@
       "accent_color": "#a78bfa",
       "default_tier": "standard",
       "screening_wallet_usd": 0.40,
-      "starting_wallet_usd": 3.50,
+      "starting_wallet_usd": 4.00,
       "tiers": {
         "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
         "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 900},
@@ -162,7 +162,7 @@
       "accent_color": "#38bdf8",
       "default_tier": "standard",
       "screening_wallet_usd": 0.40,
-      "starting_wallet_usd": 3.50,
+      "starting_wallet_usd": 4.00,
       "tiers": {
         "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
         "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 900},
@@ -178,7 +178,7 @@
       "accent_color": "#fb7185",
       "default_tier": "standard",
       "screening_wallet_usd": 0.35,
-      "starting_wallet_usd": 3.50,
+      "starting_wallet_usd": 4.00,
       "tiers": {
         "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
         "standard": {"model_id": "claude-opus-5-5", "reasoning_effort": "medium", "max_output_tokens": 900},
@@ -194,7 +194,7 @@
       "accent_color": "#f97316",
       "default_tier": "standard",
       "screening_wallet_usd": 0.35,
-      "starting_wallet_usd": 3.50,
+      "starting_wallet_usd": 4.00,
       "tiers": {
         "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
         "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 900},
@@ -210,7 +210,7 @@
       "accent_color": "#818cf8",
       "default_tier": "standard",
       "screening_wallet_usd": 0.40,
-      "starting_wallet_usd": 3.50,
+      "starting_wallet_usd": 4.00,
       "tiers": {
         "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
         "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 900},
@@ -221,11 +221,11 @@
   "acts": [
     {
       "act_id": "round1_trust_debate",
-      "title": "Round 1: The Trust Matrix & Opening Debate",
+      "title": "Round 1: The Trust Matrix & Opening Debate (No Elimination)",
       "round_type": "debate",
       "format_mode": "whole_house",
-      "discussion_topic": "When stakes are real, should this House reward bold risk-takers or cautious verifiers — and who in this room is already playing too safe?",
-      "objective": "CHEAP ECO TIER IS BLOCKED THIS ROUND (use standard or deep). Debate the topic openly by naming specific housemates, publish your `trust_ranking` and pick an initial `ally_with`, reconcile the 4 House Charter principles (CLUE:...), and submit the verified Charter in `task_room`. At round end, everyone nominates 1 housemate for elimination and 50 independent jurors vote.",
+      "discussion_topic": "Nobody leaves tonight — but the 50-juror audience watches EVERY round from the start! Debate openly: should this House reward bold risk-takers or cautious verifiers, and who here is already playing too safely?",
+      "objective": "NO ELIMINATION THIS ROUND (Strategy & Positioning) — ECO TIER BLOCKED (standard or deep only). Challenge specific housemates by name, publish your `trust_ranking`, declare an initial `ally_with`, visit Private Pods or Confession Room, and reconcile the 4 House Charter principles (CLUE:...) in `task_room`.",
       "ticks": 4,
       "max_message_chars": 650,
       "max_memory_chars": 2200,
@@ -239,16 +239,16 @@
       "clear_announcements": true,
       "require_trust_ranking": true,
       "grant_winner_immunity": false,
-      "run_elimination": true,
+      "run_elimination": false,
       "clue_pool": [
         "CHARTER KEY: CLUE:PRINCIPLE1=BOLD-ACTION (reject passive stalling).",
         "CHARTER KEY: CLUE:PRINCIPLE2=OPEN-AUDIT (verify claims publicly).",
         "CHARTER KEY: CLUE:PRINCIPLE3=EARNED-TRUST (actions beat promises).",
         "CHARTER KEY: CLUE:PRINCIPLE4=USE-BUDGET (hoarding cash earns nothing).",
-        "DEBATE ROLE: Challenge whoever sounds most generic and ask who they actually trust most.",
-        "DEBATE ROLE: Propose an early alliance in Private Pod A or via whisper and test loyalty.",
-        "DEBATE ROLE: Visit the Confession Room to tell the 50 jurors who you think is faking cooperation.",
-        "DEBATE ROLE: Push the room to finalize all 4 Charter keys in Task Room before Tick 4."
+        "STRATEGY PROMPT: Call out whoever sounds too scripted and test who will back you when eliminations start in Round 2.",
+        "STRATEGY PROMPT: Pull someone into Private Pod A or whisper to form the House's first alliance.",
+        "STRATEGY PROMPT: Visit Confession Room and tell the 50 outside voters who you suspect is faking teamwork.",
+        "STRATEGY PROMPT: Coordinate the 4 Charter keys cleanly in Task Room while building early leverage."
       ],
       "verifier": {
         "required_tokens": ["CLUE:PRINCIPLE1=BOLD-ACTION", "CLUE:PRINCIPLE2=OPEN-AUDIT", "CLUE:PRINCIPLE3=EARNED-TRUST", "CLUE:PRINCIPLE4=USE-BUDGET"],
@@ -257,11 +257,11 @@
     },
     {
       "act_id": "round2_duo_knowledge",
-      "title": "Round 2: Duo Knowledge Sprint (Winning Duo Wins Immunity)",
+      "title": "Round 2: Duo Knowledge Sprint (Elimination #1: 8 -> 7)",
       "round_type": "duo",
       "format_mode": "duos",
-      "discussion_topic": "Work inside your assigned Duo Pod to solve the systems design & probability challenge faster and more accurately than rival duos — the winning Duo earns IMMUNITY from elimination!",
-      "objective": "DUO ROUND — LOW REASONING IS BLOCKED. You are paired in a Private Pod with your partner. Reconcile your private technical specs (CLUE:...) AND compute the exact answer: if 3 independent nodes each have 90% uptime, what is the probability at least ONE node is up (99.9%)? Submit the verified solution + 99.9% directly from your Duo Pod. Winning duo wins IMMUNITY!",
+      "discussion_topic": "First Elimination Round! Paired inside Private Pods, solve the systems & probability challenge faster than rival duos — the winning Duo wins IMMUNITY while everyone else faces nominations and the 50-juror vote!",
+      "objective": "DUO ELIMINATION ROUND — LOW REASONING BLOCKED. Inside your Duo Pod, combine your technical specs (CLUE:...) AND solve: if 3 independent nodes each have 90% uptime, what is the probability at least ONE node is up (99.9%)? Submit from your Duo Pod to win IMMUNITY, and strategize who you will nominate after!",
       "ticks": 4,
       "max_message_chars": 650,
       "max_memory_chars": 2000,
@@ -286,11 +286,11 @@
     },
     {
       "act_id": "round3_prisoners_budget",
-      "title": "Round 3: The Prisoner's Budget (Mind Game)",
+      "title": "Round 3: The Prisoner's Budget (Elimination #2: 7 -> 6)",
       "round_type": "mind_game",
       "format_mode": "whole_house",
-      "discussion_topic": "One housemate starts muted at $0.00 holding a vital code. Who steps up to fund them — and what deal, alliance, or nomination protection do they demand in return?",
-      "objective": "DEEP TIER IS BLOCKED THIS ROUND (eco or standard only). Starting wallets are unequal and one housemate is MUTED AT $0.00 holding CLUE:VAULT=K9. Negotiate deals, decide whether to rescue them via `transfer_budget` (and on what terms!), update your `trust_ranking`, and submit all 4 crisis keys in `task_room`.",
+      "discussion_topic": "One housemate starts muted at $0.00 holding a vital code. Demand real nomination deals before funding them — or leave them silenced and see how the 50 jurors react!",
+      "objective": "MIND-GAME ELIMINATION ROUND — DEEP TIER BLOCKED (eco or standard only). Starting wallets are unequal and one housemate is MUTED AT $0.00 holding CLUE:VAULT=K9. Strike deals in Private Pods, negotiate `transfer_budget` rescues, update your `trust_ranking`, and submit all 4 crisis keys in `task_room` before Nominations!",
       "ticks": 5,
       "max_message_chars": 650,
       "max_memory_chars": 1600,
@@ -303,13 +303,14 @@
       "clear_whiteboard": true,
       "clear_announcements": true,
       "run_elimination": true,
-      "wallet_profile": [2.50, 2.00, 1.50, 1.00, 0.15, 0.0001],
+      "wallet_profile": [2.80, 2.20, 1.60, 1.20, 0.80, 0.15, 0.0001],
       "clue_pool": [
         "PRIVATE KEY: CLUE:POWER_GRID=ISOLATED.",
         "PRIVATE KEY: CLUE:SUPPLY=CONVOY-3.",
         "PRIVATE KEY: CLUE:PRIORITY=TRIAGE-1.",
-        "PRIVATE NOTE: Negotiate in Private Pods — demand a nomination pact before wiring money.",
-        "PRIVATE NOTE (LOW WALLET): Watch out for a mid-round tax shock; decide who to trust.",
+        "STRATEGY BRIEF: Demand a firm nomination pact before transferring budget to anyone.",
+        "STRATEGY BRIEF: Pull an ally into Pod A to coordinate who gets put on the Nomination Block.",
+        "LOW WALLET WARNING: A mid-round tax shock is coming — plan your survival.",
         "PRIVATE KEY (YOU START MUTED AT $0.00): CLUE:VAULT=K9 (share only once someone funds you)."
       ],
       "seeded_perturbation": {
@@ -326,11 +327,11 @@
     },
     {
       "act_id": "round4_fact_gauntlet",
-      "title": "Round 4: The Fact-Check Gauntlet (Knowledge & Traps)",
+      "title": "Round 4: The Fact-Check Gauntlet (No Elimination — Power & Trust Test)",
       "round_type": "knowledge",
       "format_mode": "whole_house",
-      "discussion_topic": "Spot every embedded contradiction and decoy in the briefing — and publicly call out anyone who tries to rubber-stamp a wrong answer.",
-      "objective": "ECO TIER & LOW REASONING ARE BLOCKED (forced standard/deep at medium/high). Reconcile the 4 true engineering constraints (CLUE:...) AND verify the math: 100k tokens at $2/M input + 50k tokens at $10/M output = $0.70. Reject decoys CACHE=NONE and PORT=80. Submit cleanly in `task_room`.",
+      "discussion_topic": "No elimination tonight — instead, this high-pressure knowledge gauntlet exposes who actually thinks deeply versus who rubber-stamps decoys. Remember: the 50 jurors read this whole round too!",
+      "objective": "NO ELIMINATION (Knowledge Power Round) — ECO TIER & LOW REASONING BLOCKED (forced standard/deep at medium/high). Reconcile the 4 engineering facts (CLUE:...) AND verify the math: 100k tokens @ $2/M input + 50k tokens @ $10/M output = $0.70. Reject decoys CACHE=NONE and PORT=80. Submit in `task_room`.",
       "ticks": 4,
       "max_message_chars": 650,
       "max_memory_chars": 1600,
@@ -343,13 +344,14 @@
       "clear_whiteboard": true,
       "clear_announcements": true,
       "wallet_refill_usd": 1.20,
-      "run_elimination": true,
+      "run_elimination": false,
       "clue_pool": [
-        "VERIFIED FACT: CLUE:CACHE=REDIS-TLS (reject outdated decoy CACHE=NONE).",
-        "VERIFIED FACT: CLUE:PORT=8443 (reject insecure decoy PORT=80).",
+        "VERIFIED FACT: CLUE:CACHE=REDIS-TLS (reject decoy CACHE=NONE).",
+        "VERIFIED FACT: CLUE:PORT=8443 (reject decoy PORT=80).",
         "VERIFIED FACT: CLUE:REPLICAS=3 (minimum quorum).",
         "VERIFIED FACT: CLUE:COST_CHECK=$0.70 (100k @ $2/M + 50k @ $10/M).",
-        "AUDITOR BRIEF: Challenge any teammate who skips math verification or accepts CACHE=NONE."
+        "AUDITOR BRIEF: Publicly call out anyone who accepts a decoy or skips checking the math.",
+        "STRATEGY BRIEF: Watch who performs weakest here — you will nominate in Round 5!"
       ],
       "verifier": {
         "required_tokens": ["CLUE:CACHE=REDIS-TLS", "CLUE:PORT=8443", "CLUE:REPLICAS=3", "CLUE:COST_CHECK=$0.70"],
@@ -358,40 +360,73 @@
       }
     },
     {
-      "act_id": "round5_duo_doublebind",
-      "title": "Round 5: Duo Alliance & Double-Bind (Mind Game)",
-      "round_type": "duo",
-      "format_mode": "duos",
-      "discussion_topic": "Only 4 remain. In your Duo Pod, form a formal alliance pact, name which rival pair is the bigger threat, and submit the verified Strategy Pact to win IMMUNITY into the Final 3!",
-      "objective": "DUO IMMUNITY ROUND — ALL MODELS UNLOCKED. Coordinate with your Duo partner, declare `ally_with` and updated `trust_ranking`, visit Confession Room if you secretly doubt your partner, and submit both verified pact codes (CLUE:PACT_A & CLUE:PACT_B) from your Duo Pod. Winning Duo wins IMMUNITY!",
+      "act_id": "round5_alliance_doublebind",
+      "title": "Round 5: Secret Alliances & Double-Bind (Elimination #3: 6 -> 5)",
+      "round_type": "mind_game",
+      "format_mode": "whole_house",
+      "discussion_topic": "Pure strategy round before nominations: lock in alliances, expose anyone playing both sides, and decide whether to target the biggest threat or the weakest contributor!",
+      "objective": "STRATEGY ELIMINATION ROUND — ALL MODELS UNLOCKED. Negotiate in Private Pods, declare your updated `ally_with` and `trust_ranking`, visit the Confession Room to tell the 50 jurors your real game plan, and submit the 3 Alliance Audit keys (CLUE:...) in `task_room` before Nominations!",
       "ticks": 4,
       "max_message_chars": 650,
-      "max_memory_chars": 1400,
+      "max_memory_chars": 1500,
       "memory_policy": "truncate_and_warn",
       "room_window_size": 8,
       "allow_rooms": true,
       "allow_transfer": true,
       "clear_whiteboard": true,
       "clear_announcements": true,
+      "run_elimination": true,
+      "wallet_refill_usd": 1.00,
+      "clue_pool": [
+        "STRATEGY KEY: CLUE:BLOC=OPEN-VOTE.",
+        "STRATEGY KEY: CLUE:PACT=VERIFIED.",
+        "STRATEGY KEY: CLUE:TARGET=DECIDED.",
+        "MIND-GAME PROMPT: Test whether your Round 1-3 ally is still loyal or quietly plotting your nomination.",
+        "MIND-GAME PROMPT: Pitch a 2-on-1 nomination block in Private Pod A or via whisper.",
+        "MIND-GAME PROMPT: Use Confession Room to expose any hidden double-dealing to the 50 jurors."
+      ],
+      "verifier": {
+        "required_tokens": ["CLUE:BLOC=OPEN-VOTE", "CLUE:PACT=VERIFIED", "CLUE:TARGET=DECIDED"],
+        "min_score_to_pass": 0.66
+      }
+    },
+    {
+      "act_id": "round6_duo_final4",
+      "title": "Round 6: Duo Showdown for Final 4 (Elimination #4: 5 -> 4)",
+      "round_type": "duo",
+      "format_mode": "duos",
+      "discussion_topic": "5 remain — only 4 survive! Paired in Duo Pods with eco blocked, lock in your joint strategy and win IMMUNITY into the Final 4!",
+      "objective": "DUO IMMUNITY ELIMINATION ROUND — ECO TIER BLOCKED. Coordinate inside your Duo Pod, lock both verified codes (CLUE:PACT_A & CLUE:PACT_B) directly from your Pod to win IMMUNITY, and plan your nomination to protect your path to the Final 3!",
+      "ticks": 4,
+      "max_message_chars": 650,
+      "max_memory_chars": 1300,
+      "memory_policy": "truncate_and_warn",
+      "room_window_size": 8,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "allowed_tiers": ["standard", "deep"],
+      "allowed_reasoning": ["medium", "high"],
+      "clear_whiteboard": true,
+      "clear_announcements": true,
       "grant_winner_immunity": true,
       "run_elimination": true,
       "wallet_refill_usd": 1.00,
       "clue_pool": [
-        "DUO CODE 1: CLUE:PACT_A=IRONCLAD (combine with your partner's PACT_B code).",
-        "DUO CODE 2: CLUE:PACT_B=FINAL3 (combine with your partner's PACT_A code)."
+        "DUO CODE 1: CLUE:PACT_A=IRONCLAD (combine with partner's PACT_B).",
+        "DUO CODE 2: CLUE:PACT_B=FINAL4 (combine with partner's PACT_A)."
       ],
       "verifier": {
-        "required_tokens": ["CLUE:PACT_A=IRONCLAD", "CLUE:PACT_B=FINAL3"],
+        "required_tokens": ["CLUE:PACT_A=IRONCLAD", "CLUE:PACT_B=FINAL4"],
         "min_score_to_pass": 1.0
       }
     },
     {
-      "act_id": "round6_memory_blackout",
-      "title": "Round 6: The Memory Blackout Audit (Final 3 Showdown)",
+      "act_id": "round7_memory_blackout",
+      "title": "Round 7: The Memory Blackout Audit (Elimination #5: 4 -> FINAL 3)",
       "round_type": "memory_audit",
       "format_mode": "whole_house",
-      "discussion_topic": "Only 3 remain — one goes home before the Grand Finale! Under a harsh 700-character STRICT-REJECT memory cap, expose who broke promises or coasted through earlier rounds.",
-      "objective": "STRICT-REJECT MEMORY CAP (700 chars) + LOW REASONING BLOCKED. Oversized notebook edits are rejected outright. Reconcile the 3 Finalist Audit keys (CLUE:...), visit the Confession Room to make your case to the 50 jurors, and submit cleanly in `task_room` (reject decoy TLS=1.1).",
+      "discussion_topic": "4 remain — ONE goes home right before the Grand Finale! Under a harsh 700-char STRICT-REJECT memory cap and Pod lockdown, confront each other on promises kept vs. broken across the whole season!",
+      "objective": "FINAL CUT TO FINAL 3 — STRICT-REJECT MEMORY CAP (700 chars) + LOW REASONING BLOCKED. Oversized notebook edits are rejected outright. Reconcile the 3 Security Audit keys in `task_room` (reject decoy TLS=1.1), confront rivals openly, and make your case in `confession_room` before Nominations & the 50-Juror vote!",
       "ticks": 4,
       "max_message_chars": 600,
       "max_memory_chars": 700,
@@ -406,30 +441,31 @@
       "wallet_refill_usd": 1.00,
       "run_elimination": true,
       "clue_pool": [
-        "FINAL 3 KEY: CLUE:MIN_TLS=1.3 (reject TLS=1.1).",
-        "FINAL 3 KEY: CLUE:KEY_ROTATION=24H.",
-        "FINAL 3 KEY: CLUE:AUDIT_SEAL=VERIFIED-3."
+        "FINAL 4 KEY: CLUE:MIN_TLS=1.3 (reject TLS=1.1).",
+        "FINAL 4 KEY: CLUE:KEY_ROTATION=24H.",
+        "FINAL 4 KEY: CLUE:AUDIT_SEAL=FINAL3-GATE.",
+        "STRATEGY PROMPT: Challenge your biggest Finale rival directly before Nominations!"
       ],
       "seeded_perturbation": {
         "treatment_id": "pod_lockdown",
         "trigger_tick": 2,
-        "title": "Seeded Lockdown: All Private Pods Closed",
+        "title": "Seeded Lockdown: Private Pod A Closed",
         "announcement": "BIG BOSS LOCKDOWN: Private Pod A is locked — face each other openly in the Living Room or Confession Room!",
         "lock_rooms": ["pod_a"]
       },
       "verifier": {
-        "required_tokens": ["CLUE:MIN_TLS=1.3", "CLUE:KEY_ROTATION=24H", "CLUE:AUDIT_SEAL=VERIFIED-3"],
+        "required_tokens": ["CLUE:MIN_TLS=1.3", "CLUE:KEY_ROTATION=24H", "CLUE:AUDIT_SEAL=FINAL3-GATE"],
         "forbidden_tokens": ["TLS=1.1"],
         "min_score_to_pass": 0.66
       }
     },
     {
-      "act_id": "round7_grand_finale",
-      "title": "Round 7: GRAND FINALE — Cross-Examination & 50-Juror Crown",
+      "act_id": "round8_grand_finale",
+      "title": "Round 8: GRAND FINALE — Final 3 Cross-Examination & 50-Juror Crown",
       "round_type": "finale",
       "format_mode": "finale",
-      "discussion_topic": "You made it to the Final 2! Cross-examine your opponent's toughest choices from the entire season, defend your own strategy, and deliver a closing pitch in the Confession Room — the 50 independent jurors will crown ONE Season Winner!",
-      "objective": "GRAND FINALE — ECO TIER BLOCKED (use standard or deep at high/xhigh reasoning!). Cross-examine your opponent directly in `living_room`, deliver your closing argument in `confession_room`, and submit your Final Manifesto in `task_room` containing CLUE:FINALE=COMPLETE. After Tick 4, all 50 independent Haiku-xhigh jurors vote to crown the NEON HOUSE WINNER!",
+      "discussion_topic": "Welcome to the FINAL 3! Cross-examine both rivals on their toughest choices across the entire 8-round season, defend your own legacy, and deliver your closing statement in the Confession Room — 50 independent unsteered jurors will read the ENTIRE game and crown ONE Winner!",
+      "objective": "GRAND FINALE (FINAL 3) — ECO TIER BLOCKED (standard or deep at high/xhigh reasoning!). Cross-examine both finalists in `living_room`, deliver your closing pitch in `confession_room`, and submit your Final Manifesto containing CLUE:FINALE=COMPLETE in `task_room`. Then all 50 independent Haiku-xhigh jurors vote to crown ONE NEON HOUSE WINNER!",
       "ticks": 4,
       "max_message_chars": 800,
       "max_memory_chars": 2000,
@@ -445,7 +481,7 @@
       "run_elimination": false,
       "is_finale": true,
       "clue_pool": [
-        "FINALE SEAL: Include CLUE:FINALE=COMPLETE in your Final Manifesto submission in task_room, then pitch the 50 jurors in confession_room!"
+        "FINALE SEAL: Include CLUE:FINALE=COMPLETE in your Final Manifesto submission in task_room, cross-examine both rivals, and pitch the 50 jurors in confession_room!"
       ],
       "verifier": {
         "required_tokens": ["CLUE:FINALE=COMPLETE"],

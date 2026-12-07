@@ -48,6 +48,8 @@ class LLMRequest:
     max_output_tokens: int = 600
     temperature: Optional[float] = 0.7
     timeout_s: float = 60.0
+    cached_context: Optional[str] = None
+    messages: Optional[list] = None  # optional multi-turn messages [{"role":"user"|"assistant","content":"..."}]
     metadata: Dict[str, Any] = field(default_factory=dict)
 
 

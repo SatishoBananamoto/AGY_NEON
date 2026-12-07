@@ -85,7 +85,8 @@ def build_system_prompt(
             "but you will miss messages while asleep.\n"
             "5. GOAL: Coordinate strictly on facts, surface hidden constraints, avoid empty agreement, "
             "and submit a verified final solution before the clock expires.\n"
-            "Respond ONLY with a single valid JSON object matching this schema:\n"
+            "Respond ONLY with a single raw JSON object starting with `{` and ending with `}`. "
+            "Do NOT use XML tags like <invoke>, do NOT use markdown code fences, and keep thought_summary brief (<= 20 words).\n"
             '{"thought_summary":"brief internal rationale",'
             '"action":"speak|sleep|submit|stay_silent",'
             '"message":"short public message (or empty)",'
@@ -127,7 +128,8 @@ def build_system_prompt(
         "but you miss room activity while asleep.\n"
         "8. SUBMISSIONS: Official answers must be submitted with action `submit` and a concrete `submission` string "
         "(in `task_room` when rooms are enabled).\n\n"
-        "Respond ONLY with a single valid JSON object matching this exact schema:\n"
+        "Respond ONLY with a single raw JSON object starting with `{` and ending with `}`. "
+        "Do NOT call tools, do NOT emit XML <invoke> tags, do NOT wrap in markdown code fences, and keep thought_summary concise (<= 25 words).\n"
         '{"thought_summary":"1-2 sentence internal reasoning",'
         '"action":"speak|move|whisper|sleep|transfer_budget|submit|stay_silent",'
         '"message":"message text or empty",'
@@ -241,6 +243,8 @@ def _extract_json_blob(raw: str) -> Optional[Dict[str, Any]]:
     text = (raw or "").strip()
     if not text:
         return None
+    # Strip stray XML tool-call tags models sometimes emit before JSON
+    text = re.sub(r"</?invoke[^>]*>|</?parameter[^>]*>", " ", text, flags=re.IGNORECASE).strip()
     # Strip markdown code fences if present
     fence = re.search(r"```(?:json)?\s*(\{.*?\})\s*```", text, flags=re.DOTALL)
     if fence:
@@ -271,6 +275,14 @@ def parse_action(raw_text: str, *, max_message_chars: int) -> ParsedAction:
     obj = _extract_json_blob(raw_text)
     if obj is None:
         cleaned = re.sub(r"\s+", " ", (raw_text or "").strip())
+        # Never leak raw truncated JSON or XML tool-call fragments into the public room chat!
+        if cleaned.startswith("{") or cleaned.startswith("```") or "<invoke" in cleaned.lower():
+            return ParsedAction(
+                thought_summary="Truncated or malformed JSON/XML output suppressed from room chat",
+                action="stay_silent",
+                message="",
+                parse_fallback=True,
+            )
         if len(cleaned) > max_message_chars:
             cleaned = cleaned[: max_message_chars - 3] + "..."
         return ParsedAction(

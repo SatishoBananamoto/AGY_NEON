@@ -41,9 +41,18 @@ class AnthropicProvider(BaseProvider):
     def is_configured(self) -> bool:
         return bool(self._key().strip())
 
-    def _build_payload(self, req: LLMRequest, *, include_reasoning: bool = True) -> Dict[str, Any]:
+    def _build_payload(
+        self,
+        req: LLMRequest,
+        *,
+        include_reasoning: bool = True,
+        include_temperature: bool = True,
+    ) -> Dict[str, Any]:
         spec = self.catalog.get(req.model_id, provider_hint="anthropic")
-        max_tokens = max(64, int(req.max_output_tokens))
+        effort = (req.reasoning_effort or spec.default_effort or "medium").lower()
+        # Anthropic 5.5 thinking tokens count inside max_tokens: guarantee enough headroom so JSON never truncates
+        min_headroom = {"low": 1400, "medium": 2400, "high": 3600, "max": 4800}.get(effort, 1400)
+        max_tokens = max(min_headroom if spec.reasoning_mode == "anthropic_effort" else 256, int(req.max_output_tokens))
         payload: Dict[str, Any] = {
             "model": req.model_id,
             "max_tokens": max_tokens,
@@ -51,11 +60,11 @@ class AnthropicProvider(BaseProvider):
             "messages": [{"role": "user", "content": req.user_prompt}],
         }
 
-        effort = (req.reasoning_effort or spec.default_effort or "medium").lower()
         thinking_enabled = False
         if include_reasoning and effort not in ("off", "none", "minimal"):
             if spec.reasoning_mode == "anthropic_effort":
                 payload["output_config"] = {"effort": effort}
+                thinking_enabled = True
             elif spec.reasoning_mode == "anthropic_thinking_budget":
                 budget = EFFORT_BUDGET_MAP.get(effort, 1024)
                 # Anthropic requires max_tokens > thinking.budget_tokens
@@ -63,7 +72,7 @@ class AnthropicProvider(BaseProvider):
                 payload["thinking"] = {"type": "enabled", "budget_tokens": budget}
                 thinking_enabled = True
 
-        if req.temperature is not None and not thinking_enabled:
+        if include_temperature and req.temperature is not None and not thinking_enabled and spec.reasoning_mode != "anthropic_effort":
             payload["temperature"] = float(req.temperature)
         return payload
 
@@ -78,13 +87,19 @@ class AnthropicProvider(BaseProvider):
             "content-type": "application/json",
         }
         t0 = time.monotonic()
-        payload = self._build_payload(req, include_reasoning=True)
+        payload = self._build_payload(req, include_reasoning=True, include_temperature=True)
         resp = self._post(headers, payload, req.timeout_s)
 
-        # Graceful fallback if a model rejects output_config / thinking fields
-        if resp.status_code == 400 and any(k in resp.text.lower() for k in ("output_config", "effort", "thinking")):
-            payload = self._build_payload(req, include_reasoning=False)
-            resp = self._post(headers, payload, req.timeout_s)
+        # Graceful fallback if a model rejects temperature / output_config / thinking fields
+        if resp.status_code == 400:
+            low_err = resp.text.lower()
+            if "temperature" in low_err:
+                payload = self._build_payload(req, include_reasoning=True, include_temperature=False)
+                resp = self._post(headers, payload, req.timeout_s)
+                low_err = resp.text.lower()
+            if resp.status_code == 400 and any(k in low_err for k in ("output_config", "effort", "thinking")):
+                payload = self._build_payload(req, include_reasoning=False, include_temperature=False)
+                resp = self._post(headers, payload, req.timeout_s)
 
         latency_ms = int((time.monotonic() - t0) * 1000)
         if resp.status_code >= 400:

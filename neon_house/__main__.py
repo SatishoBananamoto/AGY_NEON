@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import getpass
 import json
 import sys
 from pathlib import Path
@@ -10,6 +11,7 @@ from typing import List, Optional
 
 from .engine.protocol import assert_blind_prompt
 from .engine.storage import RunStore
+from .env_loader import PROVIDER_ENV_MAP, save_key_to_env
 from .models import ModelCatalog
 from .providers import ProviderRegistry
 from .show.config_loader import load_show_config
@@ -17,6 +19,23 @@ from .show.metrics import compute_run_metrics
 from .show.orchestrator import ShowOrchestrator
 from .web.server import create_server
 from .x_studio.exporter import export_x_package
+
+
+def _cmd_set_key(args: argparse.Namespace) -> int:
+    prov = args.provider.strip().lower()
+    env_var = PROVIDER_ENV_MAP.get(prov)
+    if not env_var:
+        print(f"Unsupported provider '{args.provider}'. Choose from: claude, openai, gemini, xai", file=sys.stderr)
+        return 2
+    val = getpass.getpass(f"Paste {env_var} (input hidden): ").strip()
+    if not val:
+        print("Aborted: empty key.", file=sys.stderr)
+        return 1
+    if env_var == "ANTHROPIC_API_KEY" and not val.startswith("sk-ant-"):
+        print("Warning: key does not start with 'sk-ant-'. Double-check you pasted the right key.", file=sys.stderr)
+    save_key_to_env(env_var, val)
+    print(f"Saved {env_var} safely with private 0600 permissions.")
+    return 0
 
 
 def _cmd_doctor(_args: argparse.Namespace) -> int:
@@ -45,6 +64,62 @@ def _cmd_doctor(_args: argparse.Namespace) -> int:
     return 0
 
 
+def _print_live_event(ev: object) -> None:
+    kind = getattr(ev, "kind", "")
+    tick = getattr(ev, "tick", 0)
+    act_id = getattr(ev, "act_id", "")
+    aname = getattr(ev, "agent_name", "")
+    room = getattr(ev, "room", "")
+    p = getattr(ev, "payload", {}) or {}
+    if kind == "ACT_START":
+        print(f"\n=== [{act_id}] {p.get('title','')} (ticks={p.get('ticks')}, mem_cap={p.get('max_memory_chars')}c, msg_cap={p.get('max_message_chars')}c) ===", flush=True)
+    elif kind == "SCREENING_COMPLETE":
+        print("\n=== STAGE 1 BLIND SCREENING LEADERBOARD ===", flush=True)
+        for r in p.get("leaderboard", []):
+            mark = "FINALIST" if r.get("selected") else "cut"
+            print(f"  #{r['rank']} {r['name']:22s} | score={r['total_score']:5.1f} | left=${r['wallet_remaining_usd']:.4f} | mem={r['memory_chars']}c | {mark}", flush=True)
+    elif kind == "AWAKENING_HANDOFF":
+        print("\n=== STAGE 2 AWAKENING (CARRIED-OVER NOTEBOOKS) ===", flush=True)
+        for f in p.get("finalists", []):
+            print(f"  -> {f['name']}: carried {f['carried_memory_chars']}c notebook | house wallet=${f['house_starting_wallet_usd']:.2f}", flush=True)
+    elif kind == "LLM_CALL":
+        u = p.get("usage") or {}
+        print(
+            f"  [T{tick} COST] {aname} | {p.get('model_id')} ({p.get('reasoning_effort')}) | "
+            f"in={u.get('input_tokens')} out={u.get('output_tokens')} think={u.get('reasoning_tokens')} | "
+            f"${u.get('cost_usd',0):.5f} | left=${p.get('wallet_after_usd',0):.4f} | {p.get('latency_ms')}ms"
+            + (" [FALLBACK_PARSE]" if p.get("parse_fallback") else ""),
+            flush=True,
+        )
+    elif kind in ("ROOM_SPEECH", "CONFESSION"):
+        tag = "CONFESSION" if kind == "CONFESSION" else room
+        print(f"  [T{tick} {tag}] {aname}: {p.get('text','')}", flush=True)
+    elif kind == "ROOM_MOVE":
+        print(f"  [T{tick} MOVE] {aname}: {p.get('from_room')} -> {p.get('to_label', p.get('to_room'))}", flush=True)
+    elif kind == "PRIVATE_WHISPER":
+        print(f"  [T{tick} WHISPER] {aname} -> {p.get('target_name')}: {p.get('text','')}", flush=True)
+    elif kind == "BUDGET_TRANSFER":
+        flag = " [UNMUTED!]" if p.get("recipient_unmuted") else ""
+        print(f"  [T{tick} TRANSFER] {aname} -> {p.get('target_name')} ${p.get('amount_usd',0):.3f}{flag}: {p.get('note','')}", flush=True)
+    elif kind == "MEMORY_UPDATED":
+        st = "REJECTED" if p.get("rejected") else ("TRUNCATED" if p.get("truncated") else "ok")
+        print(f"  [T{tick} MEM] {aname}: {p.get('after_chars')}/{p.get('max_chars')}c ({st}) | +{len(p.get('added_lines',[]))} / -{len(p.get('removed_lines',[]))} lines", flush=True)
+    elif kind == "AGENT_BROKE_MUTED":
+        print(f"  [T{tick} MUTED] {aname} HARD MUTED AT ${p.get('wallet_usd',0):.4f} ({p.get('reason','')})", flush=True)
+    elif kind == "BUDGET_FORCED_DOWNGRADE":
+        print(f"  [T{tick} DOWNGRADE] {aname}: {p.get('from_tier')} -> {p.get('to_tier')} (wallet=${p.get('wallet_usd',0):.4f})", flush=True)
+    elif kind == "TASK_SUBMISSION":
+        ver = p.get("verification") or {}
+        print(f"  [T{tick} SUBMIT] {aname}: {p.get('submission','')[:140]} => {'PASS' if ver.get('passed') else 'FAIL'} ({ver.get('summary','')})", flush=True)
+    elif kind == "DIRECTOR_INTERVENTION":
+        print(f"  [T{tick} BIG BOSS] {p.get('title','')}: {p.get('announcement','')}", flush=True)
+    elif kind in ("PROVIDER_ERROR", "PROVIDER_RETRY", "BUDGET_CAP_HALT"):
+        print(f"  [T{tick} {kind}] {aname}: {p}", flush=True)
+    elif kind == "ACT_END":
+        ver = p.get("verification") or {}
+        print(f"=== [{act_id} END] {'PASS' if ver.get('passed') else 'FAIL'} | {ver.get('summary','')} ===\n", flush=True)
+
+
 def _cmd_run(args: argparse.Namespace) -> int:
     cfg = load_show_config(Path(args.show))
     if args.providers:
@@ -60,6 +135,8 @@ def _cmd_run(args: argparse.Namespace) -> int:
 
     out_dir = Path(args.out) if args.out else None
     orch = ShowOrchestrator(cfg, run_dir=out_dir, force_mock=args.mock)
+    if args.live:
+        orch.store.subscribe(_print_live_event)
     res = orch.run_full()
     m = res["metrics"]
     x = res["x_export"]
@@ -117,12 +194,16 @@ def main(argv: Optional[List[str]] = None) -> int:
 
     sub.add_parser("doctor", help="Check provider readiness, pricing catalog, and show configs")
 
+    psk = sub.add_parser("set-key", help="Privately prompt for and save an API key (hidden input, 0600 perms)")
+    psk.add_argument("provider", help="Provider name: claude, openai, gemini, or xai")
+
     pr = sub.add_parser("run", help="Run a full experiment from the CLI")
     pr.add_argument("--show", required=True, help="Path to show JSON config")
     pr.add_argument("--mock", action="store_true", help="Use $0 deterministic mock provider")
     pr.add_argument("--providers", default="", help="Optional comma-separated provider filter (e.g. anthropic,openai)")
     pr.add_argument("--run-max-usd", type=float, default=None, help="Override global run USD cap")
     pr.add_argument("--no-screening", action="store_true", help="Skip Stage 1 Blind Screening")
+    pr.add_argument("--live", action="store_true", help="Stream live events cleanly to terminal as they happen")
     pr.add_argument("--out", default="", help="Output directory for run logs and X exports")
 
     ps = sub.add_parser("serve", help="Start the Live Big Boss Control Room web server")
@@ -134,6 +215,8 @@ def main(argv: Optional[List[str]] = None) -> int:
     px.add_argument("--title", default="", help="Optional custom title for X cards/thread")
 
     args = p.parse_args(argv)
+    if args.cmd == "set-key":
+        return _cmd_set_key(args)
     if args.cmd == "doctor":
         return _cmd_doctor(args)
     if args.cmd == "run":

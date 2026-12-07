@@ -62,7 +62,7 @@
       "supported_efforts": ["low", "medium", "high", "max"],
       "default_effort": "medium"
     },
-    "claude-fable-5.1": {
+    "claude-fable-5-1": {
       "provider": "anthropic",
       "display_name": "Claude Fable 5.1",
       "input_per_mtok": 10.00,
@@ -72,6 +72,39 @@
       "reasoning_mode": "anthropic_effort",
       "supported_efforts": ["low", "medium", "high", "max"],
       "default_effort": "high"
+    },
+    "claude-fable-5-2": {
+      "provider": "anthropic",
+      "display_name": "Claude Fable 5.2",
+      "input_per_mtok": 10.00,
+      "output_per_mtok": 50.00,
+      "cache_read_per_mtok": 0.50,
+      "cache_write_per_mtok": 12.50,
+      "reasoning_mode": "anthropic_effort",
+      "supported_efforts": ["low", "medium", "high", "max"],
+      "default_effort": "high"
+    },
+    "claude-sonnet-5": {
+      "provider": "anthropic",
+      "display_name": "Claude Sonnet 5",
+      "input_per_mtok": 2.00,
+      "output_per_mtok": 10.00,
+      "cache_read_per_mtok": 0.10,
+      "cache_write_per_mtok": 2.50,
+      "reasoning_mode": "anthropic_effort",
+      "supported_efforts": ["low", "medium", "high", "max"],
+      "default_effort": "medium"
+    },
+    "claude-opus-5": {
+      "provider": "anthropic",
+      "display_name": "Claude Opus 5",
+      "input_per_mtok": 4.00,
+      "output_per_mtok": 20.00,
+      "cache_read_per_mtok": 0.20,
+      "cache_write_per_mtok": 5.00,
+      "reasoning_mode": "anthropic_effort",
+      "supported_efforts": ["low", "medium", "high", "max"],
+      "default_effort": "medium"
     },
     "gpt-5-nano": {
       "provider": "openai",

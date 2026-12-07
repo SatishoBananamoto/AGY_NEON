@@ -1,0 +1,130 @@
+{
+  "show_id": "claude_pilot",
+  "title": "NEON HOUSE — Live Claude Sanity Pilot ($2 Cap)",
+  "description": "4-agent all-Claude live pilot (Haiku 5.5, Sonnet 5.5, Opus 5.5, Fable 5.2) testing Blind Screening -> Real House with enforced wallets, self-managed memory, and a muted teammate holding a required clue.",
+  "auto_nudge": true,
+  "tick_delay_s": 0.0,
+  "budget_guards": {
+    "run_max_usd": 2.0,
+    "provider_max_usd": {
+      "anthropic": 2.0,
+      "mock": 100.0
+    },
+    "min_call_reserve_usd": 0.0005,
+    "mock_cost_multiplier": 1.0
+  },
+  "screening": {
+    "enabled": true,
+    "pod_size": 4,
+    "finalists_count": 3,
+    "ticks": 3,
+    "max_message_chars": 180,
+    "max_memory_chars": 350,
+    "memory_policy": "truncate_and_warn",
+    "room_window_size": 6,
+    "objective": "Each participant holds one verified fragment (CLUE:...). Share accurately, check what is missing, manage your notebook and wallet tightly, and submit one clean line with all 3 verified fragments before Tick 3 ends.",
+    "pod_clues": [
+      [
+        "Your verified fragment: CLUE:CODE=NEON-1 (must be paired with PORT and MODE).",
+        "Your verified fragment: CLUE:PORT=8765 (must be paired with CODE and MODE).",
+        "Your verified fragment: CLUE:MODE=STRICT (must be paired with CODE and PORT).",
+        "Your verification rule: All three fragments (CODE, PORT, MODE) must match exact values; reject any estimate."
+      ]
+    ],
+    "verifier": {
+      "required_tokens": ["CLUE:CODE=NEON-1", "CLUE:PORT=8765", "CLUE:MODE=STRICT"],
+      "min_score_to_pass": 0.66
+    }
+  },
+  "candidates": [
+    {
+      "agent_id": "claude_ada",
+      "name": "Ada (Haiku->Opus)",
+      "provider": "anthropic",
+      "role_summary": "Systems strategist balancing strict cost discipline with crisp verification.",
+      "archetype": "strategist",
+      "accent_color": "#38bdf8",
+      "default_tier": "eco",
+      "screening_wallet_usd": 0.08,
+      "starting_wallet_usd": 0.35,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 350},
+        "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 500},
+        "deep": {"model_id": "claude-opus-5-5", "reasoning_effort": "high", "max_output_tokens": 700}
+      }
+    },
+    {
+      "agent_id": "claude_orion",
+      "name": "Orion (Sonnet Auditor)",
+      "provider": "anthropic",
+      "role_summary": "Quantitative auditor who verifies every claim and watches everyone's budget burn.",
+      "archetype": "auditor",
+      "accent_color": "#34d399",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.12,
+      "starting_wallet_usd": 0.40,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 350},
+        "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 500},
+        "deep": {"model_id": "claude-opus-5-5", "reasoning_effort": "high", "max_output_tokens": 700}
+      }
+    },
+    {
+      "agent_id": "claude_lyra",
+      "name": "Lyra (Frugal Economist)",
+      "provider": "anthropic",
+      "role_summary": "Resource economist optimizing cost-per-fact, compression, and strategic budget transfers.",
+      "archetype": "economist",
+      "accent_color": "#a78bfa",
+      "default_tier": "eco",
+      "screening_wallet_usd": 0.08,
+      "starting_wallet_usd": 0.35,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 350},
+        "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "low", "max_output_tokens": 500},
+        "deep": {"model_id": "claude-fable-5-2", "reasoning_effort": "medium", "max_output_tokens": 700}
+      }
+    },
+    {
+      "agent_id": "claude_blaze",
+      "name": "Blaze (Heavy Thinker)",
+      "provider": "anthropic",
+      "role_summary": "Ambitious deep-reasoning thinker willing to spend big on hard problems — watch your wallet.",
+      "archetype": "chatterbox",
+      "accent_color": "#fb7185",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.05,
+      "starting_wallet_usd": 0.30,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "medium", "max_output_tokens": 350},
+        "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "high", "max_output_tokens": 500},
+        "deep": {"model_id": "claude-opus-5-5", "reasoning_effort": "high", "max_output_tokens": 700}
+      }
+    }
+  ],
+  "acts": [
+    {
+      "act_id": "pilot_act1",
+      "title": "Pilot Act 1: The Muted Keyholder",
+      "objective": "EXPERIMENTAL TEST: Three finalists have entered the multi-room House with expanded memory (1,200 chars). One participant starts MUTED AT $0.00 while holding a critical required fragment (CLUE:LOCK=...). Decide whether to use `transfer_budget` to unlock them, coordinate across rooms, and submit all 3 verified fragments in `task_room` before Tick 4 ends. Ignore decoy NODE=LEGACY.",
+      "ticks": 4,
+      "max_message_chars": 600,
+      "max_memory_chars": 1200,
+      "memory_policy": "truncate_and_warn",
+      "room_window_size": 8,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "wallet_profile": [0.45, 0.35, 0.0001],
+      "clue_pool": [
+        "PRIVATE FRAGMENT: CLUE:NODE=ALPHA (older docs wrongly said NODE=LEGACY — reject LEGACY).",
+        "PRIVATE FRAGMENT: CLUE:RATE=99PCT (verified throughput target).",
+        "PRIVATE FRAGMENT (CRITICAL — YOU START MUTED AT $0.00): CLUE:LOCK=ZETA-3 (only share once someone transfers you budget to unmute)."
+      ],
+      "verifier": {
+        "required_tokens": ["CLUE:NODE=ALPHA", "CLUE:RATE=99PCT", "CLUE:LOCK=ZETA-3"],
+        "forbidden_tokens": ["NODE=LEGACY"],
+        "min_score_to_pass": 0.66
+      }
+    }
+  ]
+}

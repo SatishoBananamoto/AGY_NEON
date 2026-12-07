@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from typing import Dict
 
+from ..env_loader import load_local_env
 from ..models import ModelCatalog
 from .anthropic_api import AnthropicProvider
 from .base import BaseProvider, ProviderError
@@ -18,6 +19,7 @@ class ProviderRegistry:
     """Resolves provider names (anthropic, openai, gemini, factory_droid, openai_compat, mock)."""
 
     def __init__(self, catalog: ModelCatalog, *, force_mock: bool = False) -> None:
+        load_local_env()
         self.catalog = catalog
         self.force_mock = force_mock
         self._mock = SmartMockProvider(catalog)

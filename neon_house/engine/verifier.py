@@ -54,7 +54,9 @@ def verify_submission(submission: str, verifier_cfg: Dict[str, Any]) -> Verifica
     matched: List[str] = []
     missing: List[str] = []
     for tok in req_tokens:
-        if tok.lower() in low:
+        tlow = tok.lower()
+        alt = tlow[5:] if tlow.startswith("clue:") else None
+        if tlow in low or (alt and alt in low):
             matched.append(tok)
         else:
             missing.append(tok)

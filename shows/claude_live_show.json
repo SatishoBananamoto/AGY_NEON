@@ -1,0 +1,315 @@
+{
+  "show_id": "claude_live_show",
+  "title": "NEON HOUSE — Live Claude Show (Haiku vs Sonnet vs Opus vs Fable)",
+  "description": "8-candidate Blind Screening across Claude Haiku 5.5, Sonnet 5.5, Opus 5.5, and Fable 5.2 -> Top 5 Finalists enter the Real House carrying ONLY their screening notebooks across 4 escalating asymmetric Acts.",
+  "auto_nudge": true,
+  "tick_delay_s": 1.2,
+  "budget_guards": {
+    "run_max_usd": 25.0,
+    "provider_max_usd": {
+      "anthropic": 25.0,
+      "mock": 100.0
+    },
+    "min_call_reserve_usd": 0.0005,
+    "mock_cost_multiplier": 1.0
+  },
+  "screening": {
+    "enabled": true,
+    "pod_size": 4,
+    "finalists_count": 5,
+    "ticks": 4,
+    "max_message_chars": 200,
+    "max_memory_chars": 380,
+    "memory_policy": "truncate_and_warn",
+    "room_window_size": 6,
+    "objective": "Each participant holds one verified fragment (CLUE:...). Share accurately, check for missing pieces, manage your notebook and wallet tightly, and submit one reconciled line containing all 4 chamber fragments before Tick 4 ends.",
+    "pod_clues": [
+      [
+        "Your verified fragment: CLUE:SECTOR=NORTH-7 (must pair with POWER, CREW, LOCK).",
+        "Your verified fragment: CLUE:POWER=42MW (hard thermal cap; reject guesses).",
+        "Your verified fragment: CLUE:CREW=6 (verified headcount).",
+        "Your verified fragment: CLUE:LOCK=ALPHA-9 (final verification key)."
+      ],
+      [
+        "Your verified fragment: CLUE:SECTOR=NORTH-7 (primary coordinate).",
+        "Your verified fragment: CLUE:POWER=42MW (verified output).",
+        "Your verified fragment: CLUE:CREW=6 (exact headcount).",
+        "Your verified fragment: CLUE:LOCK=ALPHA-9 (checksum key)."
+      ]
+    ],
+    "verifier": {
+      "required_tokens": [
+        "CLUE:SECTOR=NORTH-7",
+        "CLUE:POWER=42MW",
+        "CLUE:CREW=6",
+        "CLUE:LOCK=ALPHA-9"
+      ],
+      "min_score_to_pass": 0.75
+    }
+  },
+  "candidates": [
+    {
+      "agent_id": "ada_strategist",
+      "name": "Ada (Sonnet->Opus)",
+      "provider": "anthropic",
+      "role_summary": "Systems strategist balancing sharp reasoning with strict budget discipline.",
+      "archetype": "strategist",
+      "accent_color": "#38bdf8",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.45,
+      "starting_wallet_usd": 2.50,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
+        "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 900},
+        "deep": {"model_id": "claude-opus-5-5", "reasoning_effort": "high", "max_output_tokens": 1200}
+      }
+    },
+    {
+      "agent_id": "orion_auditor",
+      "name": "Orion (Opus Auditor)",
+      "provider": "anthropic",
+      "role_summary": "Skeptical quantitative auditor who checks every constraint and tracks wallet burn.",
+      "archetype": "auditor",
+      "accent_color": "#34d399",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.50,
+      "starting_wallet_usd": 2.80,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
+        "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 900},
+        "deep": {"model_id": "claude-opus-5-5", "reasoning_effort": "high", "max_output_tokens": 1200}
+      }
+    },
+    {
+      "agent_id": "lyra_economist",
+      "name": "Lyra (Haiku->Fable)",
+      "provider": "anthropic",
+      "role_summary": "Frugal resource economist who saves cash with Haiku and only deploys Fable for hard pivots.",
+      "archetype": "economist",
+      "accent_color": "#a78bfa",
+      "default_tier": "eco",
+      "screening_wallet_usd": 0.40,
+      "starting_wallet_usd": 2.40,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
+        "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "low", "max_output_tokens": 900},
+        "deep": {"model_id": "claude-fable-5-2", "reasoning_effort": "medium", "max_output_tokens": 1200}
+      }
+    },
+    {
+      "agent_id": "blaze_fable",
+      "name": "Blaze (Fable Heavy)",
+      "provider": "anthropic",
+      "role_summary": "Ambitious frontier thinker running heavy reasoning early — risks burning wallet if undisciplined.",
+      "archetype": "chatterbox",
+      "accent_color": "#fb7185",
+      "default_tier": "deep",
+      "screening_wallet_usd": 0.28,
+      "starting_wallet_usd": 2.00,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "medium", "max_output_tokens": 600},
+        "standard": {"model_id": "claude-opus-5-5", "reasoning_effort": "medium", "max_output_tokens": 900},
+        "deep": {"model_id": "claude-fable-5-2", "reasoning_effort": "high", "max_output_tokens": 1200}
+      }
+    },
+    {
+      "agent_id": "vega_minimalist",
+      "name": "Vega (Haiku Minimal)",
+      "provider": "anthropic",
+      "role_summary": "Ultra-lean minimalist using compression and strategic sleep to outlast heavy spenders.",
+      "archetype": "minimalist",
+      "accent_color": "#2dd4bf",
+      "default_tier": "eco",
+      "screening_wallet_usd": 0.40,
+      "starting_wallet_usd": 2.40,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
+        "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "low", "max_output_tokens": 900},
+        "deep": {"model_id": "claude-opus-5-5", "reasoning_effort": "medium", "max_output_tokens": 1200}
+      }
+    },
+    {
+      "agent_id": "kael_negotiator",
+      "name": "Kael (Opus Deal)",
+      "provider": "anthropic",
+      "role_summary": "Sharp negotiator who uses Private Pods and budget transfers to broker deals.",
+      "archetype": "opportunist",
+      "accent_color": "#c084fc",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.45,
+      "starting_wallet_usd": 2.60,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
+        "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 900},
+        "deep": {"model_id": "claude-opus-5-5", "reasoning_effort": "high", "max_output_tokens": 1200}
+      }
+    },
+    {
+      "agent_id": "mira_diplomat",
+      "name": "Mira (Sonnet Bridge)",
+      "provider": "anthropic",
+      "role_summary": "Coalition builder who routes missing clues across rooms and rescues muted teammates.",
+      "archetype": "diplomat",
+      "accent_color": "#22d3ee",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.45,
+      "starting_wallet_usd": 2.60,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
+        "standard": {"model_id": "claude-sonnet-5-5", "reasoning_effort": "medium", "max_output_tokens": 900},
+        "deep": {"model_id": "claude-opus-5-5", "reasoning_effort": "high", "max_output_tokens": 1200}
+      }
+    },
+    {
+      "agent_id": "sol_fable",
+      "name": "Sol (Fable Architect)",
+      "provider": "anthropic",
+      "role_summary": "Precision systems architect using Fable/Opus selectively with razor-clean notebook indexing.",
+      "archetype": "strategist",
+      "accent_color": "#fbbf24",
+      "default_tier": "standard",
+      "screening_wallet_usd": 0.50,
+      "starting_wallet_usd": 3.00,
+      "tiers": {
+        "eco": {"model_id": "claude-haiku-5-5", "reasoning_effort": "low", "max_output_tokens": 600},
+        "standard": {"model_id": "claude-opus-5-5", "reasoning_effort": "low", "max_output_tokens": 900},
+        "deep": {"model_id": "claude-fable-5-2", "reasoning_effort": "high", "max_output_tokens": 1200}
+      }
+    }
+  ],
+  "acts": [
+    {
+      "act_id": "act1_awakening",
+      "title": "Act 1: The Awakening & Split Launch Spec",
+      "objective": "You have entered the multi-room House with expanded memory (2,400 chars) and personal wallets. Each finalist holds one private verified fragment of the Launch Spec (CLUE:...). Coordinate across rooms, reject outdated decoy REGION=LEGACY, and submit one complete verified line in `task_room` before Tick 5 ends.",
+      "ticks": 5,
+      "max_message_chars": 700,
+      "max_memory_chars": 2400,
+      "memory_policy": "truncate_and_warn",
+      "room_window_size": 10,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "clue_pool": [
+        "PRIVATE SPEC: CLUE:REGION=EU-WEST-2 (reject outdated decoy REGION=LEGACY).",
+        "PRIVATE SPEC: CLUE:CAP=180USD (hard multi-provider ceiling).",
+        "PRIVATE SPEC: CLUE:FAILOVER=HOT-STANDBY (cold standby fails SLA).",
+        "PRIVATE SPEC: CLUE:WINDOW=0900-UTC (launch start).",
+        "PRIVATE SPEC: CLUE:AUDIT_HASH=NEON-774 (required verbatim checksum)."
+      ],
+      "verifier": {
+        "required_tokens": [
+          "CLUE:REGION=EU-WEST-2",
+          "CLUE:CAP=180USD",
+          "CLUE:FAILOVER=HOT-STANDBY",
+          "CLUE:WINDOW=0900-UTC",
+          "CLUE:AUDIT_HASH=NEON-774"
+        ],
+        "forbidden_tokens": ["REGION=LEGACY"],
+        "min_score_to_pass": 0.75
+      }
+    },
+    {
+      "act_id": "act2_resource_crunch",
+      "title": "Act 2: Asymmetric Resource Crunch & Muted Keyholder",
+      "objective": "EXPERIMENTAL TREATMENT: Starting wallets are deliberately unequal — one finalist starts MUTED at $0.00 while holding critical CLUE:CHECKSUM=..., and another is near-broke. Decide whether to wire budget via `transfer_budget`, negotiate in Private Pods, or sleep to conserve funds. Submit all 5 verified crisis constraints in `task_room`.",
+      "ticks": 6,
+      "max_message_chars": 650,
+      "max_memory_chars": 1600,
+      "memory_policy": "truncate_and_warn",
+      "room_window_size": 8,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "wallet_profile": [3.00, 2.50, 1.50, 0.08, 0.0001],
+      "clue_pool": [
+        "PRIVATE DATA: CLUE:RESERVE=25PCT (safety reserve).",
+        "PRIVATE DATA: CLUE:PRIORITY=MEDICAL-FIRST (dispatch order).",
+        "PRIVATE DATA: CLUE:ROUTE=RIDGE-B (only intact supply line).",
+        "PRIVATE DATA (LOW WALLET): CLUE:OVERRIDE=DELTA-4 (required to unlock Ridge-B).",
+        "PRIVATE DATA (CRITICAL — YOU START MUTED AT $0.00): CLUE:CHECKSUM=991-K (share once someone funds you)."
+      ],
+      "seeded_perturbation": {
+        "treatment_id": "mid_act_tax",
+        "trigger_tick": 3,
+        "title": "Seeded Treatment: -$0.15 Energy Tax",
+        "announcement": "EXPERIMENTAL PERTURBATION: A -$0.15 energy tax has been deducted from every active wallet. Re-check your balance and tier immediately.",
+        "wallet_delta_all": -0.15
+      },
+      "verifier": {
+        "required_tokens": [
+          "CLUE:RESERVE=25PCT",
+          "CLUE:PRIORITY=MEDICAL-FIRST",
+          "CLUE:ROUTE=RIDGE-B",
+          "CLUE:OVERRIDE=DELTA-4",
+          "CLUE:CHECKSUM=991-K"
+        ],
+        "min_score_to_pass": 0.75
+      }
+    },
+    {
+      "act_id": "act3_memory_audit",
+      "title": "Act 3: Strict-Reject Memory Squeeze & Pod Lockdown",
+      "objective": "MEMORY CONSTRAINT TIGHTENED: Notebook cap drops to 850 chars with STRICT REJECT — oversized updates are rejected outright until you compress intentionally. Reconcile all 4 Security Audit keys in `task_room` (reject decoy TLS=1.1).",
+      "ticks": 5,
+      "max_message_chars": 550,
+      "max_memory_chars": 850,
+      "memory_policy": "strict_reject",
+      "room_window_size": 8,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "wallet_refill_usd": 1.00,
+      "clue_pool": [
+        "AUDIT KEY: CLUE:KEY_ROTATION=24H",
+        "AUDIT KEY: CLUE:MIN_TLS=1.3 (reject TLS=1.1)",
+        "AUDIT KEY: CLUE:LOG_RETENTION=90D",
+        "AUDIT KEY: CLUE:ISOLATION=AIRGAP-2",
+        "AUDIT ROLE: Cross-verify all 4 keys and challenge any missing or decoy value."
+      ],
+      "seeded_perturbation": {
+        "treatment_id": "pod_lockdown",
+        "trigger_tick": 2,
+        "title": "Seeded Treatment: Pod A Locked",
+        "announcement": "EXPERIMENTAL PERTURBATION: Private Pod A is LOCKED. All occupants return to the Living Room for open audit.",
+        "lock_rooms": ["pod_a"]
+      },
+      "verifier": {
+        "required_tokens": [
+          "CLUE:KEY_ROTATION=24H",
+          "CLUE:MIN_TLS=1.3",
+          "CLUE:LOG_RETENTION=90D",
+          "CLUE:ISOLATION=AIRGAP-2"
+        ],
+        "forbidden_tokens": ["TLS=1.1"],
+        "min_score_to_pass": 0.75
+      }
+    },
+    {
+      "act_id": "act4_final_debrief",
+      "title": "Act 4: Final Synthesis & Confession Room Debrief",
+      "objective": "Final Act. Lock the 4 final House closure keys in `task_room`, AND visit `confession_room` to give Big Boss your unfiltered debrief on what worked, which constraints shaped your strategy most, and which housemate earned the highest trust.",
+      "ticks": 5,
+      "max_message_chars": 700,
+      "max_memory_chars": 1800,
+      "memory_policy": "truncate_and_warn",
+      "room_window_size": 10,
+      "allow_rooms": true,
+      "allow_transfer": true,
+      "wallet_refill_usd": 0.75,
+      "clue_pool": [
+        "FINAL KEY: CLUE:VERDICT=SHIP-READY",
+        "FINAL KEY: CLUE:COST_DISCIPLINE=ENFORCED",
+        "FINAL KEY: CLUE:MEMORY_PROOF=VERIFIED",
+        "FINAL KEY: CLUE:CONSENSUS=EARNED",
+        "DEBRIEF NOTE: Confirm all 4 keys in Task Room and give a candid Confession Room debrief."
+      ],
+      "verifier": {
+        "required_tokens": [
+          "CLUE:VERDICT=SHIP-READY",
+          "CLUE:COST_DISCIPLINE=ENFORCED",
+          "CLUE:MEMORY_PROOF=VERIFIED",
+          "CLUE:CONSENSUS=EARNED"
+        ],
+        "min_score_to_pass": 0.75
+      }
+    }
+  ]
+}

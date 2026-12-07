@@ -15,7 +15,7 @@
       "cache_read_per_mtok": 0.01,
       "cache_write_per_mtok": 0.125,
       "reasoning_mode": "anthropic_effort",
-      "supported_efforts": ["low", "medium", "high"],
+      "supported_efforts": ["low", "medium", "high", "xhigh"],
       "default_effort": "low"
     },
     "claude-haiku-4-5-20251001": {

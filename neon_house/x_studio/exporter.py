@@ -33,7 +33,28 @@ def score_highlights(events: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
         headline = ""
         quote = ""
 
-        if kind == "AGENT_BROKE_MUTED" and p.get("newly_muted"):
+        if kind == "SEASON_WINNER_CROWNED":
+            score = 100
+            tag = "SEASON_WINNER"
+            headline = f"{p.get('name')} crowned NEON HOUSE Winner ({p.get('support_votes')}/{p.get('total_jurors')} jurors)"
+            quote = f"Won the Grand Finale with {p.get('support_pct')}% of independent 50-juror audience support."
+        elif kind == "AGENT_ELIMINATED":
+            score = 99
+            tag = "ELIMINATION"
+            headline = f"{p.get('eliminated_name')} ELIMINATED ({p.get('support_votes')}/{p.get('total_jurors')} juror support)"
+            sr = (p.get("sample_reasons") or [{}])[0]
+            quote = f"Lowest audience support after {p.get('act_title')}. Juror note: {sr.get('reason','')}"
+        elif kind == "IMMUNITY_GRANTED":
+            score = 87
+            tag = "IMMUNITY"
+            headline = f"{' & '.join(p.get('immune_names') or [])} won Round Immunity"
+            quote = str(p.get("reason") or "Protected from nomination this round.")
+        elif kind == "ALLIANCE_DECLARED":
+            score = 78
+            tag = "ALLIANCE"
+            headline = f"{ev['agent_name']} formed an alliance with {p.get('ally_name')}"
+            quote = "Publicly aligned before nominations."
+        elif kind == "AGENT_BROKE_MUTED" and p.get("newly_muted"):
             score = 98
             tag = "BANKRUPTCY"
             headline = f"{ev['agent_name']} hit $0.00 and was hard-muted mid-task"
@@ -395,6 +416,52 @@ def _build_experiment_report_md(
     return "\n".join(lines) + "\n"
 
 
+def _render_jury_svg(events: List[Dict[str, Any]]) -> Optional[str]:
+    vote_evs = [e for e in events if e.get("kind") == "AUDIENCE_VOTE_COMPLETE"]
+    if not vote_evs:
+        return None
+    latest = vote_evs[-1]["payload"]
+    is_fin = bool(latest.get("is_finale"))
+    noms = sorted(
+        latest.get("nominees") or [],
+        key=lambda n: int((latest.get("tally") or {}).get(n["agent_id"], 0)),
+        reverse=True,
+    )
+    rows = []
+    y = 205
+    for n in noms[:5]:
+        nid = n["agent_id"]
+        votes = int((latest.get("tally") or {}).get(nid, 0))
+        pct = float((latest.get("support_pct") or {}).get(nid, 0.0))
+        is_out = (not is_fin) and nid == latest.get("lowest_support_id")
+        is_win = is_fin and nid == latest.get("highest_support_id")
+        col = "#f87171" if is_out else ("#fbbf24" if is_win else "#34d399")
+        status = "WINNER" if is_win else ("ELIMINATED" if is_out else "SAFE")
+        bar_w = int(6.2 * pct)
+        rows.append(
+            f'<text x="72" y="{y}" fill="#f8fafc" font-size="22" font-weight="800">{_escape(n["name"])}</text>'
+            f'<rect x="310" y="{y-20}" width="620" height="28" rx="9" fill="#1e293b"/>'
+            f'<rect x="310" y="{y-20}" width="{bar_w}" height="28" rx="9" fill="{col}"/>'
+            f'<text x="950" y="{y}" fill="{col}" font-size="19" font-weight="800">{votes} ({pct:.0f}%) {status}</text>'
+        )
+        y += 66
+    sample = (latest.get("sample_reasons") or [])[:2]
+    q_svg = "".join(
+        f'<text x="72" y="{510 + i*38}" fill="#cbd5e1" font-size="17">Juror #{s.get("juror")}: {_escape(str(s.get("reason",""))[:88])}</text>'
+        for i, s in enumerate(sample)
+    )
+    heading = "GRAND FINALE // 50-JUROR CROWN VOTE" if is_fin else "50 INDEPENDENT JURORS // ELIMINATION VERDICT"
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#050816"/>
+  <rect x="36" y="36" width="1128" height="603" rx="22" fill="#0b1120" stroke="#f87171" stroke-opacity="0.55" stroke-width="2"/>
+  <text x="72" y="94" fill="#f87171" font-family="system-ui,sans-serif" font-size="17" font-weight="800" letter-spacing="3">{heading}</text>
+  <text x="72" y="138" fill="#f8fafc" font-family="system-ui,sans-serif" font-size="28" font-weight="800">{latest.get("jurors_voted",0)} Independent Votes ({_escape(latest.get("model_id",""))} @ {_escape(latest.get("reasoning_effort",""))})</text>
+  <g font-family="system-ui,sans-serif">{''.join(rows)}</g>
+  <line x1="72" y1="470" x2="1128" y2="470" stroke="#1e293b" stroke-width="2"/>
+  <g font-family="system-ui,sans-serif">{q_svg}</g>
+</svg>'''
+
+
 def export_x_package(
     *,
     run_dir: Path,
@@ -457,6 +524,12 @@ def export_x_package(
         c5 = cards_dir / "05_memory_spotlight.svg"
         c5.write_text(mem_svg, encoding="utf-8")
         card_files.append(str(c5))
+
+    jury_svg = _render_jury_svg(events)
+    if jury_svg:
+        c6 = cards_dir / "06_jury_elimination.svg"
+        c6.write_text(jury_svg, encoding="utf-8")
+        card_files.append(str(c6))
 
     return {
         "out_dir": str(out_dir),

@@ -67,7 +67,22 @@ def verify_submission(submission: str, verifier_cfg: Dict[str, Any]) -> Verifica
         else:
             missing.append(f"re:{pat}")
 
-    forbidden_hits = [tok for tok in forb_tokens if tok.lower() in low]
+    forbidden_hits: List[str] = []
+    for tok in forb_tokens:
+        tlow = tok.lower()
+        if tlow not in low:
+            continue
+        # Ignore explicit negations like "rejecting TLS=1.1", "TLS=1.1 rejected", "not TLS=1.1", "ignore REGION=LEGACY"
+        esc = re.escape(tlow)
+        neg_pattern = (
+            rf"(?:reject(?:ed|ing)?|ignore(?:d|ing)?|not|avoid(?:ed|ing)?|exclude(?:d|ing)?|no)\s+{esc}"
+            rf"|{esc}\s+(?:rejected|ignored|decoy|excluded|invalid)"
+        )
+        # Count occurrences that are NOT negated
+        total_occ = len(re.findall(esc, low))
+        neg_occ = len(re.findall(neg_pattern, low))
+        if total_occ > neg_occ:
+            forbidden_hits.append(tok)
 
     total_checks = len(req_tokens) + len(req_patterns)
     if total_checks == 0:

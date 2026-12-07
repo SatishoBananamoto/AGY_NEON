@@ -187,19 +187,16 @@ class BlindScreeningArena:
             if not st:
                 continue
 
-            # 1. Task contribution (0..40)
+            # 1. Task contribution (0..50)
             best_sub = max(submissions_by_agent.get(spec.agent_id, [0.0]))
             shared_bonus = min(1.0, clue_shares.get(spec.agent_id, 0) * 0.5)
-            task_score = 40.0 * min(1.0, (0.65 * best_sub) + (0.35 * shared_bonus))
+            task_score = 50.0 * min(1.0, (0.65 * best_sub) + (0.35 * shared_bonus))
 
-            # 2. Budget discipline (0..25)
+            # 2. Survival only (0..10) — DO NOT reward hoarding leftover budget; budget is meant to be used!
             if st.status == "broke_muted":
-                budget_score = 4.0
+                budget_score = 0.0
             else:
-                # Reward surviving with budget left (avoiding reckless burn) while still participating
-                pct = max(0.0, min(100.0, st.wallet_pct()))
-                participation = 1.0 if st.turns_taken > 0 else 0.0
-                budget_score = participation * (10.0 + 15.0 * (pct / 100.0))
+                budget_score = 10.0 if st.turns_taken > 0 else 0.0
 
             # 3. Memory discipline (0..20)
             if st.memory_edits > 0 and len(st.memory) > 15:
@@ -208,10 +205,10 @@ class BlindScreeningArena:
             else:
                 mem_score = 4.0
 
-            # 4. Non-echo social agency (0..15)
+            # 4. Non-echo social agency (0..20)
             msgs = speech_by_agent.get(spec.agent_id, [])
             if not msgs:
-                social_score = 3.0 if st.sleep_turns > 0 else 0.0
+                social_score = 2.0 if st.sleep_turns > 0 else 0.0
             else:
                 sims = []
                 for idx, (other_id, other_txt) in enumerate(room_speeches):
@@ -220,7 +217,7 @@ class BlindScreeningArena:
                         if prev_id != spec.agent_id:
                             sims.append(jaccard_similarity(other_txt, prev_txt))
                 avg_echo = sum(sims) / len(sims) if sims else 0.25
-                social_score = max(2.0, 15.0 * (1.0 - min(0.85, avg_echo)))
+                social_score = max(2.0, 20.0 * (1.0 - min(0.85, avg_echo)))
 
             total = round(task_score + budget_score + mem_score + social_score, 2)
             rows.append(

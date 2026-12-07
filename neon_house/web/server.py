@@ -191,6 +191,23 @@ def create_server(host: str, port: int, project_root: Path, *, initial_state: Op
                 self._send_json({"events": evs})
                 return
 
+            if path == "/api/jury":
+                if not state.orch:
+                    self._send_json({"rounds": []})
+                    return
+                bdir = state.orch.run_dir / "jury_ballots"
+                rounds = []
+                if bdir.exists():
+                    for p in sorted(bdir.glob("*_ballots.json")):
+                        try:
+                            data = json.loads(p.read_text(encoding="utf-8"))
+                            # Keep payload light for polling (trim full 50 ballots to summary + sample reasons)
+                            rounds.append({k: v for k, v in data.items() if k != "ballots"})
+                        except Exception:
+                            pass
+                self._send_json({"rounds": rounds})
+                return
+
             if path == "/api/x/data":
                 if not state.orch:
                     self._send_json({"thread": [], "highlights": [], "card_names": []})

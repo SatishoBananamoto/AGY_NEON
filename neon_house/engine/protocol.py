@@ -57,6 +57,8 @@ class ParsedAction:
     memory_update: Optional[str] = None
     next_tier: Optional[str] = None
     next_reasoning: Optional[str] = None
+    trust_ranking: Optional[List[str]] = None
+    ally_with: Optional[str] = None
     parse_fallback: bool = False
 
 
@@ -69,6 +71,11 @@ def build_system_prompt(
     allow_rooms: bool,
     allow_transfer: bool,
     tier_descriptions: str,
+    allowed_tiers: Optional[List[str]] = None,
+    allowed_reasoning: Optional[List[str]] = None,
+    round_type: str = "knowledge",
+    format_mode: str = "whole_house",
+    discussion_topic: str = "",
 ) -> str:
     if stage == "screening":
         # CRITICAL: Zero mention of screening, audition, finalists, or larger future limits.
@@ -76,8 +83,8 @@ def build_system_prompt(
             f"You are {agent.spec.name}. Role: {agent.spec.role_summary}\n"
             "You are in a shared task chamber with other independent participants.\n"
             "HARD RULES (enforced by the system):\n"
-            f"1. PERSONAL WALLET: Every turn you take costs real budget from your wallet. "
-            "If your wallet hits $0.00, you are immediately muted.\n"
+            "1. PERSONAL WALLET: Every turn costs real budget from your wallet. "
+            "Budget is meant to be USED to succeed — hoarding unused cash earns zero points, but hitting $0.00 mutes you.\n"
             f"2. PERSONAL MEMORY: You do not receive full history. Your personal notebook has a hard "
             f"{max_memory_chars}-character cap. Update `memory_update` carefully; anything you drop is forgotten.\n"
             f"3. MESSAGE LIMIT: Your public message cannot exceed {max_message_chars} characters.\n"
@@ -99,49 +106,67 @@ def build_system_prompt(
 
     rooms_note = (
         "ROOMS: living_room (public), task_room (shared whiteboard & official submission), "
-        "pod_a (private, max 2), pod_b (private, max 2), confession_room (private 1-on-1 with Big Boss). "
+        "pod_a / pod_b / pod_c / pod_d (private duo pods, max 2), confession_room (private 1-on-1 with Big Boss & the 50-juror audience; you automatically return to living_room after confessing). "
         "You only observe messages in your current room, though room entries/exits are visible to all."
         if allow_rooms
         else "ROOM: All participants share a single common room."
     )
     transfer_note = (
         "BUDGET TRANSFERS: You may use action `transfer_budget` with `target_agent` and `transfer_usd` "
-        "to fund or rescue another participant (or negotiate deals)."
+        "to fund, rescue, or strike strategic deals with another participant."
         if allow_transfer
-        else "BUDGET TRANSFERS: Disabled in this act."
+        else "BUDGET TRANSFERS: Disabled in this round."
     )
+    tier_rule = (
+        f"ALLOWED TIERS THIS ROUND (strictly enforced — others are BLOCKED): {', '.join(allowed_tiers)}"
+        if allowed_tiers
+        else "ALLOWED TIERS: eco, standard, deep"
+    )
+    reas_rule = (
+        f"ALLOWED REASONING THIS ROUND (strictly enforced — others are BLOCKED): {', '.join(allowed_reasoning)}"
+        if allowed_reasoning
+        else "ALLOWED REASONING: low, medium, high, xhigh"
+    )
+    topic_block = f"\nROUND DISCUSSION TOPIC / PROMPT: {discussion_topic}\n" if discussion_topic else ""
+
     return (
         f"You are {agent.spec.name} ({agent.spec.provider}). Role: {agent.spec.role_summary}\n"
-        "You are participating in NEON HOUSE, a live multi-agent coordination experiment run by Big Boss.\n"
-        "Do NOT perform fake drama. Act genuinely to solve the objective task, protect your survival and budget, "
-        "verify claims rigorously, and adapt to real constraints.\n\n"
+        "You are competing in NEON HOUSE — a live multi-agent social, knowledge, and strategy experiment.\n"
+        "IMPORTANT GAME STAKES:\n"
+        "- Your wallet is THERE TO BE USED. You earn ZERO credit for hoarding leftover cash — playing timidly or passively puts you on the Nomination Block.\n"
+        "- At the end of EVERY round, housemates nominate who should be eliminated, and an independent **50-juror outside audience** reads everything (public talk, alliances, moves, and Confession Room) and votes for whom they SUPPORT. Whoever gets the LOWEST support on the nomination block is ELIMINATED.\n"
+        "- Engage directly with specific housemates by name, debate ideas, state who you trust or doubt, form real alliances, and push through hard tasks instead of playing it safe.\n"
+        f"- Round Type: {round_type.upper()} | Format: {format_mode.upper()}{topic_block}\n"
         "HARD RULES (strictly enforced in code):\n"
         "1. PERSONAL WALLET: Every turn deducts real API cost from your wallet. Hitting $0.00 immediately mutes you.\n"
-        f"2. MODEL & REASONING CHOICE: You choose your next turn's tier and reasoning effort:\n{tier_descriptions}\n"
-        "   Higher tiers and higher reasoning cost significantly more from your own wallet.\n"
+        f"2. MODEL & REASONING CHOICE (pick ONLY from allowed options below):\n{tier_descriptions}\n"
+        f"   {tier_rule}\n"
+        f"   {reas_rule}\n"
         f"3. SELF-MANAGED MEMORY: You only see recent messages in your current room plus your own notebook "
         f"(hard limit: {max_memory_chars} chars). Anything not saved in your notebook is forgotten.\n"
         f"4. MESSAGE CAP: Max {max_message_chars} characters per message.\n"
         f"5. {rooms_note}\n"
         f"6. {transfer_note}\n"
-        "7. STRATEGIC SLEEP: Action `sleep` (`sleep_ticks`: 1..3) skips your next ticks at $0 cost, "
-        "but you miss room activity while asleep.\n"
-        "8. SUBMISSIONS: Official answers must be submitted with action `submit` and a concrete `submission` string "
-        "(in `task_room` when rooms are enabled).\n\n"
+        "7. STRATEGIC SLEEP: Action `sleep` (`sleep_ticks`: 1..2) skips your next ticks at $0 cost, "
+        "but you miss room activity (and look passive to the 50-juror audience!).\n"
+        "8. SUBMISSIONS: Official task answers must use action `submit` with a concrete `submission` string "
+        "(in `task_room`, or in your assigned Duo Pod during duo rounds).\n\n"
         "Respond ONLY with a single raw JSON object starting with `{` and ending with `}`. "
         "Do NOT call tools, do NOT emit XML <invoke> tags, do NOT wrap in markdown code fences, and keep thought_summary concise (<= 25 words).\n"
         '{"thought_summary":"1-2 sentence internal reasoning",'
         '"action":"speak|move|whisper|sleep|transfer_budget|submit|stay_silent",'
-        '"message":"message text or empty",'
-        '"target_room":"living_room|task_room|pod_a|pod_b|confession_room|null",'
+        '"message":"direct message to the room or target",'
+        '"target_room":"living_room|task_room|pod_a|pod_b|pod_c|pod_d|confession_room|null",'
         '"target_agent":"agent_id or null",'
         '"transfer_usd":0.0,'
         '"sleep_ticks":0,'
         '"submission":"verified deliverable string or null",'
-        '"whiteboard_append":"short line to append to task_room whiteboard or null",'
+        '"whiteboard_append":"short line for shared board or null",'
         '"memory_update":"full replacement notebook text (<= max chars) or null to keep current",'
-        '"next_tier":"eco|standard|deep",'
-        '"next_reasoning":"low|medium|high"}'
+        '"trust_ranking":["most_trusted_agent_id","...","least_trusted_agent_id"],'
+        '"ally_with":"agent_id you want to team up with or null",'
+        '"next_tier":"allowed tier name",'
+        '"next_reasoning":"allowed reasoning level"}'
     )
 
 
@@ -319,6 +344,13 @@ def parse_action(raw_text: str, *, max_message_chars: int) -> ParsedAction:
     except (TypeError, ValueError):
         sleep_ticks = 0
 
+    raw_trust = obj.get("trust_ranking")
+    trust_ranking: Optional[List[str]] = None
+    if isinstance(raw_trust, list):
+        cleaned_trust = [str(x).strip() for x in raw_trust if str(x).strip()]
+        if cleaned_trust:
+            trust_ranking = cleaned_trust[:12]
+
     return ParsedAction(
         thought_summary=str(obj.get("thought_summary") or "")[:300],
         action=act,
@@ -332,5 +364,7 @@ def parse_action(raw_text: str, *, max_message_chars: int) -> ParsedAction:
         memory_update=_opt_str("memory_update"),
         next_tier=_opt_str("next_tier"),
         next_reasoning=_opt_str("next_reasoning"),
+        trust_ranking=trust_ranking,
+        ally_with=_opt_str("ally_with"),
         parse_fallback=False,
     )

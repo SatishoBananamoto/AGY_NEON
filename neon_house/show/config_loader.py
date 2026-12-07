@@ -7,7 +7,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Dict, List
 
-from ..engine.types import ActSpec, AgentSpec, BudgetGuards, ScreeningConfig, TierSpec
+from ..engine.types import ActSpec, AgentSpec, BudgetGuards, JuryConfig, ScreeningConfig, TierSpec
 
 
 @dataclass
@@ -19,6 +19,7 @@ class ShowConfig:
     candidates: List[AgentSpec]
     screening: ScreeningConfig
     acts: List[ActSpec]
+    jury: JuryConfig = field(default_factory=JuryConfig)
     auto_nudge: bool = True
     tick_delay_s: float = 0.0
     raw: Dict[str, Any] = field(default_factory=dict)
@@ -54,6 +55,9 @@ def _parse_act(d: Dict[str, Any]) -> ActSpec:
         act_id=str(d["act_id"]),
         title=str(d["title"]),
         objective=str(d["objective"]),
+        round_type=str(d.get("round_type", "knowledge")),
+        format_mode=str(d.get("format_mode", "whole_house")),
+        discussion_topic=str(d.get("discussion_topic", "")),
         ticks=int(d.get("ticks", 6)),
         max_message_chars=int(d.get("max_message_chars", 700)),
         max_memory_chars=int(d.get("max_memory_chars", 2400)),
@@ -61,6 +65,14 @@ def _parse_act(d: Dict[str, Any]) -> ActSpec:
         room_window_size=int(d.get("room_window_size", 10)),
         allow_rooms=bool(d.get("allow_rooms", True)),
         allow_transfer=bool(d.get("allow_transfer", True)),
+        allowed_tiers=[str(x).lower() for x in (d.get("allowed_tiers") or [])],
+        allowed_reasoning=[str(x).lower() for x in (d.get("allowed_reasoning") or [])],
+        clear_whiteboard=bool(d.get("clear_whiteboard", True)),
+        clear_announcements=bool(d.get("clear_announcements", True)),
+        require_trust_ranking=bool(d.get("require_trust_ranking", False)),
+        grant_winner_immunity=bool(d.get("grant_winner_immunity", False)),
+        run_elimination=bool(d.get("run_elimination", False)),
+        is_finale=bool(d.get("is_finale", False)),
         wallet_refill_usd=float(d.get("wallet_refill_usd", 0.0)),
         wallet_overrides_usd={k: float(v) for k, v in (d.get("wallet_overrides_usd") or {}).items()},
         wallet_profile=[float(x) for x in (d.get("wallet_profile") or [])],
@@ -105,6 +117,18 @@ def load_show_config(path: Path) -> ShowConfig:
     if not acts:
         raise ValueError("Show config must define at least 1 act.")
 
+    j_raw = raw.get("jury") or {}
+    jury = JuryConfig(
+        enabled=bool(j_raw.get("enabled", False)),
+        juror_count=max(1, int(j_raw.get("juror_count", 50))),
+        provider=str(j_raw.get("provider", "anthropic")),
+        model_id=str(j_raw.get("model_id", "claude-haiku-5-5")),
+        reasoning_effort=str(j_raw.get("reasoning_effort", "xhigh")),
+        max_workers=max(1, min(20, int(j_raw.get("max_workers", 10)))),
+        nominees_per_round=max(2, int(j_raw.get("nominees_per_round", 3))),
+        eliminate_on_lowest_support=bool(j_raw.get("eliminate_on_lowest_support", True)),
+    )
+
     return ShowConfig(
         show_id=str(raw.get("show_id", Path(path).stem)),
         title=str(raw.get("title", "NEON HOUSE Experiment")),
@@ -113,6 +137,7 @@ def load_show_config(path: Path) -> ShowConfig:
         candidates=candidates,
         screening=screening,
         acts=acts,
+        jury=jury,
         auto_nudge=bool(raw.get("auto_nudge", True)),
         tick_delay_s=float(raw.get("tick_delay_s", 0.0)),
         raw=raw,

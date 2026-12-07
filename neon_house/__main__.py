@@ -113,6 +113,18 @@ def _print_live_event(ev: object) -> None:
         print(f"  [T{tick} SUBMIT] {aname}: {p.get('submission','')[:140]} => {'PASS' if ver.get('passed') else 'FAIL'} ({ver.get('summary','')})", flush=True)
     elif kind == "DIRECTOR_INTERVENTION":
         print(f"  [T{tick} BIG BOSS] {p.get('title','')}: {p.get('announcement','')}", flush=True)
+    elif kind == "NOMINATION_CAST":
+        print(f"  [NOMINATE] {aname} -> {p.get('target_name')}: {p.get('reason','')}", flush=True)
+    elif kind == "NOMINATION_BLOCK_SET":
+        noms = ", ".join(f"{n['name']}({n['nominations']})" for n in p.get("nominees", []))
+        print(f"  [NOMINATION BLOCK] Up for 50-Juror Vote: {noms}", flush=True)
+    elif kind == "AUDIENCE_VOTE_COMPLETE":
+        t_str = " | ".join(f"{n['name']}: {(p.get('tally') or {}).get(n['agent_id'],0)} ({(p.get('support_pct') or {}).get(n['agent_id'],0)}%)" for n in p.get("nominees", []))
+        print(f"  [50-JUROR VOTE] ({p.get('jurors_voted')} voted, ${p.get('jury_cost_usd',0):.4f}): {t_str}", flush=True)
+    elif kind == "AGENT_ELIMINATED":
+        print(f"  *** ELIMINATED: {p.get('eliminated_name')} ({p.get('support_votes')}/{p.get('total_jurors')} support votes) ***", flush=True)
+    elif kind == "SEASON_WINNER_CROWNED":
+        print(f"  *** 🏆 SEASON WINNER: {p.get('name')} ({p.get('support_votes')}/{p.get('total_jurors')} votes, {p.get('support_pct')}%) ***", flush=True)
     elif kind in ("PROVIDER_ERROR", "PROVIDER_RETRY", "BUDGET_CAP_HALT"):
         print(f"  [T{tick} {kind}] {aname}: {p}", flush=True)
     elif kind == "ACT_END":

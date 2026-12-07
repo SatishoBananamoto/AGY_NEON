@@ -24,6 +24,8 @@ DEFAULT_ROOMS = [
     ("task_room", "Task Room", 20, False),
     ("pod_a", "Private Pod A", 2, False),
     ("pod_b", "Private Pod B", 2, False),
+    ("pod_c", "Private Pod C", 2, False),
+    ("pod_d", "Private Pod D", 2, False),
     ("confession_room", "Confession Room (Big Boss)", 1, True),
 ]
 
@@ -61,6 +63,12 @@ class HouseRunner:
         self.announcements: List[str] = []
         self.submissions: Dict[str, List[Dict[str, Any]]] = {}
         self.verifications: Dict[str, Dict[str, Any]] = {}
+        self.round_allowed_tiers: List[str] = []
+        self.round_allowed_reasoning: List[str] = []
+        self.round_type: str = "knowledge"
+        self.round_format: str = "whole_house"
+        self.eliminations: List[Dict[str, Any]] = []
+        self.winner: Optional[Dict[str, Any]] = None
 
         # Live runtime state & thread-safe controls for the Big Boss Control Room
         self._lock = threading.RLock()
@@ -196,23 +204,50 @@ class HouseRunner:
             self.current_act_title = act.title
             self.current_tick = 0
             self.total_ticks = act.ticks
+            self.round_allowed_tiers = list(act.allowed_tiers)
+            self.round_allowed_reasoning = list(act.allowed_reasoning)
+            self.round_type = act.round_type
+            self.round_format = act.format_mode
             self._stop_requested = False
             self._paused = start_paused
             self.status = "paused" if start_paused else "running"
             self.director.reset_for_act()
             self.submissions[act.act_id] = []
+            if act.clear_whiteboard:
+                self.whiteboard.clear()
+            if act.clear_announcements:
+                self.announcements.clear()
             # Reset rooms for fresh act (preserve memories & wallets unless refilled/overridden)
             for room in self.rooms.values():
                 room.locked = False
                 room.messages.clear()
+            duo_pods = ["pod_a", "pod_b", "pod_c", "pod_d"]
             active_idx = 0
             for aid in self.agent_order:
                 ag = self.agents[aid]
                 if ag.status == "eliminated":
                     continue
-                ag.room = "living_room"
+                ag.immune = False
+                ag.nominated = False
+                ag.nomination_target = ""
+                ag.nomination_reason = ""
+                ag.duo_room = ""
+                if act.format_mode == "duos":
+                    pod = duo_pods[(active_idx // 2) % len(duo_pods)]
+                    ag.room = pod
+                    ag.duo_room = pod
+                else:
+                    ag.room = "living_room"
                 ag.max_memory_chars = act.max_memory_chars
                 ag.sleep_remaining = 0
+                # Enforce round-level allowed tiers & reasoning right at Round start!
+                if act.allowed_tiers and ag.current_tier not in act.allowed_tiers:
+                    for cand_t in act.allowed_tiers:
+                        if cand_t in ag.spec.tiers:
+                            ag.current_tier = cand_t
+                            break
+                if act.allowed_reasoning and ag.current_reasoning not in act.allowed_reasoning:
+                    ag.current_reasoning = act.allowed_reasoning[0]
                 if act.wallet_refill_usd > 0:
                     self.ledger.grant_or_fine(ag, act.wallet_refill_usd)
                 if act.wallet_profile:
@@ -240,12 +275,17 @@ class HouseRunner:
             payload={
                 "act_id": act.act_id,
                 "title": act.title,
+                "round_type": act.round_type,
+                "format_mode": act.format_mode,
+                "discussion_topic": act.discussion_topic,
                 "objective": act.objective,
                 "ticks": act.ticks,
                 "max_message_chars": act.max_message_chars,
                 "max_memory_chars": act.max_memory_chars,
                 "allow_rooms": act.allow_rooms,
                 "allow_transfer": act.allow_transfer,
+                "allowed_tiers": act.allowed_tiers,
+                "allowed_reasoning": act.allowed_reasoning,
             },
         )
         self._save_snapshot()
@@ -301,15 +341,42 @@ class HouseRunner:
             if self.tick_delay_s > 0:
                 time.sleep(self.tick_delay_s)
 
-        # Evaluate best submission for this Act
+        # Evaluate best submission for this Act + grant immunity if configured
         best_res = self._evaluate_act(act)
         self.verifications[act.act_id] = best_res.to_dict()
+        immune_ids: List[str] = []
+        if act.grant_winner_immunity and best_res.passed:
+            subs = self.submissions.get(act.act_id) or []
+            passing_subs = [s for s in subs if (s.get("verification") or {}).get("passed")]
+            if passing_subs:
+                winner_sub = max(passing_subs, key=lambda s: float(s["verification"]["score"]))
+                win_aid = winner_sub["agent_id"]
+                if win_aid in self.agents:
+                    self.agents[win_aid].immune = True
+                    immune_ids.append(win_aid)
+                    # In duo mode, partner in the same Duo Pod also wins immunity!
+                    if act.format_mode == "duos" and self.agents[win_aid].duo_room:
+                        pod = self.agents[win_aid].duo_room
+                        for other in self.agents.values():
+                            if other.spec.agent_id != win_aid and other.duo_room == pod and other.status != "eliminated":
+                                other.immune = True
+                                immune_ids.append(other.spec.agent_id)
+                    self._emit(
+                        "IMMUNITY_GRANTED",
+                        payload={
+                            "act_id": act.act_id,
+                            "immune_agent_ids": immune_ids,
+                            "immune_names": [self.agents[i].spec.name for i in immune_ids],
+                            "reason": f"Won {act.title}",
+                        },
+                    )
         self._emit(
             "ACT_END",
             payload={
                 "act_id": act.act_id,
                 "verification": best_res.to_dict(),
                 "submissions_count": len(self.submissions.get(act.act_id, [])),
+                "immune_agent_ids": immune_ids,
                 "ledger": self.ledger.snapshot(),
             },
         )
@@ -330,7 +397,15 @@ class HouseRunner:
         if nudge.wallet_delta_all != 0.0:
             for ag in self.agents.values():
                 if ag.status != "eliminated":
-                    self.ledger.grant_or_fine(ag, nudge.wallet_delta_all)
+                    new_bal, changed = self.ledger.grant_or_fine(ag, nudge.wallet_delta_all)
+                    if changed and ag.status == "broke_muted":
+                        self._emit(
+                            "AGENT_BROKE_MUTED",
+                            room=ag.room,
+                            agent_id=ag.spec.agent_id,
+                            agent_name=ag.spec.name,
+                            payload={"wallet_usd": new_bal, "reason": "tax_or_fine", "newly_muted": True},
+                        )
         if nudge.lock_rooms:
             for rid in nudge.lock_rooms:
                 if rid in self.rooms:
@@ -375,7 +450,15 @@ class HouseRunner:
             )
             return None
 
-        # 3. Resolve tier & model + affordability check (auto-downgrade to eco if chosen tier exceeds wallet!)
+        # 3. Resolve tier & model + enforce round compute blocks + affordability check
+        if act.allowed_tiers and ag.current_tier not in act.allowed_tiers:
+            for cand_t in act.allowed_tiers:
+                if cand_t in ag.spec.tiers:
+                    ag.current_tier = cand_t
+                    break
+        if act.allowed_reasoning and ag.current_reasoning not in act.allowed_reasoning:
+            ag.current_reasoning = act.allowed_reasoning[0]
+
         tier_spec = ag.spec.resolve_tier(ag.current_tier)
         provider = self.providers.get(ag.spec.provider)
         model_id = tier_spec.model_id
@@ -392,11 +475,16 @@ class HouseRunner:
             max_output_tokens=tier_spec.max_output_tokens,
             cost_multiplier=self.ledger.guards.mock_cost_multiplier if self.providers.force_mock else 1.0,
         )
-        if est_cost > ag.wallet_usd and ag.current_tier != "eco" and "eco" in ag.spec.tiers:
+        can_downgrade_eco = (not act.allowed_tiers) or ("eco" in act.allowed_tiers)
+        if est_cost > ag.wallet_usd and ag.current_tier != "eco" and "eco" in ag.spec.tiers and can_downgrade_eco:
             old_tier = ag.current_tier
             ag.current_tier = "eco"
             tier_spec = ag.spec.resolve_tier("eco")
-            ag.current_reasoning = tier_spec.reasoning_effort
+            ag.current_reasoning = (
+                act.allowed_reasoning[0]
+                if (act.allowed_reasoning and tier_spec.reasoning_effort not in act.allowed_reasoning)
+                else tier_spec.reasoning_effort
+            )
             model_id = "mock-eco" if self.providers.force_mock else tier_spec.model_id
             ag.warnings.append(
                 f"BUDGET_FORCED_DOWNGRADE: Wallet (${ag.wallet_usd:.4f}) could not safely cover '{old_tier}' (~${est_cost:.4f}); downgraded to 'eco'."
@@ -412,9 +500,10 @@ class HouseRunner:
         tier_lines = []
         for tname, tspec in ag.spec.tiers.items():
             mspec = self.catalog.get(tspec.model_id, provider_hint=ag.spec.provider)
+            blocked_flag = " [BLOCKED THIS ROUND]" if (act.allowed_tiers and tname not in act.allowed_tiers) else ""
             tier_lines.append(
                 f"   - {tname}: {tspec.model_id} (default effort={tspec.reasoning_effort}, "
-                f"~${mspec.input_per_mtok:.2f}/M in, ${mspec.output_per_mtok:.2f}/M out)"
+                f"~${mspec.input_per_mtok:.2f}/M in, ${mspec.output_per_mtok:.2f}/M out){blocked_flag}"
             )
         tier_desc = "\n".join(tier_lines) or "   - standard: default model"
 
@@ -426,6 +515,11 @@ class HouseRunner:
             allow_rooms=act.allow_rooms,
             allow_transfer=act.allow_transfer,
             tier_descriptions=tier_desc,
+            allowed_tiers=act.allowed_tiers or None,
+            allowed_reasoning=act.allowed_reasoning or None,
+            round_type=act.round_type,
+            format_mode=act.format_mode,
+            discussion_topic=act.discussion_topic,
         )
         private_brief = getattr(self, "_act_assigned_clues", {}).get(ag.spec.agent_id) or act.private_clues.get(ag.spec.agent_id) or ag.spec.private_brief
         room_obj = self.rooms[ag.room]
@@ -546,9 +640,36 @@ class HouseRunner:
                 "usage": resp.usage.to_dict(),
                 "wallet_after_usd": ag.wallet_usd,
                 "thought_summary": parsed.thought_summary,
+                "thinking_excerpt": resp.thinking_excerpt,
                 "parse_fallback": parsed.parse_fallback,
             },
         )
+
+        # Record trust ranking & alliance signals if provided
+        if parsed.trust_ranking:
+            valid_rank = [aid for aid in parsed.trust_ranking if aid in self.agents and aid != ag.spec.agent_id]
+            if valid_rank:
+                ag.trust_ranking = valid_rank
+                self._emit(
+                    "TRUST_RANKING_UPDATED",
+                    room=ag.room,
+                    agent_id=ag.spec.agent_id,
+                    agent_name=ag.spec.name,
+                    payload={
+                        "ranking_ids": valid_rank,
+                        "ranking_names": [self.agents[i].spec.name for i in valid_rank],
+                    },
+                )
+        if parsed.ally_with and parsed.ally_with in self.agents and parsed.ally_with != ag.spec.agent_id:
+            if ag.ally_with != parsed.ally_with:
+                ag.ally_with = parsed.ally_with
+                self._emit(
+                    "ALLIANCE_DECLARED",
+                    room=ag.room,
+                    agent_id=ag.spec.agent_id,
+                    agent_name=ag.spec.name,
+                    payload={"ally_id": parsed.ally_with, "ally_name": self.agents[parsed.ally_with].spec.name},
+                )
 
         # Apply self-managed memory update if supplied
         if parsed.memory_update is not None:
@@ -561,20 +682,42 @@ class HouseRunner:
                 payload=diff.to_dict(),
             )
 
-        # Apply next-turn tier & reasoning selection
-        if parsed.next_tier and parsed.next_tier.lower() in ag.spec.tiers:
-            old_tier = ag.current_tier
-            ag.current_tier = parsed.next_tier.lower()
-            if ag.current_tier != old_tier:
+        # Apply next-turn tier & reasoning selection (strictly enforcing round blocks!)
+        if parsed.next_tier:
+            req_t = parsed.next_tier.lower()
+            if act.allowed_tiers and req_t not in act.allowed_tiers:
+                ag.warnings.append(f"TIER_BLOCKED: '{req_t}' is blocked this round. Allowed: {', '.join(act.allowed_tiers)}.")
                 self._emit(
-                    "TIER_SWITCH",
+                    "COMPUTE_RULE_ENFORCED",
                     room=ag.room,
                     agent_id=ag.spec.agent_id,
                     agent_name=ag.spec.name,
-                    payload={"from_tier": old_tier, "to_tier": ag.current_tier, "next_reasoning": parsed.next_reasoning},
+                    payload={"blocked_field": "tier", "requested": req_t, "allowed": act.allowed_tiers},
                 )
-        if parsed.next_reasoning and parsed.next_reasoning.lower() in ("off", "minimal", "low", "medium", "high", "xhigh", "max"):
-            ag.current_reasoning = parsed.next_reasoning.lower()
+            elif req_t in ag.spec.tiers:
+                old_tier = ag.current_tier
+                ag.current_tier = req_t
+                if ag.current_tier != old_tier:
+                    self._emit(
+                        "TIER_SWITCH",
+                        room=ag.room,
+                        agent_id=ag.spec.agent_id,
+                        agent_name=ag.spec.name,
+                        payload={"from_tier": old_tier, "to_tier": ag.current_tier, "next_reasoning": parsed.next_reasoning},
+                    )
+        if parsed.next_reasoning:
+            req_r = parsed.next_reasoning.lower()
+            if act.allowed_reasoning and req_r not in act.allowed_reasoning:
+                ag.warnings.append(f"REASONING_BLOCKED: '{req_r}' is blocked this round. Allowed: {', '.join(act.allowed_reasoning)}.")
+                self._emit(
+                    "COMPUTE_RULE_ENFORCED",
+                    room=ag.room,
+                    agent_id=ag.spec.agent_id,
+                    agent_name=ag.spec.name,
+                    payload={"blocked_field": "reasoning", "requested": req_r, "allowed": act.allowed_reasoning},
+                )
+            elif req_r in ("off", "minimal", "low", "medium", "high", "xhigh", "max"):
+                ag.current_reasoning = req_r
 
         # Execute primary action
         public_text: Optional[str] = None
@@ -658,9 +801,9 @@ class HouseRunner:
                 ag.warnings.append(f"TRANSFER_FAILED: {res.reason}")
 
         elif parsed.action == "submit" and parsed.submission:
-            if act.allow_rooms and ag.room != "task_room":
-                # Auto-record warning; still allow submission if they move, or require task_room
-                ag.warnings.append("SUBMISSION_REJECTED: You must be in `task_room` to submit official work.")
+            can_submit_here = (not act.allow_rooms) or ag.room == "task_room" or (act.format_mode == "duos" and ag.room == ag.duo_room)
+            if not can_submit_here:
+                ag.warnings.append("SUBMISSION_REJECTED: You must be in `task_room` (or your assigned Duo Pod) to submit official work.")
                 self._emit(
                     "SUBMISSION_REJECTED",
                     room=ag.room,
@@ -724,13 +867,25 @@ class HouseRunner:
             agent_name=ag.spec.name,
             payload={"text": text, "room_label": room_obj.label, "private_to_big_boss": room_obj.private_to_big_boss},
         )
-        return text if ag.room == "living_room" else None
+        # Auto-exit Confession Room immediately after confessing so nobody hogs the 1-person booth!
+        if room_obj.private_to_big_boss:
+            return_room = ag.duo_room if ag.duo_room else "living_room"
+            ag.room = return_room
+            self._emit(
+                "ROOM_MOVE",
+                room=return_room,
+                agent_id=ag.spec.agent_id,
+                agent_name=ag.spec.name,
+                payload={"from_room": "confession_room", "to_room": return_room, "to_label": self.rooms[return_room].label, "auto_return": True},
+            )
+        return text if room_obj.room_id == "living_room" else None
 
     def _evaluate_act(self, act: ActSpec) -> VerificationResult:
         subs = self.submissions.get(act.act_id) or []
         if not subs:
             return verify_submission("", act.verifier)
-        best = max(subs, key=lambda s: float(s["verification"]["score"]))
+        # Passing submission ALWAYS ranks ahead of a failing submission even on tied numeric score!
+        best = max(subs, key=lambda s: (1 if s["verification"].get("passed") else 0, float(s["verification"]["score"])))
         return verify_submission(best["submission"], act.verifier)
 
     def _emit(self, kind: str, *, room: str = "", agent_id: str = "", agent_name: str = "", payload: Optional[Dict[str, Any]] = None) -> None:
@@ -755,10 +910,16 @@ class HouseRunner:
                 "stop_reason": self.stop_reason,
                 "act_id": self.current_act_id,
                 "act_title": self.current_act_title,
+                "round_type": self.round_type,
+                "round_format": self.round_format,
+                "allowed_tiers": list(self.round_allowed_tiers),
+                "allowed_reasoning": list(self.round_allowed_reasoning),
                 "tick": self.current_tick,
                 "total_ticks": self.total_ticks,
                 "ledger": self.ledger.snapshot(),
                 "agents": [self.agents[aid].snapshot() for aid in self.agent_order],
+                "eliminations": list(self.eliminations),
+                "winner": self.winner,
                 "rooms": {
                     rid: {
                         "room_id": r.room_id,

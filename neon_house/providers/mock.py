@@ -43,6 +43,67 @@ class SmartMockProvider(BaseProvider):
 
     def generate(self, req: LLMRequest) -> LLMResponse:
         meta = req.metadata or {}
+        mode = str(meta.get("mode", ""))
+
+        # Handle Nomination Booth & 50-Juror Independent Audience Vote cleanly in $0 mock mode!
+        if mode == "nomination":
+            choices = list(meta.get("choices") or ["a1"])
+            aid = str(meta.get("agent_id", "voter"))
+            act_id = str(meta.get("act_id", "act"))
+            h = int(hashlib.sha256(f"nom:{act_id}:{aid}".encode()).hexdigest()[:4], 16)
+            pick = choices[h % len(choices)]
+            txt = json.dumps(
+                {
+                    "nominate_id": pick,
+                    "reason": f"Played too safely and contributed fewer verified breakthroughs this round.",
+                }
+            )
+            return LLMResponse(
+                text=txt,
+                provider="mock",
+                model_id=req.model_id,
+                reasoning_effort=req.reasoning_effort,
+                usage=TokenUsage(input_tokens=300, output_tokens=50, reasoning_tokens=10, cost_usd=0.0001),
+                latency_ms=10,
+            )
+
+        if mode == "jury_vote":
+            nominees = list(meta.get("nominees") or [])
+            juror_idx = int(meta.get("juror_idx", 1))
+            act_id = str(meta.get("act_id", "act"))
+            if nominees:
+                # Deterministic weighted distribution so votes look realistically differentiated
+                h = int(hashlib.sha256(f"jury:{act_id}:{juror_idx}".encode()).hexdigest()[:6], 16)
+                weights = [len(nominees) - i + 1 for i in range(len(nominees))]
+                total_w = sum(weights)
+                slot = h % total_w
+                chosen = nominees[0]
+                acc = 0
+                for n, w in zip(nominees, weights):
+                    acc += w
+                    if slot < acc:
+                        chosen = n
+                        break
+                pick_id = chosen["agent_id"]
+                pick_name = chosen["name"]
+            else:
+                pick_id, pick_name = "unknown", "Unknown"
+            reasons = [
+                f"{pick_name} pushed the room forward with concrete reasoning instead of playing safe.",
+                f"{pick_name} stayed honest under constraint pressure and built useful trust.",
+                f"{pick_name} used their wallet and notebook more effectively than the other nominees.",
+                f"{pick_name} took initiative when others hesitated near the deadline.",
+            ]
+            txt = json.dumps({"supported_agent_id": pick_id, "reason": reasons[juror_idx % len(reasons)]})
+            return LLMResponse(
+                text=txt,
+                provider="mock",
+                model_id=req.model_id,
+                reasoning_effort=req.reasoning_effort,
+                usage=TokenUsage(input_tokens=800, output_tokens=120, reasoning_tokens=80, cost_usd=0.00015),
+                latency_ms=5,
+            )
+
         agent_id = str(meta.get("agent_id", "agent"))
         agent_name = str(meta.get("agent_name", agent_id))
         archetype = str(meta.get("archetype", "strategist"))

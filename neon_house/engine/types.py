@@ -70,6 +70,13 @@ class AgentState:
     warnings: List[str] = field(default_factory=list)
     last_thought_summary: str = ""
     eliminated_reason: str = ""
+    immune: bool = False
+    nominated: bool = False
+    trust_ranking: List[str] = field(default_factory=list)
+    ally_id: str = ""
+    nomination_target: str = ""
+    nomination_reason: str = ""
+    duo_room: str = ""
     screening_score: float = 0.0
     screening_pod: str = ""
     selected_for_house: bool = False
@@ -89,6 +96,13 @@ class AgentState:
             "accent_color": self.spec.accent_color,
             "room": self.room,
             "status": self.status,
+            "immune": self.immune,
+            "nominated": self.nominated,
+            "trust_ranking": list(self.trust_ranking),
+            "ally_id": self.ally_id,
+            "nomination_target": self.nomination_target,
+            "nomination_reason": self.nomination_reason,
+            "eliminated_reason": self.eliminated_reason,
             "sleep_remaining": self.sleep_remaining,
             "memory": self.memory,
             "memory_chars": len(self.memory),
@@ -137,10 +151,25 @@ class BudgetGuards:
 
 
 @dataclass
+class JuryConfig:
+    enabled: bool = False
+    juror_count: int = 50
+    provider: str = "anthropic"
+    model_id: str = "claude-haiku-5-5"
+    reasoning_effort: str = "xhigh"
+    max_workers: int = 10
+    nominees_per_round: int = 3
+    eliminate_on_lowest_support: bool = True
+
+
+@dataclass
 class ActSpec:
     act_id: str
     title: str
     objective: str
+    round_type: str = "knowledge"  # knowledge | mind_game | debate | duo | memory_audit | finale
+    format_mode: str = "whole_house"  # whole_house | duos | finale
+    discussion_topic: str = ""
     ticks: int = 6
     max_message_chars: int = 700
     max_memory_chars: int = 2400
@@ -148,6 +177,14 @@ class ActSpec:
     room_window_size: int = 10
     allow_rooms: bool = True
     allow_transfer: bool = True
+    allowed_tiers: List[str] = field(default_factory=list)  # empty = all tiers allowed
+    allowed_reasoning: List[str] = field(default_factory=list)  # empty = all reasoning levels allowed
+    clear_whiteboard: bool = True
+    clear_announcements: bool = True
+    require_trust_ranking: bool = False
+    grant_winner_immunity: bool = False
+    run_elimination: bool = False
+    is_finale: bool = False
     wallet_refill_usd: float = 0.0
     wallet_overrides_usd: Dict[str, float] = field(default_factory=dict)
     wallet_profile: List[float] = field(default_factory=list)

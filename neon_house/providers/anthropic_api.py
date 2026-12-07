@@ -51,7 +51,7 @@ class AnthropicProvider(BaseProvider):
         spec = self.catalog.get(req.model_id, provider_hint="anthropic")
         effort = (req.reasoning_effort or spec.default_effort or "medium").lower()
         # Anthropic 5.5 thinking tokens count inside max_tokens: guarantee enough headroom so JSON never truncates
-        min_headroom = {"low": 1400, "medium": 2400, "high": 3600, "max": 4800}.get(effort, 1400)
+        min_headroom = {"low": 1400, "medium": 2400, "high": 3600, "xhigh": 4800, "max": 5600}.get(effort, 1400)
         max_tokens = max(min_headroom if spec.reasoning_mode == "anthropic_effort" else 256, int(req.max_output_tokens))
         payload: Dict[str, Any] = {
             "model": req.model_id,

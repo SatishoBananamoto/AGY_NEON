@@ -16,6 +16,7 @@ from ..models import ModelCatalog
 from ..providers import ProviderRegistry
 from ..x_studio.exporter import export_x_package
 from .config_loader import ShowConfig
+from .jury import EliminationCouncil
 from .metrics import compute_run_metrics
 from .screening import BlindScreeningArena
 
@@ -127,9 +128,26 @@ class ShowOrchestrator:
         )
         self.active_runner = runner
         self.act_results = []
+        council = (
+            EliminationCouncil(
+                store=self.store,
+                catalog=self.catalog,
+                providers=self.providers,
+                ledger=self.ledger,
+                jury_cfg=self.config.jury,
+            )
+            if self.config.jury.enabled
+            else None
+        )
 
         for idx, act in enumerate(self.config.acts):
+            alive = [a for a in self.house_agents if a.status != "eliminated"]
+            if len(alive) <= 1:
+                break
             res = runner.run_act(act, start_paused=(start_paused and idx == 0))
+            if council and (act.run_elimination or act.is_finale) and res["status"] not in ("budget_halted", "stopped"):
+                elim_res = council.run_round_elimination(runner, act)
+                res["elimination"] = elim_res
             self.act_results.append(res)
             if res["status"] in ("budget_halted", "stopped"):
                 break

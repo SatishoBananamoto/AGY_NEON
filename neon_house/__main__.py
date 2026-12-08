@@ -125,6 +125,16 @@ def _print_live_event(ev: object) -> None:
         print(f"  *** ELIMINATED: {p.get('eliminated_name')} ({p.get('support_votes')}/{p.get('total_jurors')} support votes) ***", flush=True)
     elif kind == "SEASON_WINNER_CROWNED":
         print(f"  *** 🏆 SEASON WINNER: {p.get('name')} ({p.get('support_votes')}/{p.get('total_jurors')} votes, {p.get('support_pct')}%) ***", flush=True)
+    elif kind == "ROUND_WINNER_LOCKED":
+        print(f"  *** ROUND WINNER (T{p.get('tick')}): {', '.join(p.get('winner_names', []))} (+${p.get('prize_usd', 0):.2f}, immune={p.get('immune')}) ***", flush=True)
+    elif kind == "AUCTION_BID_SEALED":
+        print(f"  [T{tick} AUCTION BID] {aname}: sealed ${p.get('bid_usd', 0):.2f} (wallet=${p.get('wallet_usd', 0):.2f})", flush=True)
+    elif kind == "AUCTION_WINNER_LOCKED":
+        print(f"  *** AUCTION WINNER: {aname} paid ${p.get('winning_bid_usd', 0):.2f} (left=${p.get('new_wallet_usd', 0):.2f}) ***", flush=True)
+    elif kind == "CONDITION_GATE_BLOCKED":
+        print(f"  [T{tick} GATE BLOCKED] {aname}: must complete {p.get('next_required_step')} (missing={p.get('missing_gates')})", flush=True)
+    elif kind == "RUN_RESUMED":
+        print(f"\n=== RUN RESUMED at {p.get('resumed_at_act')} | prior_spend=${p.get('prior_spend_usd', 0):.4f} | alive={len(p.get('alive_agents', []))} ===", flush=True)
     elif kind in ("PROVIDER_ERROR", "PROVIDER_RETRY", "BUDGET_CAP_HALT"):
         print(f"  [T{tick} {kind}] {aname}: {p}", flush=True)
     elif kind == "ACT_END":
@@ -145,11 +155,25 @@ def _cmd_run(args: argparse.Namespace) -> int:
     if args.no_screening:
         cfg.screening.enabled = False
 
-    out_dir = Path(args.out) if args.out else None
-    orch = ShowOrchestrator(cfg, run_dir=out_dir, force_mock=args.mock)
-    if args.live:
-        orch.store.subscribe(_print_live_event)
-    res = orch.run_full()
+    resume_dir = Path(args.resume_from) if getattr(args, "resume_from", "") else None
+    if resume_dir:
+        snap_file = resume_dir / "snapshot.json"
+        snap_data = json.loads(snap_file.read_text(encoding="utf-8")) if snap_file.exists() else {}
+        orch = ShowOrchestrator(
+            cfg,
+            run_dir=resume_dir,
+            run_id=str(snap_data.get("run_id") or resume_dir.name),
+            force_mock=args.mock,
+        )
+        if args.live:
+            orch.store.subscribe(_print_live_event)
+        res = orch.resume_from_existing()
+    else:
+        out_dir = Path(args.out) if args.out else None
+        orch = ShowOrchestrator(cfg, run_dir=out_dir, force_mock=args.mock)
+        if args.live:
+            orch.store.subscribe(_print_live_event)
+        res = orch.run_full()
     m = res["metrics"]
     x = res["x_export"]
     print(f"=== RUN COMPLETE: {res['run_id']} ===")
@@ -217,6 +241,7 @@ def main(argv: Optional[List[str]] = None) -> int:
     pr.add_argument("--no-screening", action="store_true", help="Skip Stage 1 Blind Screening")
     pr.add_argument("--live", action="store_true", help="Stream live events cleanly to terminal as they happen")
     pr.add_argument("--out", default="", help="Output directory for run logs and X exports")
+    pr.add_argument("--resume-from", default="", help="Resume an interrupted run directory from its saved snapshot")
 
     ps = sub.add_parser("serve", help="Start the Live Big Boss Control Room web server")
     ps.add_argument("--host", default="127.0.0.1")

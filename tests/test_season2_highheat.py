@@ -198,6 +198,37 @@ class TestSeason2HighHeat(unittest.TestCase):
             self.assertEqual(len(winners), 1)
             self.assertEqual(winners[0]["payload"]["finalists_count"], 3)
 
+    def test_resume_from_existing_run(self) -> None:
+        cfg = load_show_config(ROOT / "shows" / "neon_house_season2_highheat.json")
+        cfg.tick_delay_s = 0.0
+        # Simulate stopping after Act 4 by running only acts[:4] first, then resuming all 8 acts
+        cfg_partial = load_show_config(ROOT / "shows" / "neon_house_season2_highheat.json")
+        cfg_partial.tick_delay_s = 0.0
+        cfg_partial.acts = cfg_partial.acts[:4]
+        with tempfile.TemporaryDirectory() as td:
+            rdir = Path(td) / "s2_resume"
+            orch1 = ShowOrchestrator(cfg_partial, run_dir=rdir, run_id="s2_resume", force_mock=True)
+            orch1.run_full()
+            spent_before = orch1.ledger.total_spent_usd
+            self.assertGreater(spent_before, 0.0)
+            elims_before = len([e for e in orch1.store.load_all_events() if e["kind"] == "AGENT_ELIMINATED"])
+            self.assertEqual(elims_before, 2)
+
+            # Now resume with the full 8-act config on the exact same run_dir
+            orch2 = ShowOrchestrator(cfg, run_dir=rdir, run_id="s2_resume", force_mock=True)
+            res = orch2.resume_from_existing()
+            self.assertEqual(res["phase"], "completed")
+            self.assertGreater(orch2.ledger.total_spent_usd, spent_before)
+            evs = orch2.store.load_all_events()
+            resumed_evs = [e for e in evs if e["kind"] == "RUN_RESUMED"]
+            self.assertEqual(len(resumed_evs), 1)
+            self.assertEqual(resumed_evs[0]["payload"]["resumed_at_act"], "r5_blood_oath")
+            elims_after = [e for e in evs if e["kind"] == "AGENT_ELIMINATED"]
+            winners = [e for e in evs if e["kind"] == "SEASON_WINNER_CROWNED"]
+            self.assertEqual(len(elims_after), 5)
+            self.assertEqual(len(winners), 1)
+            self.assertEqual(len(orch2.active_runner.eliminations), 5)
+
 
 if __name__ == "__main__":
     unittest.main()

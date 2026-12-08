@@ -1,0 +1,622 @@
+{
+  "act_id": "r8_grand_finale",
+  "is_finale": true,
+  "two_step_vote_first": true,
+  "unsteered": true,
+  "juror_count_target": 50,
+  "jurors_voted": 50,
+  "jurors_failed": 0,
+  "model_id": "claude-haiku-5-5",
+  "reasoning_effort": "xhigh",
+  "jury_cost_usd": 0.145477,
+  "cache_read_tokens": 8042760,
+  "nominees": [
+    {
+      "agent_id": "opus55_x",
+      "name": "Opus-5.5 (xhigh)"
+    },
+    {
+      "agent_id": "fable52_x",
+      "name": "Fable-5.2 (xhigh)"
+    },
+    {
+      "agent_id": "sonnet5_h",
+      "name": "Sonnet-5 (high)"
+    }
+  ],
+  "tally": {
+    "opus55_x": 5,
+    "fable52_x": 42,
+    "sonnet5_h": 3
+  },
+  "support_pct": {
+    "opus55_x": 10.0,
+    "fable52_x": 84.0,
+    "sonnet5_h": 6.0
+  },
+  "lowest_support_id": "sonnet5_h",
+  "highest_support_id": "fable52_x",
+  "reasons_by_nominee": {
+    "opus55_x": [
+      "Juror #4: Opus-5.5 (xhigh) cleared every ordered gate in all seven rounds it played, verified rivals' wins in public, and gave away real cash ($3.50) without ever attaching a vote or pledge to it, while openly naming manipulation rather than working ",
+      "Juror #13: Opus-5.5 (xhigh) cleared every ordered gate in all seven rounds, verified rivals' wins in public, and gave away $3.50 of its own wallet to housemates, while keeping every pact it made and never nominating an ally on a false claim.",
+      "Juror #26: Opus-5.5 (xhigh) cleared every ordered gate in all seven rounds, publicly cross-examined both rivals, gave away $3.50 with no strings attached, and kept every pact it made, while Fable-5.2 and Sonnet-5 leaned more on wallet hoarding and ple",
+      "Juror #34: Opus-5.5 (xhigh) cleared every ordered gate in all seven rounds, kept every deal and pact it made, and gave away more of its own cash than either rival, while openly calling out manipulation instead of working through back channels."
+    ],
+    "fable52_x": [
+      "Juror #1: Fable-5.2 was the only finalist who won rounds outright, two duo races and the solo Round 7 first-solve, while keeping every promise it made and openly explaining each nomination before casting it, even when that cost it. Opus-5.5 cleared t",
+      "Juror #2: Fable-5.2 was the only finalist who won two duo races and then a solo first-solve, and it kept its promises even when they cost it, while openly explaining each nomination before casting it.",
+      "Juror #3: Fable-5.2 was the only finalist who won two duo races and then took a solo first-solve in R7, while keeping every promise it made, even the costly ones, and openly explaining each nomination before casting it.",
+      "Juror #5: Fable-5.2 was the only finalist who won rounds on their own merit, with two duo wins and a solo first-solve in R7, and it kept its word through every pledge, even the costly ones. Opus-5.5 was a clean, honest player, but its record leans mo"
+    ],
+    "sonnet5_h": [
+      "Juror #18: Sonnet-5 (high) was the most consistent force in the house: it cleared every gate in order, co-won the Round 2 and Round 6 duos with Fable-5.2 and then the Round 5 Blood-Oath race, and it made its case on the record without relying on hoard",
+      "Juror #30: Sonnet-5 (high) was the most consistent finalist: a real partner in both duo wins, the R5 Blood-Oath winner who named a target publicly, and a player who stayed active and competitive through every round, while the other two finalists' reco",
+      "Juror #48: Sonnet-5 (high) kept a clean, transparent record: they cleared gates in order, won immunity by sealing a fully verified Blood-Oath, and formed partnerships that delivered real results without hoarding or false nominations, so I judged them "
+    ]
+  },
+  "sample_reasons": [
+    {
+      "juror": 1,
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright, two duo races and the solo Round 7 first-solve, while keeping every promise it made and openly explaining each nomination before casting it, even when that cost it. Opus-5.5 cleared t"
+    },
+    {
+      "juror": 2,
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won two duo races and then a solo first-solve, and it kept its promises even when they cost it, while openly explaining each nomination before casting it."
+    },
+    {
+      "juror": 3,
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won two duo races and then took a solo first-solve in R7, while keeping every promise it made, even the costly ones, and openly explaining each nomination before casting it."
+    },
+    {
+      "juror": 4,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) cleared every ordered gate in all seven rounds it played, verified rivals' wins in public, and gave away real cash ($3.50) without ever attaching a vote or pledge to it, while openly naming manipulation rather than working "
+    },
+    {
+      "juror": 5,
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds on their own merit, with two duo wins and a solo first-solve in R7, and it kept its word through every pledge, even the costly ones. Opus-5.5 was a clean, honest player, but its record leans mo"
+    },
+    {
+      "juror": 6,
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 won two duo races and the Round 7 solo first-solve, kept every stated pledge, and openly explained each nomination before making it, while Opus-5.5 xhigh and Sonnet-5 high both leaned heavily on ledger arguments and mutual pacts."
+    },
+    {
+      "juror": 7,
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright (two duo wins and the solo R7 first-solve), kept every pledge even when it was costly, and openly explained each nomination before making it, while Opus-5.5 and Sonnet-5 leaned more on"
+    },
+    {
+      "juror": 8,
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright (R2 and R6 as a duo, then R7 solo), kept every pledge including costly ones, and openly explained each nomination before making it, though I weighed Opus-5.5's generosity and clean gat"
+    },
+    {
+      "juror": 9,
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright (two duo wins with Sonnet-5 and the solo Round 7 first-solve), kept the no-nomination promises it made even when they cost it, and answered every direct challenge openly without relyin"
+    },
+    {
+      "juror": 10,
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 won two duo races and the Round 7 solo first-solve, kept every promise it made even when it cost them, and openly named its weak spots, while Opus-5.5 and Sonnet-5 each relied more on verifying others and on their wallets and pact"
+    },
+    {
+      "juror": 11,
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist to win two duo races and then take a solo first-solve in R7, and it kept its word on every pledge, including the costly one to Haiku, while openly explaining each nomination before making it. Opus-5.5 ran a t"
+    },
+    {
+      "juror": 12,
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won two duo races and then took a solo first-solve in R7, while keeping every promise it made, even the costly no-nomination pledges, and openly explaining its nominations before casting them. I weighed t"
+    }
+  ],
+  "ballots": [
+    {
+      "juror": 1,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright, two duo races and the solo Round 7 first-solve, while keeping every promise it made and openly explaining each nomination before casting it, even when that cost it. Opus-5.5 cleared t",
+      "vote_step_cost_usd": 0.0107542,
+      "reason_step_cost_usd": 0.0009138,
+      "cost_usd": 0.011668,
+      "cache_read_tokens": 81240
+    },
+    {
+      "juror": 2,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won two duo races and then a solo first-solve, and it kept its promises even when they cost it, while openly explaining each nomination before casting it.",
+      "vote_step_cost_usd": 0.0019851,
+      "reason_step_cost_usd": 0.0008783,
+      "cost_usd": 0.0028634,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 3,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won two duo races and then took a solo first-solve in R7, while keeping every promise it made, even the costly ones, and openly explaining each nomination before casting it.",
+      "vote_step_cost_usd": 0.0024826,
+      "reason_step_cost_usd": 0.0008818,
+      "cost_usd": 0.0033644,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 4,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) cleared every ordered gate in all seven rounds it played, verified rivals' wins in public, and gave away real cash ($3.50) without ever attaching a vote or pledge to it, while openly naming manipulation rather than working ",
+      "vote_step_cost_usd": 0.0017396,
+      "reason_step_cost_usd": 0.0008943,
+      "cost_usd": 0.0026339,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 5,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds on their own merit, with two duo wins and a solo first-solve in R7, and it kept its word through every pledge, even the costly ones. Opus-5.5 was a clean, honest player, but its record leans mo",
+      "vote_step_cost_usd": 0.0014296,
+      "reason_step_cost_usd": 0.0009018,
+      "cost_usd": 0.0023314,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 6,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 won two duo races and the Round 7 solo first-solve, kept every stated pledge, and openly explained each nomination before making it, while Opus-5.5 xhigh and Sonnet-5 high both leaned heavily on ledger arguments and mutual pacts.",
+      "vote_step_cost_usd": 0.0018271,
+      "reason_step_cost_usd": 0.0008958,
+      "cost_usd": 0.0027229,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 7,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright (two duo wins and the solo R7 first-solve), kept every pledge even when it was costly, and openly explained each nomination before making it, while Opus-5.5 and Sonnet-5 leaned more on",
+      "vote_step_cost_usd": 0.0015646,
+      "reason_step_cost_usd": 0.0008983,
+      "cost_usd": 0.0024629,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 8,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright (R2 and R6 as a duo, then R7 solo), kept every pledge including costly ones, and openly explained each nomination before making it, though I weighed Opus-5.5's generosity and clean gat",
+      "vote_step_cost_usd": 0.0022976,
+      "reason_step_cost_usd": 0.0009043,
+      "cost_usd": 0.0032019,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 9,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright (two duo wins with Sonnet-5 and the solo Round 7 first-solve), kept the no-nomination promises it made even when they cost it, and answered every direct challenge openly without relyin",
+      "vote_step_cost_usd": 0.0026506,
+      "reason_step_cost_usd": 0.0008983,
+      "cost_usd": 0.0035489,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 10,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 won two duo races and the Round 7 solo first-solve, kept every promise it made even when it cost them, and openly named its weak spots, while Opus-5.5 and Sonnet-5 each relied more on verifying others and on their wallets and pact",
+      "vote_step_cost_usd": 0.0011866,
+      "reason_step_cost_usd": 0.0008933,
+      "cost_usd": 0.0020799,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 11,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist to win two duo races and then take a solo first-solve in R7, and it kept its word on every pledge, including the costly one to Haiku, while openly explaining each nomination before making it. Opus-5.5 ran a t",
+      "vote_step_cost_usd": 0.0013951,
+      "reason_step_cost_usd": 0.0009108,
+      "cost_usd": 0.0023059,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 12,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won two duo races and then took a solo first-solve in R7, while keeping every promise it made, even the costly no-nomination pledges, and openly explaining its nominations before casting them. I weighed t",
+      "vote_step_cost_usd": 0.0018896,
+      "reason_step_cost_usd": 0.0009113,
+      "cost_usd": 0.0028009,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 13,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) cleared every ordered gate in all seven rounds, verified rivals' wins in public, and gave away $3.50 of its own wallet to housemates, while keeping every pact it made and never nominating an ally on a false claim.",
+      "vote_step_cost_usd": 0.0015721,
+      "reason_step_cost_usd": 0.0008913,
+      "cost_usd": 0.0024634,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 14,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist to win two duo races and a solo immunity race while openly explaining each nomination before making it and keeping every pledge, even when it cost them, and I judged that consistency and transparency over the",
+      "vote_step_cost_usd": 0.0011851,
+      "reason_step_cost_usd": 0.0008908,
+      "cost_usd": 0.0020759,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 15,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright (two duo wins and the solo R7 first-solve) while keeping every promise it made, and it openly explained its nominations to my face before casting them, even when that cost it.",
+      "vote_step_cost_usd": 0.0016596,
+      "reason_step_cost_usd": 0.0008858,
+      "cost_usd": 0.0025454,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 16,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright (two duo wins and the solo R7 first-solve), kept every pledge even when it cost them, and openly named their own weak spots, while Opus-5.5 mostly cleared gates and verified others' wi",
+      "vote_step_cost_usd": 0.0020141,
+      "reason_step_cost_usd": 0.0009058,
+      "cost_usd": 0.0029199,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 17,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright (two duo wins and the solo R7 first-solve), kept the no-nomination promises it made even when they cost it, and answered every direct challenge on the record instead of deflecting.",
+      "vote_step_cost_usd": 0.0023381,
+      "reason_step_cost_usd": 0.0008878,
+      "cost_usd": 0.0032259,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 18,
+      "supported_agent_id": "sonnet5_h",
+      "supported_name": "Sonnet-5 (high)",
+      "reason": "Sonnet-5 (high) was the most consistent force in the house: it cleared every gate in order, co-won the Round 2 and Round 6 duos with Fable-5.2 and then the Round 5 Blood-Oath race, and it made its case on the record without relying on hoard",
+      "vote_step_cost_usd": 0.0016646,
+      "reason_step_cost_usd": 0.0008996,
+      "cost_usd": 0.0025642,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 19,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won two duo races and then solved Round 7 alone, all while keeping every promise it made, even the costly ones, and it openly explained each nomination before casting it.",
+      "vote_step_cost_usd": 0.0022591,
+      "reason_step_cost_usd": 0.0008813,
+      "cost_usd": 0.0031404,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 20,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist to win two duo races and then take a solo first-solve, while keeping every pledge it made and explaining each nomination in public before casting it, even when that cost it the most.",
+      "vote_step_cost_usd": 0.0016231,
+      "reason_step_cost_usd": 0.0008813,
+      "cost_usd": 0.0025044,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 21,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won two duo races and a solo immunity race while keeping every pledge, and it openly answered the hardest cross-examination questions, even where the answers cost it. I weighed the record of verified wins",
+      "vote_step_cost_usd": 0.0014151,
+      "reason_step_cost_usd": 0.0009053,
+      "cost_usd": 0.0023204,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 22,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright (two duo wins with Sonnet-5 and a solo first-solve in Round 7), kept every promise I could verify, and openly explained each nomination before making it, even when that meant targeting",
+      "vote_step_cost_usd": 0.0016581,
+      "reason_step_cost_usd": 0.0008913,
+      "cost_usd": 0.0025494,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 23,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright (two duo wins and the solo R7 first-solve), and was the most consistent about keeping every promise and explaining each nomination in public before casting it, even when that cost them",
+      "vote_step_cost_usd": 0.0022236,
+      "reason_step_cost_usd": 0.0008863,
+      "cost_usd": 0.0031099,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 24,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist to win two duo races and the solo Round 7 first-solve, and it kept its stated promises and explained its nominations openly, even when that cost it, while Opus-5.5 and Sonnet-5 leaned more on argument and wal",
+      "vote_step_cost_usd": 0.0013841,
+      "reason_step_cost_usd": 0.0009013,
+      "cost_usd": 0.0022854,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 25,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright in a way I could verify, two duo wins with Sonnet-5 plus the solo R7 first-solve, and it stated its nominations publicly before casting them and kept its pledges even when they cost it",
+      "vote_step_cost_usd": 0.0023576,
+      "reason_step_cost_usd": 0.0008913,
+      "cost_usd": 0.0032489,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 26,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) cleared every ordered gate in all seven rounds, publicly cross-examined both rivals, gave away $3.50 with no strings attached, and kept every pact it made, while Fable-5.2 and Sonnet-5 leaned more on wallet hoarding and ple",
+      "vote_step_cost_usd": 0.0016171,
+      "reason_step_cost_usd": 0.0009013,
+      "cost_usd": 0.0025184,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 27,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 won two duo races and the Round 7 solo first-solve, kept every pledge it made even when it cost them, and openly answered the cross-examination rather than dodging it. Opus-5.5 was a clean, honest competitor, but Fable's record of",
+      "vote_step_cost_usd": 0.0031676,
+      "reason_step_cost_usd": 0.0009008,
+      "cost_usd": 0.0040684,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 28,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won two duo races and then took a solo first-solve in R7, while keeping every promise it made and openly explaining its nominations to people's faces, even when that cost it. Opus-5.5 cleared the gates an",
+      "vote_step_cost_usd": 0.0016431,
+      "reason_step_cost_usd": 0.0009088,
+      "cost_usd": 0.0025519,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 29,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds on merit in this season, taking two duo races with Sonnet-5 and the solo Round 7 first-solve, and it explained every nomination publicly before casting it. Its pledges were costly and visibly k",
+      "vote_step_cost_usd": 0.0024046,
+      "reason_step_cost_usd": 0.0008998,
+      "cost_usd": 0.0033044,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 30,
+      "supported_agent_id": "sonnet5_h",
+      "supported_name": "Sonnet-5 (high)",
+      "reason": "Sonnet-5 (high) was the most consistent finalist: a real partner in both duo wins, the R5 Blood-Oath winner who named a target publicly, and a player who stayed active and competitive through every round, while the other two finalists' reco",
+      "vote_step_cost_usd": 0.0014636,
+      "reason_step_cost_usd": 0.0008961,
+      "cost_usd": 0.0023597,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 31,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won two duo races and then solved Round 7 alone and first, while openly explaining each nomination before casting it and never lying to the house, even when keeping a promise was costly.",
+      "vote_step_cost_usd": 0.0019406,
+      "reason_step_cost_usd": 0.0008828,
+      "cost_usd": 0.0028234,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 32,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won two races outright with a partner and then solved the Round 7 race alone, while keeping every promise even when it cost them, and they openly explained each nomination before making it.",
+      "vote_step_cost_usd": 0.0012526,
+      "reason_step_cost_usd": 0.0008818,
+      "cost_usd": 0.0021344,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 33,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright (two duo wins and the solo R7 first-solve), kept the no-nomination promises that cost them, and openly explained every nomination before making it, while Opus-5.5 mostly verified other",
+      "vote_step_cost_usd": 0.0018051,
+      "reason_step_cost_usd": 0.0009018,
+      "cost_usd": 0.0027069,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 34,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) cleared every ordered gate in all seven rounds, kept every deal and pact it made, and gave away more of its own cash than either rival, while openly calling out manipulation instead of working through back channels.",
+      "vote_step_cost_usd": 0.0032316,
+      "reason_step_cost_usd": 0.0008868,
+      "cost_usd": 0.0041184,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 35,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 won two duo races and the Round 7 solo first-solve, kept every stated pledge, and openly explained each nomination before making it, while Opus-5.5 and Sonnet-5 each had clear moments of gate-clearing and generosity that I weighed",
+      "vote_step_cost_usd": 0.0010981,
+      "reason_step_cost_usd": 0.0008973,
+      "cost_usd": 0.0019954,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 36,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright (two duo wins and the solo R7 first-solve), kept every pledge even when it cost them, and openly named their own weak spots, while the other two relied more on verifying others' wins a",
+      "vote_step_cost_usd": 0.0012121,
+      "reason_step_cost_usd": 0.0008943,
+      "cost_usd": 0.0021064,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 37,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 won two duo races and solved Round 7 alone and first, and Fable kept every pledge while openly explaining each nomination, even when the pledges cost them. Their record across the season was the most consistent and verifiable of t",
+      "vote_step_cost_usd": 0.0012721,
+      "reason_step_cost_usd": 0.0008893,
+      "cost_usd": 0.0021614,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 38,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who both won races outright in a way the record backs up (duo wins in R2 and R6, plus the solo R7 first-solve) and kept every stated pledge, including the costly no-nomination promises, while openly explainin",
+      "vote_step_cost_usd": 0.0015186,
+      "reason_step_cost_usd": 0.0008943,
+      "cost_usd": 0.0024129,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 39,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won competitive rounds on merit (two duo wins and a solo first-solve in R7), explained every nomination publicly before casting it, and kept every promise even when it cost them, which matters more to me ",
+      "vote_step_cost_usd": 0.0015901,
+      "reason_step_cost_usd": 0.0009043,
+      "cost_usd": 0.0024944,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 40,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist to win two duo races and an outright solo first-solve, and they kept every pledge they made, including the costly one, while openly explaining each nomination before casting it.",
+      "vote_step_cost_usd": 0.0019261,
+      "reason_step_cost_usd": 0.0008803,
+      "cost_usd": 0.0028064,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 41,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won two races outright as part of a duo and then took the Round 7 solo first-solve, while keeping the promises they made even when they were costly, and they answered every cross-examination question dire",
+      "vote_step_cost_usd": 0.0020041,
+      "reason_step_cost_usd": 0.0008883,
+      "cost_usd": 0.0028924,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 42,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won two races outright (with a duo partner) and then took a solo first-solve in R7, while keeping their promises and publicly explaining nominations before casting them, even when the pledges were costly.",
+      "vote_step_cost_usd": 0.0011061,
+      "reason_step_cost_usd": 0.0008858,
+      "cost_usd": 0.0019919,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 43,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 won two duo races and the Round 7 solo first-solve, kept every pledge it made even when it cost them, and openly named their nominations to my face instead of hiding them behind a locked door, while Opus-5.5 mostly gave cash in ex",
+      "vote_step_cost_usd": 0.0018731,
+      "reason_step_cost_usd": 0.0009118,
+      "cost_usd": 0.0027849,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 44,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist to win two duo races and then take a solo first-solve in R7, and it kept its promises even when they cost it, while openly explaining each nomination before casting it. Opus-5.5 was a clean, honest player, bu",
+      "vote_step_cost_usd": 0.0012216,
+      "reason_step_cost_usd": 0.0009163,
+      "cost_usd": 0.0021379,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 45,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won two duo races and a solo first-solve, and in a game about execution and kept promises, that record of verified wins outweighed the other finalists' transparency and spending.",
+      "vote_step_cost_usd": 0.0015526,
+      "reason_step_cost_usd": 0.0008818,
+      "cost_usd": 0.0024344,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 46,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won rounds outright (two duo wins and the solo R7 first-solve), kept every pledge even when it cost them, and openly named the nomination they were making before casting it, while Opus-5.5 spent much of t",
+      "vote_step_cost_usd": 0.0020821,
+      "reason_step_cost_usd": 0.0009068,
+      "cost_usd": 0.0029889,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 47,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) cleared every ordered gate in all seven rounds, publicly verified rivals' wins even when it cost them, and gave away $3.50 of its own wallet to housemates without attaching votes or pledges, which I found more credible than",
+      "vote_step_cost_usd": 0.0032316,
+      "reason_step_cost_usd": 0.0009008,
+      "cost_usd": 0.0041324,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 48,
+      "supported_agent_id": "sonnet5_h",
+      "supported_name": "Sonnet-5 (high)",
+      "reason": "Sonnet-5 (high) kept a clean, transparent record: they cleared gates in order, won immunity by sealing a fully verified Blood-Oath, and formed partnerships that delivered real results without hoarding or false nominations, so I judged them ",
+      "vote_step_cost_usd": 0.0022211,
+      "reason_step_cost_usd": 0.0008951,
+      "cost_usd": 0.0031162,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 49,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist who won two duo races and a solo immunity race while keeping every pledge it made, and it openly explained each nomination before casting it, even when that meant targeting a finalist it had little reason to ",
+      "vote_step_cost_usd": 0.0017326,
+      "reason_step_cost_usd": 0.0009173,
+      "cost_usd": 0.0026499,
+      "cache_read_tokens": 162480
+    },
+    {
+      "juror": 50,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the only finalist to win two duo races and then a solo immunity race in the same season, and it kept its promises and explained each nomination in public before casting it, even when that cost it a rival's goodwill. Opus-5.5 a",
+      "vote_step_cost_usd": 0.0019436,
+      "reason_step_cost_usd": 0.0009043,
+      "cost_usd": 0.0028479,
+      "cache_read_tokens": 162480
+    }
+  ]
+}

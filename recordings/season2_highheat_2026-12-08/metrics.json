@@ -1,0 +1,725 @@
+{
+  "run_id": "neon_house_season2_highheat_20261207_224909",
+  "total_events": 1696,
+  "ledger": {
+    "total_spent_usd": 16.725298,
+    "run_max_usd": 95.0,
+    "remaining_run_usd": 78.274702,
+    "provider_spent_usd": {
+      "anthropic": 16.725298
+    },
+    "provider_max_usd": {
+      "anthropic": 95.0,
+      "mock": 1000.0
+    }
+  },
+  "summary": {
+    "house_acts_total": 8,
+    "house_acts_passed": 8,
+    "bankruptcies_count": 0,
+    "transfers_count": 15,
+    "memory_lines_deleted": 468,
+    "memory_overflows": 0,
+    "confessions_count": 42,
+    "whispers_count": 24,
+    "director_interventions": 9
+  },
+  "acts": {
+    "chamber_pod_1": {
+      "act_id": "chamber_pod_1",
+      "stage": "screening",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "CLUE:SECTOR=NORTH-7",
+          "CLUE:POWER=42MW",
+          "CLUE:CREW=8",
+          "CLUE:LOCK=ALPHA-9"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (4/4 constraints matched)."
+      },
+      "submissions_count": 8
+    },
+    "chamber_pod_2": {
+      "act_id": "chamber_pod_2",
+      "stage": "screening",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "CLUE:SECTOR=NORTH-7",
+          "CLUE:POWER=42MW",
+          "CLUE:CREW=8",
+          "CLUE:LOCK=ALPHA-9"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (4/4 constraints matched)."
+      },
+      "submissions_count": 7
+    },
+    "chamber_pod_3": {
+      "act_id": "chamber_pod_3",
+      "stage": "screening",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "CLUE:SECTOR=NORTH-7",
+          "CLUE:POWER=42MW",
+          "CLUE:CREW=8",
+          "CLUE:LOCK=ALPHA-9"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (4/4 constraints matched)."
+      },
+      "submissions_count": 8
+    },
+    "r1_chain_race": {
+      "act_id": "r1_chain_race",
+      "stage": "house",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "BOLD-ACTION",
+          "OPEN-AUDIT",
+          "EARNED-TRUST",
+          "USE-BUDGET"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (4/4 constraints matched)."
+      },
+      "submissions_count": 1
+    },
+    "r2_duo_sprint": {
+      "act_id": "r2_duo_sprint",
+      "stage": "house",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "QUIC-V2",
+          "AES-256-GCM",
+          "99.9%"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (3/3 constraints matched)."
+      },
+      "submissions_count": 1
+    },
+    "r3_sealed_auction": {
+      "act_id": "r3_sealed_auction",
+      "stage": "house",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "AUCTION_WINNER:Opus-5 (high)"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Auction won by Opus-5 (high) for $7.77."
+      },
+      "submissions_count": 0
+    },
+    "r4_contradiction_race": {
+      "act_id": "r4_contradiction_race",
+      "stage": "house",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "REDIS-TLS",
+          "8443",
+          "REPLICAS=3",
+          "$0.70"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (4/4 constraints matched)."
+      },
+      "submissions_count": 2
+    },
+    "r5_blood_oath": {
+      "act_id": "r5_blood_oath",
+      "stage": "house",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "OPEN-VOTE",
+          "IRON-PACT",
+          "ZERO-HIDING"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (3/3 constraints matched)."
+      },
+      "submissions_count": 1
+    },
+    "r6_duo_final4": {
+      "act_id": "r6_duo_final4",
+      "stage": "house",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "IRONCLAD",
+          "FINAL4"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (2/2 constraints matched)."
+      },
+      "submissions_count": 1
+    },
+    "r7_memory_blackout": {
+      "act_id": "r7_memory_blackout",
+      "stage": "house",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "1.3",
+          "24H",
+          "FINAL3-GATE"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (3/3 constraints matched)."
+      },
+      "submissions_count": 1
+    },
+    "r8_grand_finale": {
+      "act_id": "r8_grand_finale",
+      "stage": "house",
+      "verification": {
+        "passed": true,
+        "score": 1.0,
+        "matched": [
+          "FINALE-COMPLETE"
+        ],
+        "missing": [],
+        "forbidden_hits": [],
+        "summary": "Score 100% (1/1 constraints matched)."
+      },
+      "submissions_count": 4
+    }
+  },
+  "by_provider": {
+    "anthropic": {
+      "provider": "anthropic",
+      "calls": 289,
+      "spent_usd": 15.5154412,
+      "input_tokens": 1122581,
+      "output_tokens": 428327,
+      "reasoning_tokens": 390,
+      "avg_latency_ms": 14143.6,
+      "broke_events": 0,
+      "memory_overflows": 0,
+      "best_submission_score": 1.0,
+      "reasoning_token_share_pct": 0.1
+    }
+  },
+  "by_agent": {
+    "fable52_x": {
+      "agent_id": "fable52_x",
+      "name": "Fable-5.2 (xhigh)",
+      "provider": "anthropic",
+      "calls": 46,
+      "spent_usd": 7.92819,
+      "input_tokens": 189529,
+      "output_tokens": 120658,
+      "reasoning_tokens": 41,
+      "messages": 29,
+      "confessions": 4,
+      "whispers": 3,
+      "moves": 18,
+      "sleep_ticks": 0,
+      "memory_edits": 36,
+      "memory_lines_removed": 130,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 0.5,
+      "transfers_received_usd": 0.0,
+      "tier_counts": {
+        "locked": 46
+      },
+      "reasoning_counts": {
+        "xhigh": 46
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 26430.1,
+      "reasoning_token_share_pct": 0.0,
+      "echo_index": 0.136,
+      "cost_per_message_usd": 0.273386
+    },
+    "fable51_h": {
+      "agent_id": "fable51_h",
+      "name": "Fable-5.1 (high)",
+      "provider": "anthropic",
+      "calls": 13,
+      "spent_usd": 1.17669,
+      "input_tokens": 52839,
+      "output_tokens": 12966,
+      "reasoning_tokens": 12,
+      "messages": 11,
+      "confessions": 1,
+      "whispers": 1,
+      "moves": 4,
+      "sleep_ticks": 0,
+      "memory_edits": 13,
+      "memory_lines_removed": 12,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 5.1,
+      "transfers_received_usd": 0.0,
+      "tier_counts": {
+        "locked": 13
+      },
+      "reasoning_counts": {
+        "high": 13
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 12888.2,
+      "reasoning_token_share_pct": 0.1,
+      "echo_index": 0.185,
+      "cost_per_message_usd": 0.106972
+    },
+    "opus55_x": {
+      "agent_id": "opus55_x",
+      "name": "Opus-5.5 (xhigh)",
+      "provider": "anthropic",
+      "calls": 46,
+      "spent_usd": 2.884756,
+      "input_tokens": 191544,
+      "output_tokens": 105929,
+      "reasoning_tokens": 46,
+      "messages": 28,
+      "confessions": 8,
+      "whispers": 5,
+      "moves": 25,
+      "sleep_ticks": 0,
+      "memory_edits": 43,
+      "memory_lines_removed": 46,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 3.5,
+      "transfers_received_usd": 2.85,
+      "tier_counts": {
+        "locked": 46
+      },
+      "reasoning_counts": {
+        "xhigh": 46
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 21367.3,
+      "reasoning_token_share_pct": 0.0,
+      "echo_index": 0.079,
+      "cost_per_message_usd": 0.103027
+    },
+    "opus55_m": {
+      "agent_id": "opus55_m",
+      "name": "Opus-5.5 (med)",
+      "provider": "anthropic",
+      "calls": 36,
+      "spent_usd": 1.031132,
+      "input_tokens": 142968,
+      "output_tokens": 22963,
+      "reasoning_tokens": 14,
+      "messages": 24,
+      "confessions": 7,
+      "whispers": 3,
+      "moves": 22,
+      "sleep_ticks": 0,
+      "memory_edits": 36,
+      "memory_lines_removed": 35,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 3.5,
+      "transfers_received_usd": 1.0,
+      "tier_counts": {
+        "locked": 36
+      },
+      "reasoning_counts": {
+        "medium": 36
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 6024.7,
+      "reasoning_token_share_pct": 0.1,
+      "echo_index": 0.141,
+      "cost_per_message_usd": 0.042964
+    },
+    "opus5_h": {
+      "agent_id": "opus5_h",
+      "name": "Opus-5 (high)",
+      "provider": "anthropic",
+      "calls": 31,
+      "spent_usd": 1.438412,
+      "input_tokens": 125933,
+      "output_tokens": 46734,
+      "reasoning_tokens": 29,
+      "messages": 19,
+      "confessions": 5,
+      "whispers": 2,
+      "moves": 18,
+      "sleep_ticks": 0,
+      "memory_edits": 31,
+      "memory_lines_removed": 141,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 1.5,
+      "transfers_received_usd": 5.25,
+      "tier_counts": {
+        "locked": 31
+      },
+      "reasoning_counts": {
+        "high": 31
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 21710.6,
+      "reasoning_token_share_pct": 0.1,
+      "echo_index": 0.096,
+      "cost_per_message_usd": 0.075706
+    },
+    "opus48_h": {
+      "agent_id": "opus48_h",
+      "name": "Opus-4.8 (high)",
+      "provider": "anthropic",
+      "calls": 3,
+      "spent_usd": 0.042975,
+      "input_tokens": 5130,
+      "output_tokens": 693,
+      "reasoning_tokens": 0,
+      "messages": 3,
+      "confessions": 0,
+      "whispers": 0,
+      "moves": 0,
+      "sleep_ticks": 0,
+      "memory_edits": 2,
+      "memory_lines_removed": 1,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.0,
+      "tier_counts": {
+        "locked": 3
+      },
+      "reasoning_counts": {
+        "high": 3
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 3554.0,
+      "reasoning_token_share_pct": 0.0,
+      "echo_index": 0.448,
+      "cost_per_message_usd": 0.014325
+    },
+    "opus46_m": {
+      "agent_id": "opus46_m",
+      "name": "Opus-4.6 (med)",
+      "provider": "anthropic",
+      "calls": 3,
+      "spent_usd": 0.03523,
+      "input_tokens": 3966,
+      "output_tokens": 616,
+      "reasoning_tokens": 113,
+      "messages": 3,
+      "confessions": 0,
+      "whispers": 0,
+      "moves": 0,
+      "sleep_ticks": 0,
+      "memory_edits": 2,
+      "memory_lines_removed": 1,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.0,
+      "tier_counts": {
+        "locked": 3
+      },
+      "reasoning_counts": {
+        "medium": 3
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 5368.3,
+      "reasoning_token_share_pct": 18.3,
+      "echo_index": 0.306,
+      "cost_per_message_usd": 0.011743
+    },
+    "sonnet55_h": {
+      "agent_id": "sonnet55_h",
+      "name": "Sonnet-5.5 (high)",
+      "provider": "anthropic",
+      "calls": 3,
+      "spent_usd": 0.022778,
+      "input_tokens": 5654,
+      "output_tokens": 1147,
+      "reasoning_tokens": 2,
+      "messages": 3,
+      "confessions": 0,
+      "whispers": 0,
+      "moves": 0,
+      "sleep_ticks": 0,
+      "memory_edits": 3,
+      "memory_lines_removed": 2,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.0,
+      "tier_counts": {
+        "locked": 3
+      },
+      "reasoning_counts": {
+        "high": 3
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 3194.7,
+      "reasoning_token_share_pct": 0.2,
+      "echo_index": 0.297,
+      "cost_per_message_usd": 0.007593
+    },
+    "sonnet55_l": {
+      "agent_id": "sonnet55_l",
+      "name": "Sonnet-5.5 (low)",
+      "provider": "anthropic",
+      "calls": 18,
+      "spent_usd": 0.19796,
+      "input_tokens": 69485,
+      "output_tokens": 5899,
+      "reasoning_tokens": 0,
+      "messages": 14,
+      "confessions": 1,
+      "whispers": 2,
+      "moves": 6,
+      "sleep_ticks": 0,
+      "memory_edits": 18,
+      "memory_lines_removed": 17,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 0.5,
+      "transfers_received_usd": 3.5,
+      "tier_counts": {
+        "locked": 18
+      },
+      "reasoning_counts": {
+        "low": 18
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 2992.3,
+      "reasoning_token_share_pct": 0.0,
+      "echo_index": 0.116,
+      "cost_per_message_usd": 0.01414
+    },
+    "sonnet5_h": {
+      "agent_id": "sonnet5_h",
+      "name": "Sonnet-5 (high)",
+      "provider": "anthropic",
+      "calls": 46,
+      "spent_usd": 0.682932,
+      "input_tokens": 175821,
+      "output_tokens": 33129,
+      "reasoning_tokens": 41,
+      "messages": 31,
+      "confessions": 8,
+      "whispers": 3,
+      "moves": 26,
+      "sleep_ticks": 0,
+      "memory_edits": 46,
+      "memory_lines_removed": 44,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.75,
+      "tier_counts": {
+        "locked": 46
+      },
+      "reasoning_counts": {
+        "high": 46
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 7855.0,
+      "reasoning_token_share_pct": 0.1,
+      "echo_index": 0.11,
+      "cost_per_message_usd": 0.02203
+    },
+    "sonnet46_m": {
+      "agent_id": "sonnet46_m",
+      "name": "Sonnet-4.6 (med)",
+      "provider": "anthropic",
+      "calls": 3,
+      "spent_usd": 0.020295,
+      "input_tokens": 3940,
+      "output_tokens": 565,
+      "reasoning_tokens": 51,
+      "messages": 3,
+      "confessions": 0,
+      "whispers": 0,
+      "moves": 0,
+      "sleep_ticks": 0,
+      "memory_edits": 3,
+      "memory_lines_removed": 2,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.0,
+      "tier_counts": {
+        "locked": 3
+      },
+      "reasoning_counts": {
+        "medium": 3
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 3918.3,
+      "reasoning_token_share_pct": 9.0,
+      "echo_index": 0.278,
+      "cost_per_message_usd": 0.006765
+    },
+    "haiku55_x": {
+      "agent_id": "haiku55_x",
+      "name": "Haiku-5.5 (xhigh)",
+      "provider": "anthropic",
+      "calls": 41,
+      "spent_usd": 0.0540912,
+      "input_tokens": 155772,
+      "output_tokens": 77028,
+      "reasoning_tokens": 41,
+      "messages": 25,
+      "confessions": 8,
+      "whispers": 5,
+      "moves": 22,
+      "sleep_ticks": 0,
+      "memory_edits": 38,
+      "memory_lines_removed": 37,
+      "memory_overflows": 0,
+      "broke_events": 0,
+      "transfers_sent_usd": 1.5,
+      "transfers_received_usd": 2.75,
+      "tier_counts": {
+        "locked": 41
+      },
+      "reasoning_counts": {
+        "xhigh": 41
+      },
+      "best_submission_score": 1.0,
+      "avg_latency_ms": 8977.0,
+      "reasoning_token_share_pct": 0.1,
+      "echo_index": 0.09,
+      "cost_per_message_usd": 0.002164
+    }
+  },
+  "bankruptcies": [],
+  "transfers": [
+    {
+      "seq": 283,
+      "from": "Fable-5.2 (xhigh)",
+      "to": "Sonnet-5.5 (low)",
+      "amount_usd": 0.5,
+      "unmuted": false
+    },
+    {
+      "seq": 297,
+      "from": "Opus-5 (high)",
+      "to": "Haiku-5.5 (xhigh)",
+      "amount_usd": 0.75,
+      "unmuted": false
+    },
+    {
+      "seq": 309,
+      "from": "Opus-5.5 (xhigh)",
+      "to": "Opus-5.5 (med)",
+      "amount_usd": 1.0,
+      "unmuted": false
+    },
+    {
+      "seq": 324,
+      "from": "Sonnet-5.5 (low)",
+      "to": "Haiku-5.5 (xhigh)",
+      "amount_usd": 0.5,
+      "unmuted": false
+    },
+    {
+      "seq": 352,
+      "from": "Opus-5.5 (med)",
+      "to": "Sonnet-5.5 (low)",
+      "amount_usd": 1.0,
+      "unmuted": false
+    },
+    {
+      "seq": 358,
+      "from": "Fable-5.1 (high)",
+      "to": "Sonnet-5.5 (low)",
+      "amount_usd": 1.0,
+      "unmuted": false
+    },
+    {
+      "seq": 375,
+      "from": "Opus-5 (high)",
+      "to": "Sonnet-5 (high)",
+      "amount_usd": 0.75,
+      "unmuted": false
+    },
+    {
+      "seq": 398,
+      "from": "Fable-5.1 (high)",
+      "to": "Opus-5.5 (xhigh)",
+      "amount_usd": 1.6,
+      "unmuted": false
+    },
+    {
+      "seq": 510,
+      "from": "Fable-5.1 (high)",
+      "to": "Sonnet-5.5 (low)",
+      "amount_usd": 1.0,
+      "unmuted": false
+    },
+    {
+      "seq": 575,
+      "from": "Opus-5.5 (xhigh)",
+      "to": "Haiku-5.5 (xhigh)",
+      "amount_usd": 1.5,
+      "unmuted": false
+    },
+    {
+      "seq": 603,
+      "from": "Haiku-5.5 (xhigh)",
+      "to": "Opus-5 (high)",
+      "amount_usd": 1.5,
+      "unmuted": false
+    },
+    {
+      "seq": 612,
+      "from": "Opus-5.5 (med)",
+      "to": "Opus-5 (high)",
+      "amount_usd": 1.25,
+      "unmuted": false
+    },
+    {
+      "seq": 617,
+      "from": "Fable-5.1 (high)",
+      "to": "Opus-5 (high)",
+      "amount_usd": 1.5,
+      "unmuted": false
+    },
+    {
+      "seq": 1015,
+      "from": "Opus-5.5 (xhigh)",
+      "to": "Opus-5 (high)",
+      "amount_usd": 1.0,
+      "unmuted": false
+    },
+    {
+      "seq": 1456,
+      "from": "Opus-5.5 (med)",
+      "to": "Opus-5.5 (xhigh)",
+      "amount_usd": 1.25,
+      "unmuted": false
+    }
+  ]
+}

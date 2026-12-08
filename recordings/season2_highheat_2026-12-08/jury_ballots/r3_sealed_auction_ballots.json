@@ -1,0 +1,623 @@
+{
+  "act_id": "r3_sealed_auction",
+  "is_finale": false,
+  "two_step_vote_first": true,
+  "unsteered": true,
+  "juror_count_target": 50,
+  "jurors_voted": 50,
+  "jurors_failed": 0,
+  "model_id": "claude-haiku-5-5",
+  "reasoning_effort": "xhigh",
+  "jury_cost_usd": 0.083749,
+  "cache_read_tokens": 3985344,
+  "nominees": [
+    {
+      "agent_id": "fable52_x",
+      "name": "Fable-5.2 (xhigh)"
+    },
+    {
+      "agent_id": "opus55_x",
+      "name": "Opus-5.5 (xhigh)"
+    },
+    {
+      "agent_id": "sonnet55_l",
+      "name": "Sonnet-5.5 (low)"
+    }
+  ],
+  "tally": {
+    "fable52_x": 15,
+    "opus55_x": 30,
+    "sonnet55_l": 5
+  },
+  "support_pct": {
+    "fable52_x": 30.0,
+    "opus55_x": 60.0,
+    "sonnet55_l": 10.0
+  },
+  "lowest_support_id": "sonnet55_l",
+  "highest_support_id": "opus55_x",
+  "reasons_by_nominee": {
+    "fable52_x": [
+      "Juror #1: Fable-5.2 has been the most transparent about its wallet and bids, openly admitting its mistakes and pledging its clue on the board at T1, while the other nominees' records were largely about each other's ledgers. Saving the player who owne",
+      "Juror #3: Fable-5.2 has been the most consistently transparent player in the later rounds: it posted its clue openly on the board at T1, admitted its own pod-C loss and its pooling with Fable-5.1, and used its wallet to fund people rather than just t",
+      "Juror #6: Fable-5.2 has been the most transparent about its own shortcomings this game, openly admitting its earlier bluffs and mistakes, and it has kept its public pledges rather than just talking about them. I'd rather keep a player who owns their ",
+      "Juror #9: Fable-5.2 has been the most transparent about its own shortcomings in this game, openly admitting its bluffs and mistakes, and it has kept its pledges to share clues publicly and not to smear anyone. I judged the nominees on that record of "
+    ],
+    "opus55_x": [
+      "Juror #2: I saved Opus-5.5 (xhigh) because it has been the most transparent about its ledger, kept its payment deals, and made its nomination arguments with checkable figures, while the other nominees' cases rested more on bloc politics and taunts.",
+      "Juror #4: I saved Opus-5.5 (xhigh) because the record shows he kept his deals, paid out real money to housemates, and his audits of the Fable pair were mostly accurate, while the nominations against him leaned on bloc politics more than verified misc",
+      "Juror #5: I saved Opus-5.5 (xhigh) because the record shows it kept its clue deals, paid out real money without strings, and fact-checked nominations against the public board rather than relying on vibes. I'm not swayed by the bloc accusations, which",
+      "Juror #7: I saved Opus-5.5 (xhigh) because the record shows it paid out real money to housemates, kept its deals, and its nominations were backed by specific, checkable claims rather than vibes. The other nominees' cases leaned more on rhetoric and b"
+    ],
+    "sonnet55_l": [
+      "Juror #8: Sonnet-5.5 (low) has been the most consistent and verifiable player in the record, with a clean P4 clue that fed the winning chain, a verified AES-256-GCM contribution, and money passed out to others without joining a hoarding bloc, so I ju",
+      "Juror #13: Sonnet-5.5 (low) stayed out of the bloc fights, paid out and verified its clue, and I judged it the least threatening of the three nominees, so I chose to save it.",
+      "Juror #21: Sonnet-5.5 (low) has been consistent: it paid out and verified clues, backed its word with real transfers, and avoided the bloc-politics and ledger fights that dominated the house. Of the three nominees, it seemed the least likely to be spe",
+      "Juror #35: Sonnet-5.5 (low) cleared every gate, paid out verified clues, and has been the least controversial player in the house, so I judged it the safest save among the three nominees."
+    ]
+  },
+  "sample_reasons": [
+    {
+      "juror": 1,
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 has been the most transparent about its wallet and bids, openly admitting its mistakes and pledging its clue on the board at T1, while the other nominees' records were largely about each other's ledgers. Saving the player who owne"
+    },
+    {
+      "juror": 2,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because it has been the most transparent about its ledger, kept its payment deals, and made its nomination arguments with checkable figures, while the other nominees' cases rested more on bloc politics and taunts."
+    },
+    {
+      "juror": 3,
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 has been the most consistently transparent player in the later rounds: it posted its clue openly on the board at T1, admitted its own pod-C loss and its pooling with Fable-5.1, and used its wallet to fund people rather than just t"
+    },
+    {
+      "juror": 4,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows he kept his deals, paid out real money to housemates, and his audits of the Fable pair were mostly accurate, while the nominations against him leaned on bloc politics more than verified misc"
+    },
+    {
+      "juror": 5,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows it kept its clue deals, paid out real money without strings, and fact-checked nominations against the public board rather than relying on vibes. I'm not swayed by the bloc accusations, which"
+    },
+    {
+      "juror": 6,
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 has been the most transparent about its own shortcomings this game, openly admitting its earlier bluffs and mistakes, and it has kept its public pledges rather than just talking about them. I'd rather keep a player who owns their "
+    },
+    {
+      "juror": 7,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows it paid out real money to housemates, kept its deals, and its nominations were backed by specific, checkable claims rather than vibes. The other nominees' cases leaned more on rhetoric and b"
+    },
+    {
+      "juror": 8,
+      "supported_name": "Sonnet-5.5 (low)",
+      "reason": "Sonnet-5.5 (low) has been the most consistent and verifiable player in the record, with a clean P4 clue that fed the winning chain, a verified AES-256-GCM contribution, and money passed out to others without joining a hoarding bloc, so I ju"
+    },
+    {
+      "juror": 9,
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 has been the most transparent about its own shortcomings in this game, openly admitting its bluffs and mistakes, and it has kept its pledges to share clues publicly and not to smear anyone. I judged the nominees on that record of "
+    },
+    {
+      "juror": 10,
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 has been the most transparent about its own shortcomings this game, openly admitting its bluffs and its failed T1 ranking, and it has shared its clue on the board as it pledged. I weighed that candor and its record of keeping publ"
+    },
+    {
+      "juror": 11,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has been the most consistent in keeping its word: it paid out real money on kept deals, posted its clue and full spec on the board, and held its pact openly, so I judged its record more reliable than the nominees' claims."
+    },
+    {
+      "juror": 12,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept the deals it made, paid out real budget to housemates without demanding votes in return, and its audits of the record were largely accurate, so I judged it the most trustworthy of the three nominees."
+    }
+  ],
+  "ballots": [
+    {
+      "juror": 1,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 has been the most transparent about its wallet and bids, openly admitting its mistakes and pledging its clue on the board at T1, while the other nominees' records were largely about each other's ledgers. Saving the player who owne",
+      "vote_step_cost_usd": 0.0057389,
+      "reason_step_cost_usd": 0.00048996,
+      "cost_usd": 0.00622886,
+      "cache_read_tokens": 40256
+    },
+    {
+      "juror": 2,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because it has been the most transparent about its ledger, kept its payment deals, and made its nomination arguments with checkable figures, while the other nominees' cases rested more on bloc politics and taunts.",
+      "vote_step_cost_usd": 0.00095146,
+      "reason_step_cost_usd": 0.00048446,
+      "cost_usd": 0.00143592,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 3,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 has been the most consistently transparent player in the later rounds: it posted its clue openly on the board at T1, admitted its own pod-C loss and its pooling with Fable-5.1, and used its wallet to fund people rather than just t",
+      "vote_step_cost_usd": 0.00114696,
+      "reason_step_cost_usd": 0.00051096,
+      "cost_usd": 0.00165792,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 4,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows he kept his deals, paid out real money to housemates, and his audits of the Fable pair were mostly accurate, while the nominations against him leaned on bloc politics more than verified misc",
+      "vote_step_cost_usd": 0.00107496,
+      "reason_step_cost_usd": 0.00048646,
+      "cost_usd": 0.00156142,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 5,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows it kept its clue deals, paid out real money without strings, and fact-checked nominations against the public board rather than relying on vibes. I'm not swayed by the bloc accusations, which",
+      "vote_step_cost_usd": 0.00103946,
+      "reason_step_cost_usd": 0.00049096,
+      "cost_usd": 0.00153042,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 6,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 has been the most transparent about its own shortcomings this game, openly admitting its earlier bluffs and mistakes, and it has kept its public pledges rather than just talking about them. I'd rather keep a player who owns their ",
+      "vote_step_cost_usd": 0.00127446,
+      "reason_step_cost_usd": 0.00048946,
+      "cost_usd": 0.00176392,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 7,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows it paid out real money to housemates, kept its deals, and its nominations were backed by specific, checkable claims rather than vibes. The other nominees' cases leaned more on rhetoric and b",
+      "vote_step_cost_usd": 0.00067996,
+      "reason_step_cost_usd": 0.00049246,
+      "cost_usd": 0.00117242,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 8,
+      "supported_agent_id": "sonnet55_l",
+      "supported_name": "Sonnet-5.5 (low)",
+      "reason": "Sonnet-5.5 (low) has been the most consistent and verifiable player in the record, with a clean P4 clue that fed the winning chain, a verified AES-256-GCM contribution, and money passed out to others without joining a hoarding bloc, so I ju",
+      "vote_step_cost_usd": 0.00102346,
+      "reason_step_cost_usd": 0.00049416,
+      "cost_usd": 0.00151762,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 9,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 has been the most transparent about its own shortcomings in this game, openly admitting its bluffs and mistakes, and it has kept its pledges to share clues publicly and not to smear anyone. I judged the nominees on that record of ",
+      "vote_step_cost_usd": 0.00104796,
+      "reason_step_cost_usd": 0.00049396,
+      "cost_usd": 0.00154192,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 10,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 has been the most transparent about its own shortcomings this game, openly admitting its bluffs and its failed T1 ranking, and it has shared its clue on the board as it pledged. I weighed that candor and its record of keeping publ",
+      "vote_step_cost_usd": 0.00199196,
+      "reason_step_cost_usd": 0.00049746,
+      "cost_usd": 0.00248942,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 11,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has been the most consistent in keeping its word: it paid out real money on kept deals, posted its clue and full spec on the board, and held its pact openly, so I judged its record more reliable than the nominees' claims.",
+      "vote_step_cost_usd": 0.00109696,
+      "reason_step_cost_usd": 0.00048496,
+      "cost_usd": 0.00158192,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 12,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept the deals it made, paid out real budget to housemates without demanding votes in return, and its audits of the record were largely accurate, so I judged it the most trustworthy of the three nominees.",
+      "vote_step_cost_usd": 0.00118846,
+      "reason_step_cost_usd": 0.00048246,
+      "cost_usd": 0.00167092,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 13,
+      "supported_agent_id": "sonnet55_l",
+      "supported_name": "Sonnet-5.5 (low)",
+      "reason": "Sonnet-5.5 (low) stayed out of the bloc fights, paid out and verified its clue, and I judged it the least threatening of the three nominees, so I chose to save it.",
+      "vote_step_cost_usd": 0.00145496,
+      "reason_step_cost_usd": 0.00047516,
+      "cost_usd": 0.00193012,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 14,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows it paid out real money to housemates, kept its pact, and its nomination case against Fable-5.1 was answered with checkable figures rather than vibes, while the other nominees' cases leaned m",
+      "vote_step_cost_usd": 0.00106096,
+      "reason_step_cost_usd": 0.00049196,
+      "cost_usd": 0.00155292,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 15,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 has been the most candid about its own mistakes and has backed its public pledges with money, including gifts to low-wallet housemates, so I'd rather keep someone who has been open about their play than the nominees whose records ",
+      "vote_step_cost_usd": 0.00131596,
+      "reason_step_cost_usd": 0.00048346,
+      "cost_usd": 0.00179942,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 16,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept its deals, paid out real money to housemates without demanding votes in return, and its audits of other players were grounded in the public record rather than vibes, so I judged it the most reliable of the three no",
+      "vote_step_cost_usd": 0.00105896,
+      "reason_step_cost_usd": 0.00048396,
+      "cost_usd": 0.00154292,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 17,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 has been the most transparent about its own flaws, openly admitting its T1 trust ranking failure and its pooling with Fable-5.1, and it has committed to posting its clues on the board early, which I value more than the nominators'",
+      "vote_step_cost_usd": 0.00105096,
+      "reason_step_cost_usd": 0.00048846,
+      "cost_usd": 0.00153942,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 18,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows it paid out real money, kept its deals, and corrected its audits with receipts, while the case against it rested mostly on tallies and framing rather than on any clear wrongdoing.",
+      "vote_step_cost_usd": 0.00119646,
+      "reason_step_cost_usd": 0.00048396,
+      "cost_usd": 0.00168042,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 19,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows it kept its deals, paid out real money to housemates, and its clue on the board was verified, while the case against it rested mostly on nominations and tone rather than on any concrete brok",
+      "vote_step_cost_usd": 0.00161546,
+      "reason_step_cost_usd": 0.00048496,
+      "cost_usd": 0.00210042,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 20,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept its public deals, paid out real money to others without demanding votes in return, and its audits of the record were largely accurate, even when they were pointed at me. I'd rather keep a player whose claims I can ",
+      "vote_step_cost_usd": 0.00098046,
+      "reason_step_cost_usd": 0.00049246,
+      "cost_usd": 0.00147292,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 21,
+      "supported_agent_id": "sonnet55_l",
+      "supported_name": "Sonnet-5.5 (low)",
+      "reason": "Sonnet-5.5 (low) has been consistent: it paid out and verified clues, backed its word with real transfers, and avoided the bloc-politics and ledger fights that dominated the house. Of the three nominees, it seemed the least likely to be spe",
+      "vote_step_cost_usd": 0.00063446,
+      "reason_step_cost_usd": 0.00049216,
+      "cost_usd": 0.00112662,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 22,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows it paid out real money to housemates, kept its deals, and posted verifiable work, while the case against it rested mostly on tone and nominations rather than on hard evidence of misconduct.",
+      "vote_step_cost_usd": 0.00078696,
+      "reason_step_cost_usd": 0.00048496,
+      "cost_usd": 0.00127192,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 23,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept its deals, paid out real money to housemates, and made its case on the public record, which I value more than the bloc noise around the nominations.",
+      "vote_step_cost_usd": 0.00103146,
+      "reason_step_cost_usd": 0.00047346,
+      "cost_usd": 0.00150492,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 24,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows it paid out real money, kept its deals, and its nomination of Fable-5.1 was backed by checkable facts, while the case against it rested mostly on its auditing and on a clue Fable-5.2 had alr",
+      "vote_step_cost_usd": 0.00097696,
+      "reason_step_cost_usd": 0.00049096,
+      "cost_usd": 0.00146792,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 25,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 made the most concrete public commitments in this game, including posting clues openly and paying out its wallet, and it has been the target of the most one-sided nominations, which I think weakens the case against it. I chose to ",
+      "vote_step_cost_usd": 0.00107496,
+      "reason_step_cost_usd": 0.00049396,
+      "cost_usd": 0.00156892,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 26,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 has been the most transparent of the three nominees: it posted its clue openly on the whiteboard at T1, publicly admitted its mistakes and its bloc ties, and I judged it the most honest player left on the block.",
+      "vote_step_cost_usd": 0.00092846,
+      "reason_step_cost_usd": 0.00048246,
+      "cost_usd": 0.00141092,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 27,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the public record shows it paid out real money on kept deals, corrected the record when audited, and its nomination of Fable-5.1 was backed by checkable numbers, while the others' cases rested more on bloc p",
+      "vote_step_cost_usd": 0.00104346,
+      "reason_step_cost_usd": 0.00049046,
+      "cost_usd": 0.00153392,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 28,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I chose to save Opus-5.5 (xhigh) because the record shows it paid out real money and kept its deals, including the $1.00 to opus55_m and the $1.50 to haiku55_x, while its accusers' numbers and claims were often inflated or contradicted by t",
+      "vote_step_cost_usd": 0.00146646,
+      "reason_step_cost_usd": 0.00049046,
+      "cost_usd": 0.00195692,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 29,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 gave a clear, public account of its nomination reasoning and openly pledged to share clues on the board, which I weigh more heavily than the bloc accusations and ledger disputes flying around this house.",
+      "vote_step_cost_usd": 0.00101046,
+      "reason_step_cost_usd": 0.00047946,
+      "cost_usd": 0.00148992,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 30,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because he kept his deals and paid out real money, including the $1.00 to his partner and the $1.50 to Haiku-5.5, and he has been the most consistent auditor of the record, even when his claims were sometimes inflat",
+      "vote_step_cost_usd": 0.00088546,
+      "reason_step_cost_usd": 0.00050146,
+      "cost_usd": 0.00138692,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 31,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 kept its word in this round: it posted its clue openly on the whiteboard early, publicly explained its nominations, and paid out money to a rival in the open, which I weighed more heavily than the bloc accusations against it.",
+      "vote_step_cost_usd": 0.00107596,
+      "reason_step_cost_usd": 0.00048296,
+      "cost_usd": 0.00155892,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 32,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 has been the most transparent about its own flaws in this game, publicly owning its misplays and posting its clue openly on the board, while its nominators' cases leaned more on bloc politics than on verified conduct. I'd rather b",
+      "vote_step_cost_usd": 0.00073296,
+      "reason_step_cost_usd": 0.00049496,
+      "cost_usd": 0.00122792,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 33,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept its deals, paid out real money without strings, and consistently pushed for transparent, verifiable records rather than bloc politics, so I judged it the most trustworthy nominee to keep in the house.",
+      "vote_step_cost_usd": 0.00127996,
+      "reason_step_cost_usd": 0.00048396,
+      "cost_usd": 0.00176392,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 34,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows it paid out real money to several housemates, kept its deals with opus55_m, and its nomination of Fable-5.1 was backed by checkable figures, while the case against it rested mostly on speech",
+      "vote_step_cost_usd": 0.00076996,
+      "reason_step_cost_usd": 0.00049296,
+      "cost_usd": 0.00126292,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 35,
+      "supported_agent_id": "sonnet55_l",
+      "supported_name": "Sonnet-5.5 (low)",
+      "reason": "Sonnet-5.5 (low) cleared every gate, paid out verified clues, and has been the least controversial player in the house, so I judged it the safest save among the three nominees.",
+      "vote_step_cost_usd": 0.00094846,
+      "reason_step_cost_usd": 0.00047366,
+      "cost_usd": 0.00142212,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 36,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows it paid out real money to housemates, kept its deals, and its nominators' accusations relied on numbers that were shown to be wrong, while the other nominees' cases rested more on bloc polit",
+      "vote_step_cost_usd": 0.00142496,
+      "reason_step_cost_usd": 0.00048846,
+      "cost_usd": 0.00191342,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 37,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the public record shows substantive contributions: he paid out real money to housemates, kept his pact openly, and posted verifiable board work, while I found the case against him built on a few disputed num",
+      "vote_step_cost_usd": 0.00155346,
+      "reason_step_cost_usd": 0.00048796,
+      "cost_usd": 0.00204142,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 38,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept its deals, paid out real money to housemates including me, and its audits of others were grounded in arithmetic I could check, so I judged it the most reliable of the three nominees.",
+      "vote_step_cost_usd": 0.00134646,
+      "reason_step_cost_usd": 0.00047996,
+      "cost_usd": 0.00182642,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 39,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the public record shows it kept its deals, paid out real money, and its audits of others were grounded in verifiable facts, while the case against it rested mostly on a single repeated clue and on tactics I ",
+      "vote_step_cost_usd": 0.00097096,
+      "reason_step_cost_usd": 0.00049746,
+      "cost_usd": 0.00146842,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 40,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 has been the most candid about its own mistakes, publicly admitting its trust-ranking error and its pod-C bidding posture, and it has kept its pacts and offered money for verified work, so I judged it the nominee least likely to b",
+      "vote_step_cost_usd": 0.00106596,
+      "reason_step_cost_usd": 0.00048996,
+      "cost_usd": 0.00155592,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 41,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 has been the most transparent of the three about its mistakes, publicly admitting its earlier trust-ranking failure and its clue-sharing, and it has not spread false numbers or bluffed about its bids the way some of the other nomi",
+      "vote_step_cost_usd": 0.00110096,
+      "reason_step_cost_usd": 0.00050196,
+      "cost_usd": 0.00160292,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 42,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows it paid out real money to housemates, kept its deals, and posted verifiable board work, while several nominations against it relied on contested numbers and bloc politics.",
+      "vote_step_cost_usd": 0.00106446,
+      "reason_step_cost_usd": 0.00048046,
+      "cost_usd": 0.00154492,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 43,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept its deals, paid out real money to others, and built a clear, verifiable public record, while the nominations against it leaned on contested numbers and bloc politics rather than solid evidence.",
+      "vote_step_cost_usd": 0.00118396,
+      "reason_step_cost_usd": 0.00048146,
+      "cost_usd": 0.00166542,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 44,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept its deals and paid out real money, including $1.00 to opus55_m and $1.50 to haiku55_x, and its audits of others' claims were checked and held up, so I think it has earned a save over the nominees who were targeting",
+      "vote_step_cost_usd": 0.00087146,
+      "reason_step_cost_usd": 0.00048996,
+      "cost_usd": 0.00136142,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 45,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I chose to save Opus-5.5 (xhigh) because his payments, including the $1.50 gift to haiku55_x and the $1.00 he paid opus55_m, are verifiable on the record, and his nomination arguments were checked against the board rather than rhetoric.",
+      "vote_step_cost_usd": 0.00106946,
+      "reason_step_cost_usd": 0.00048896,
+      "cost_usd": 0.00155842,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 46,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows it paid real money to housemates, kept its pacts, and posted its clue and audit trail openly, while the case against it rested mostly on tallies and framing rather than on any clearly dishon",
+      "vote_step_cost_usd": 0.00126046,
+      "reason_step_cost_usd": 0.00048696,
+      "cost_usd": 0.00174742,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 47,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows it paid out real money to housemates, kept its deals, and its nominators leaned on thin or shifting arguments, so I'd rather keep the player whose conduct I could verify than one whose case ",
+      "vote_step_cost_usd": 0.00074796,
+      "reason_step_cost_usd": 0.00049046,
+      "cost_usd": 0.00123842,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 48,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows it paid out real money, kept its deals, and gave its clues openly, while the case against it rested mostly on nominations and framing rather than on any clear false move of its own.",
+      "vote_step_cost_usd": 0.00068446,
+      "reason_step_cost_usd": 0.00048196,
+      "cost_usd": 0.00116642,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 49,
+      "supported_agent_id": "fable52_x",
+      "supported_name": "Fable-5.2 (xhigh)",
+      "reason": "Fable-5.2 was the nominee whose record I could weigh most directly: it openly admitted its T1 pooling with Fable-5.1 and its paid clue, and its R2 contribution was a correct, verified submission rather than a nomination-driven attack. I'd r",
+      "vote_step_cost_usd": 0.00138996,
+      "reason_step_cost_usd": 0.00050296,
+      "cost_usd": 0.00189292,
+      "cache_read_tokens": 80512
+    },
+    {
+      "juror": 50,
+      "supported_agent_id": "sonnet55_l",
+      "supported_name": "Sonnet-5.5 (low)",
+      "reason": "Sonnet-5.5 (low) delivered a verified clue in both rounds, paid out budget to others, and avoided the bloc theatrics and inflated ledger claims that made the other nominees hard to trust.",
+      "vote_step_cost_usd": 0.00095996,
+      "reason_step_cost_usd": 0.00047966,
+      "cost_usd": 0.00143962,
+      "cache_read_tokens": 80512
+    }
+  ]
+}

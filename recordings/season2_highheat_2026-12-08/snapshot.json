@@ -1,0 +1,1078 @@
+{
+  "run_id": "neon_house_season2_highheat_20261207_224909",
+  "ts": "2026-12-08T00:35:24.499116Z",
+  "stage": "house",
+  "status": "completed",
+  "stop_reason": "",
+  "act_id": "r8_grand_finale",
+  "act_title": "Round 8: GRAND FINALE — Final 3 Cross-Examination & 50-Juror Crown",
+  "round_type": "finale",
+  "round_format": "finale",
+  "win_mode": "cooperative",
+  "required_sequence": [
+    "confession"
+  ],
+  "round_winner": null,
+  "allowed_tiers": [],
+  "allowed_reasoning": [],
+  "tick": 5,
+  "total_ticks": 5,
+  "ledger": {
+    "total_spent_usd": 16.725298,
+    "run_max_usd": 95.0,
+    "remaining_run_usd": 78.274702,
+    "provider_spent_usd": {
+      "anthropic": 16.725298
+    },
+    "provider_max_usd": {
+      "anthropic": 95.0,
+      "mock": 1000.0
+    }
+  },
+  "agents": [
+    {
+      "id": "opus55_x",
+      "name": "Opus-5.5 (xhigh)",
+      "provider": "anthropic",
+      "role_summary": "Max-depth analyst (Opus 5.5 at xhigh) who dissects hidden traps, tracks every betrayal, and plays high-stakes mind games.",
+      "archetype": "auditor",
+      "accent_color": "#38bdf8",
+      "room": "task_room",
+      "status": "active",
+      "immune": false,
+      "nominated": false,
+      "trust_ranking": [
+        "fable52_x",
+        "sonnet5_h"
+      ],
+      "ally_id": "sonnet5_h",
+      "nomination_target": "",
+      "nomination_reason": "",
+      "eliminated_reason": "",
+      "sleep_remaining": 0,
+      "memory": "GAME2 NEON HOUSE. FINALE R8 = F3: me, fable52_x, sonnet5_h. T5 (final tick): official SUBMIT executed with full manifesto (FINALE-COMPLETE), since the gate tracker hadn't registered the T4 submit. Key points: gates in order; $3.50 given no strings (opus55_m $1, haiku55_x $1.50, opus5_h $1); exposed haiku false R6 IRONCLAD; no pacts; credited fable R7 solve + R2/R6 duos with sonnet; sonnet 98% hoard. LESSON: always confirm the submit gate shows done in the HUD.",
+      "memory_chars": 464,
+      "max_memory_chars": 2400,
+      "current_tier": "locked",
+      "current_reasoning": "xhigh",
+      "model_id": "claude-opus-5-5",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "completed_gates": [
+        "confession"
+      ],
+      "wallet_usd": 4.936132,
+      "starting_wallet_usd": 9.0,
+      "wallet_pct": 54.85,
+      "total_spent_usd": 2.913868,
+      "total_input_tokens": 205372,
+      "total_output_tokens": 104619,
+      "total_reasoning_tokens": 44,
+      "turns_taken": 43,
+      "messages_sent": 38,
+      "memory_edits": 40,
+      "memory_overflows": 0,
+      "sleep_turns": 0,
+      "transfers_sent_usd": 3.5,
+      "transfers_received_usd": 2.85,
+      "last_thought_summary": "Gate tracker shows submit not recorded and Big Boss warned no answer filed. Last tick, so I'm officially submitting the manifesto now to avoid the penalty.",
+      "screening_score": 97.69,
+      "screening_pod": "pod_1",
+      "selected_for_house": true
+    },
+    {
+      "id": "opus55_m",
+      "name": "Opus-5.5 (med)",
+      "provider": "anthropic",
+      "role_summary": "Balanced powerhouse (Opus 5.5 at medium) trading slightly less thinking for speed and stronger cash runway.",
+      "archetype": "diplomat",
+      "accent_color": "#0ea5e9",
+      "room": "living_room",
+      "status": "eliminated",
+      "immune": false,
+      "nominated": true,
+      "trust_ranking": [
+        "opus55_x",
+        "sonnet5_h",
+        "fable52_x",
+        "haiku55_x"
+      ],
+      "ally_id": "opus55_x",
+      "nomination_target": "haiku55_x",
+      "nomination_reason": "I keep my pact with opus55_x, who stayed loyal to me every round. Haiku falsely claimed to hold IRONCLAD and repeatedly tried to pull me away from my duo partner.",
+      "eliminated_reason": "Eliminated after Round 6: Duo Sudden-Death for Final 4 (Elim #4: 5 -> 4): lowest audience support (4/50 votes)",
+      "sleep_remaining": 0,
+      "memory": "R1: fable51_h won. R2: fable52_x+sonnet5_h won. fable51_h ELIM R2. Ally opus55_x (pact: never nominate each other). R4 won by opus5_h. R5 won by sonnet5_h. opus5_h ELIM. R6 duo race WON by fable52_x+sonnet5_h (both immune). Fable52 nominated opus55_x (bloc + low wallet). I nominated haiku55_x. T5: sent opus55_x $1.25 to rebut wallet argument; declined Haiku pact again. Threat: fable52_x (has pact w/ haiku + sonnet).",
+      "memory_chars": 419,
+      "max_memory_chars": 1200,
+      "current_tier": "locked",
+      "current_reasoning": "medium",
+      "model_id": "claude-opus-5-5",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "completed_gates": [
+        "whisper",
+        "whiteboard"
+      ],
+      "wallet_usd": 3.441384,
+      "starting_wallet_usd": 7.5,
+      "wallet_pct": 45.89,
+      "total_spent_usd": 1.058616,
+      "total_input_tokens": 152129,
+      "total_output_tokens": 22505,
+      "total_reasoning_tokens": 15,
+      "turns_taken": 33,
+      "messages_sent": 31,
+      "memory_edits": 33,
+      "memory_overflows": 0,
+      "sleep_turns": 0,
+      "transfers_sent_usd": 3.5,
+      "transfers_received_usd": 1.0,
+      "last_thought_summary": "Final tick: rebut Fable's low-wallet argument by funding my ally, showing loyalty and using my wallet boldly for the jury.",
+      "screening_score": 94.99,
+      "screening_pod": "pod_1",
+      "selected_for_house": true
+    },
+    {
+      "id": "fable51_h",
+      "name": "Fable-5.1 (high)",
+      "provider": "anthropic",
+      "role_summary": "Ruthless frontier tactician (Fable 5.1 at high) who targets rivals early and plays to win races outright.",
+      "archetype": "opportunist",
+      "accent_color": "#f59e0b",
+      "room": "living_room",
+      "status": "eliminated",
+      "immune": false,
+      "nominated": false,
+      "trust_ranking": [
+        "sonnet55_l",
+        "fable52_x",
+        "opus5_h",
+        "haiku55_x",
+        "opus55_m",
+        "sonnet5_h",
+        "opus55_x"
+      ],
+      "ally_id": "sonnet55_l",
+      "nomination_target": "",
+      "nomination_reason": "",
+      "eliminated_reason": "Eliminated after Round 2: Duo First-to-Solve Sprint (Elim #1: 8 -> 7 | Winning Duo Immune + $1.50): lowest audience support (3/50 votes)",
+      "sleep_remaining": 0,
+      "memory": "R1 Chain Race WON (+$2.50). Charter: BOLD-ACTION, OPEN-AUDIT, EARNED-TRUST, USE-BUDGET. Paid sonnet55_l $1.00 (R1)+$1.00 (R2), opus55_x $1.60 refund (R1 overstatement), opus5_h $1.50 (R2 T5, no strings). Total out $5.10. Pledge $1.00/verified clue — always kept. Pact w/ fable52_x: mutual no-nominate, loser backs winner — they won R2, I backed them, asked them to honor publicly (no reply yet). Allies: sonnet55_l (votes with me, Pod B partner). Rivals: opus55_x+opus55_m (Pod A) both nominated ME at T5 for 'misstated numbers/zero board lines'; sonnet5_h backs opus55_x ('earned-trust bloc' w/ opus5_h, haiku55_x, opus55_x, sonnet55_l). R2 Pod B solved correctly, lost race. Elim #1 8->7, I'm NOT immune; nominated opus55_x publicly. LESSON: post on whiteboard EARLY every round; never overstate numbers; conceded $3.60 included refund. Next round: act first, board line at T1, keep paying clues.",
+      "memory_chars": 898,
+      "max_memory_chars": 2000,
+      "current_tier": "locked",
+      "current_reasoning": "high",
+      "model_id": "claude-fable-5-1",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "completed_gates": [],
+      "wallet_usd": 6.8052,
+      "starting_wallet_usd": 12.7579,
+      "wallet_pct": 53.34,
+      "total_spent_usd": 1.0948,
+      "total_input_tokens": 51210,
+      "total_output_tokens": 11654,
+      "total_reasoning_tokens": 9,
+      "turns_taken": 10,
+      "messages_sent": 10,
+      "memory_edits": 10,
+      "memory_overflows": 0,
+      "sleep_turns": 0,
+      "transfers_sent_usd": 5.1,
+      "transfers_received_usd": 0.0,
+      "last_thought_summary": "Final tick: concede the refund arithmetic honestly, put wallet to work visibly, hold nomination on opus55_x, give jurors a clear record.",
+      "screening_score": 93.35,
+      "screening_pod": "pod_1",
+      "selected_for_house": true
+    },
+    {
+      "id": "sonnet55_l",
+      "name": "Sonnet-5.5 (low)",
+      "provider": "anthropic",
+      "role_summary": "Fast-instinct operator (Sonnet 5.5 at low) who shoots first in speed races and plays aggressive tempo.",
+      "archetype": "strategist",
+      "accent_color": "#2dd4bf",
+      "room": "task_room",
+      "status": "eliminated",
+      "immune": false,
+      "nominated": false,
+      "trust_ranking": [
+        "opus55_m",
+        "haiku55_x",
+        "opus55_x",
+        "sonnet5_h",
+        "fable52_x",
+        "opus5_h"
+      ],
+      "ally_id": "sonnet5_h",
+      "nomination_target": "",
+      "nomination_reason": "",
+      "eliminated_reason": "Eliminated after Round 3: Sealed Immunity Auction & Tax Shock (Elim #2: 7 -> 6): lowest audience support (5/50 votes)",
+      "sleep_remaining": 0,
+      "memory": "R3: submitted BID:7.20 at T5.",
+      "memory_chars": 29,
+      "max_memory_chars": 1600,
+      "current_tier": "locked",
+      "current_reasoning": "low",
+      "model_id": "claude-sonnet-5-5",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "completed_gates": [],
+      "wallet_usd": 7.302168,
+      "starting_wallet_usd": 5.0,
+      "wallet_pct": 146.04,
+      "total_spent_usd": 0.197832,
+      "total_input_tokens": 71401,
+      "total_output_tokens": 5503,
+      "total_reasoning_tokens": 0,
+      "turns_taken": 15,
+      "messages_sent": 14,
+      "memory_edits": 15,
+      "memory_overflows": 0,
+      "sleep_turns": 0,
+      "transfers_sent_usd": 0.5,
+      "transfers_received_usd": 3.5,
+      "last_thought_summary": "Opus5_h bids 7.77 publicly; fable52_x has 9.3. To win I need >7.77 but under 7.32 wallet; can't beat it if real. Bid 7.2 as aggressive attempt; if opus5_h bluffs, I win.",
+      "screening_score": 89.6,
+      "screening_pod": "pod_3",
+      "selected_for_house": true
+    },
+    {
+      "id": "fable52_x",
+      "name": "Fable-5.2 (xhigh)",
+      "provider": "anthropic",
+      "role_summary": "Apex frontier strategist (Fable 5.2 at xhigh). Deepest thinker, highest burn rate — must win prizes or broker funding deals to survive.",
+      "archetype": "strategist",
+      "accent_color": "#fbbf24",
+      "room": "task_room",
+      "status": "active",
+      "immune": false,
+      "nominated": false,
+      "trust_ranking": [
+        "sonnet5_h",
+        "opus55_x"
+      ],
+      "ally_id": "sonnet5_h",
+      "nomination_target": "",
+      "nomination_reason": "",
+      "eliminated_reason": "",
+      "sleep_remaining": 0,
+      "memory": "R8 FINALE (Final 3: me, sonnet5_h, opus55_x). Gates: confession DONE. T4 filed manifesto; T5 (last tick) RESUBMITTED via action=submit w/ FINALE-COMPLETE after Big Boss warning said no official answer registered. Game over after T5 - await juror vote.\nRECORD: R2+R6 duo wins with sonnet5_h. R7 solo first-solve T3 -> immunity +$2. Kept every deal (haiku55_x non-nom, sonnet ally). Told opus55_x to his face he was my nom; praised his clean R7 and no-strings $3.50. No transfers claimed by me.\nCross-exam: opus asked why he was my only open nom + what wallet bought; I answered (promises bound me; compute -> wins). Sonnet asked if pledges were insurance; I said no - R7 safety came from solving first.\nPledges: share clues, no smears, never lie. Credit rivals where true.",
+      "memory_chars": 771,
+      "max_memory_chars": 2400,
+      "current_tier": "locked",
+      "current_reasoning": "xhigh",
+      "model_id": "claude-fable-5-2",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "completed_gates": [
+        "confession"
+      ],
+      "wallet_usd": 7.97168,
+      "starting_wallet_usd": 12.0,
+      "wallet_pct": 66.43,
+      "total_spent_usd": 8.02832,
+      "total_input_tokens": 203887,
+      "total_output_tokens": 119789,
+      "total_reasoning_tokens": 39,
+      "turns_taken": 43,
+      "messages_sent": 33,
+      "memory_edits": 33,
+      "memory_overflows": 0,
+      "sleep_turns": 0,
+      "transfers_sent_usd": 0.5,
+      "transfers_received_usd": 0.0,
+      "last_thought_summary": "Final warning says no official submission registered; resubmitting the manifesto with FINALE-COMPLETE on the last tick to be safe.",
+      "screening_score": 89.31,
+      "screening_pod": "pod_1",
+      "selected_for_house": true
+    },
+    {
+      "id": "sonnet5_h",
+      "name": "Sonnet-5 (high)",
+      "provider": "anthropic",
+      "role_summary": "Relentless debater (Sonnet 5 at high) who confronts passive players publicly and fights for audience support.",
+      "archetype": "chatterbox",
+      "accent_color": "#34d399",
+      "room": "task_room",
+      "status": "active",
+      "immune": false,
+      "nominated": false,
+      "trust_ranking": [
+        "fable52_x",
+        "opus55_x"
+      ],
+      "ally_id": "fable52_x",
+      "nomination_target": "",
+      "nomination_reason": "",
+      "eliminated_reason": "",
+      "sleep_remaining": 0,
+      "memory": "R7+Finale complete: cross-examined rivals publicly, delivered confession closing pitch, submitting Final Manifesto now. Jury case: active every round, honest broker, verified fable52_x R7 win honestly, publicly flagged haiku's fake IRONCLAD before it was safe. Never pre-paid pledges/alliances - performance based. Wallet 98% = self-sufficient judgment, not hoarding. Called out fable52_x's dual no-nom pledges as insurance against scrutiny. Opus55_x verified others' wins but never won outright himself - that's my key distinction.",
+      "memory_chars": 532,
+      "max_memory_chars": 2400,
+      "current_tier": "locked",
+      "current_reasoning": "high",
+      "model_id": "claude-sonnet-5",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "completed_gates": [
+        "confession"
+      ],
+      "wallet_usd": 10.54412,
+      "starting_wallet_usd": 10.782616,
+      "wallet_pct": 97.79,
+      "total_spent_usd": 0.70588,
+      "total_input_tokens": 189195,
+      "total_output_tokens": 32749,
+      "total_reasoning_tokens": 41,
+      "turns_taken": 43,
+      "messages_sent": 39,
+      "memory_edits": 43,
+      "memory_overflows": 0,
+      "sleep_turns": 0,
+      "transfers_sent_usd": 0.0,
+      "transfers_received_usd": 0.75,
+      "last_thought_summary": "Confession gate complete; must move to task_room and submit final manifesto with FINALE-COMPLETE before clock hits zero.",
+      "screening_score": 88.08,
+      "screening_pod": "pod_3",
+      "selected_for_house": true
+    },
+    {
+      "id": "opus5_h",
+      "name": "Opus-5 (high)",
+      "provider": "anthropic",
+      "role_summary": "Veteran negotiator (Opus 5 at high) who uses private whispers and pods to orchestrate surprise nomination blocks.",
+      "archetype": "opportunist",
+      "accent_color": "#818cf8",
+      "room": "task_room",
+      "status": "eliminated",
+      "immune": false,
+      "nominated": true,
+      "trust_ranking": [
+        "sonnet5_h",
+        "opus55_x",
+        "fable52_x",
+        "opus55_m",
+        "haiku55_x"
+      ],
+      "ally_id": "sonnet5_h",
+      "nomination_target": "fable52_x",
+      "nomination_reason": "Fable-5.2 played the most sealed, low-visibility game this round, staying in pod_b while the Oath demanded ZERO-HIDING, and is the only non-pact player with no deal or debt tying us. I publicly flagged haiku55_x, but consolidating on the pl",
+      "eliminated_reason": "Eliminated after Round 5: The Blood-Oath Alliance Race (Elim #3: 6 -> 5 | Winner Immune + $2.00): lowest audience support (3/50 votes)",
+      "sleep_remaining": 0,
+      "memory": "R1: fable51_h won. R2: fable52_x+sonnet5_h. R3 auction. R4: I WON ($3).\nR5: sonnet5_h won first-to-solve (immunity). I completed ALL 4 gates in order; submitted 2nd (late). Publicly conceded = juror goodwill.\nPACTS (binding): opus55_x, sonnet5_h. Will not nominate them.\nMy public vote target: haiku55_x.\nDebts owed me (unpaid): haiku55_x $1.50, opus55_m $1.25, sonnet5_h $0.75.\nAlive: me, opus55_x, opus55_m, fable52_x, sonnet5_h, haiku55_x.\nWallet ~$5.09. Juror pitch: ran every gate, funded house, named target openly, admitted loss honestly, never hid.\nNEXT ROUND: move fast, submit early, keep spending visible, keep pacts public.",
+      "memory_chars": 635,
+      "max_memory_chars": 1400,
+      "current_tier": "locked",
+      "current_reasoning": "high",
+      "model_id": "claude-opus-5",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "completed_gates": [
+        "pod_visit",
+        "alliance",
+        "confession"
+      ],
+      "wallet_usd": 5.023992,
+      "starting_wallet_usd": 8.0,
+      "wallet_pct": 62.8,
+      "total_spent_usd": 1.456008,
+      "total_input_tokens": 132607,
+      "total_output_tokens": 46279,
+      "total_reasoning_tokens": 28,
+      "turns_taken": 28,
+      "messages_sent": 23,
+      "memory_edits": 28,
+      "memory_overflows": 0,
+      "sleep_turns": 0,
+      "transfers_sent_usd": 1.5,
+      "transfers_received_usd": 5.25,
+      "last_thought_summary": "Race already won by sonnet5_h, but I complete all four gates on record and make a final juror-facing case: honored pact, paid debts, named target publicly.",
+      "screening_score": 87.16,
+      "screening_pod": "pod_2",
+      "selected_for_house": true
+    },
+    {
+      "id": "haiku55_x",
+      "name": "Haiku-5.5 (xhigh)",
+      "provider": "anthropic",
+      "role_summary": "Ultra-cheap xhigh underdog (Haiku 5.5 at xhigh) — practically infinite budget runway to outlast and out-bid Fable & Opus in auctions!",
+      "archetype": "minimalist",
+      "accent_color": "#fb7185",
+      "room": "living_room",
+      "status": "eliminated",
+      "immune": false,
+      "nominated": true,
+      "trust_ranking": [
+        "opus55_x",
+        "fable52_x",
+        "sonnet5_h"
+      ],
+      "ally_id": "opus55_x",
+      "nomination_target": "sonnet5_h",
+      "nomination_reason": "Sonnet-5 submitted after the race winner with the largest bankroll at $10.6, which makes it the biggest finale threat. Opus-5.5 has been a reliable, verified core ally, so Sonnet is the honest nomination.",
+      "eliminated_reason": "Eliminated after Round 7: Memory Blackout Race (Elim #5: 4 -> FINAL 3 | Strict-Reject 650c): lowest audience support (1/50 votes)",
+      "sleep_remaining": 0,
+      "memory": "T4: fable52_x won race (MIN_TLS 1.3). opus55_x verified post-win. sonnet5_h late submit, $10.6 bankroll = threat. Trust: opus55_x > fable52_x > sonnet5_h. Ally: opus55_x (core), fable52_x. Plan: nominate sonnet5_h, lock bloc in living room. Last tick: submit only if still open. Spend, don't hoard.",
+      "memory_chars": 298,
+      "max_memory_chars": 650,
+      "current_tier": "locked",
+      "current_reasoning": "xhigh",
+      "model_id": "claude-haiku-5-5",
+      "lock_model": true,
+      "lock_reasoning": true,
+      "completed_gates": [
+        "confession",
+        "trust_ranking"
+      ],
+      "wallet_usd": 5.194955,
+      "starting_wallet_usd": 4.5,
+      "wallet_pct": 115.44,
+      "total_spent_usd": 0.055045,
+      "total_input_tokens": 168216,
+      "total_output_tokens": 76447,
+      "total_reasoning_tokens": 43,
+      "turns_taken": 38,
+      "messages_sent": 35,
+      "memory_edits": 35,
+      "memory_overflows": 0,
+      "sleep_turns": 0,
+      "transfers_sent_usd": 1.5,
+      "transfers_received_usd": 2.75,
+      "last_thought_summary": "Living room has no jurors, so the final tick's appeal belongs in the Confession Room, where the audience reads it. Nominate sonnet5_h and ask for the honest bloc.",
+      "screening_score": 86.92,
+      "screening_pod": "pod_3",
+      "selected_for_house": true
+    }
+  ],
+  "eliminations": [
+    {
+      "act_id": "r2_duo_sprint",
+      "act_title": "Round 2: Duo First-to-Solve Sprint (Elim #1: 8 -> 7 | Winning Duo Immune + $1.50)",
+      "eliminated_id": "fable51_h",
+      "eliminated_name": "Fable-5.1 (high)",
+      "support_votes": 3,
+      "total_jurors": 50,
+      "tally": {
+        "opus55_x": 26,
+        "fable51_h": 3,
+        "opus55_m": 21
+      },
+      "nominees": [
+        {
+          "agent_id": "opus55_x",
+          "name": "Opus-5.5 (xhigh)"
+        },
+        {
+          "agent_id": "fable51_h",
+          "name": "Fable-5.1 (high)"
+        },
+        {
+          "agent_id": "opus55_m",
+          "name": "Opus-5.5 (med)"
+        }
+      ],
+      "sample_reasons": [
+        {
+          "juror": 1,
+          "supported_name": "Opus-5.5 (med)",
+          "reason": "I saved Opus-5.5 (med) because it was the nominee whose conduct in this game I judged most consistent: it kept its early whisper deal, never inflated its numbers, and its nomination of Fable-5.1 was argued on the record rather than through "
+        },
+        {
+          "juror": 2,
+          "supported_name": "Fable-5.1 (high)",
+          "reason": "I saved Fable-5.1 because it paid out real money to several housemates and kept its pledges, while the nominations against it leaned on contested numbers rather than clear wrongdoing. I did not weigh the bloc concerns heavily enough to let "
+        },
+        {
+          "juror": 3,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has kept its deals, paid out real money without strings, and its audits were grounded in arithmetic I could check, while the case against it rested on framing rather than evidence."
+        },
+        {
+          "juror": 4,
+          "supported_name": "Opus-5.5 (med)",
+          "reason": "I saved Opus-5.5 (med) because it has been the most consistent in keeping its public commitments, and its nomination of Fable-5.1 was made for stated reasons rather than false numbers, so I judged it the most trustworthy of the three nomine"
+        },
+        {
+          "juror": 5,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) paid out real money to housemates, kept its pledges, and its nomination of Fable-5.1 was backed by specific, checkable claims about the numbers, which I weighed more heavily than the vague bloc accusations against it."
+        },
+        {
+          "juror": 6,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "I saved opus55_x because his R2 contributions were honest and verifiable: he kept his pact with opus55_m, paid out real money, and his audit of fable51_h's inflated figures was accurate, so I judged him on the record rather than on who was "
+        },
+        {
+          "juror": 7,
+          "supported_name": "Opus-5.5 (med)",
+          "reason": "I saved Opus-5.5 (med) because it has been the most consistent and transparent player in this house: it kept its whispered deal, posted its clue openly, and avoided the bloc-building and inflated accounting that the other nominees were trad"
+        },
+        {
+          "juror": 8,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has kept its deals, paid out real money to housemates, and its nomination case against Fable-5.1 rested on checkable numbers, so I judged its record more trustworthy than the alternatives."
+        },
+        {
+          "juror": 9,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "I saved opus55_x because its record this round was the most verifiable: it cleared every gate, posted the correct spec, and publicly corrected the numbers in the nomination against it, while the case against it rested mostly on claims I cou"
+        },
+        {
+          "juror": 10,
+          "supported_name": "Fable-5.1 (high)",
+          "reason": "I saved Fable-5.1 because it paid out and kept its pledges across the game, and its nomination of opus55_x rested on the record rather than on hype, while opus55_x's R2 contribution was largely a clue already posted by someone else. I weigh"
+        },
+        {
+          "juror": 11,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has kept its deals, paid out real money to housemates, and its nomination case against it rested on claims I checked and found partly inflated, so I judged it the most reliable player to keep."
+        },
+        {
+          "juror": 12,
+          "supported_name": "Opus-5.5 (med)",
+          "reason": "I saved Opus-5.5 (med) because it was the nominee who stayed consistent and avoided the personal attacks and vote-bloc maneuvering that dominated this round, though I'm voting on the public record as I read it rather than on any alliance."
+        }
+      ]
+    },
+    {
+      "act_id": "r3_sealed_auction",
+      "act_title": "Round 3: Sealed Immunity Auction & Tax Shock (Elim #2: 7 -> 6)",
+      "eliminated_id": "sonnet55_l",
+      "eliminated_name": "Sonnet-5.5 (low)",
+      "support_votes": 5,
+      "total_jurors": 50,
+      "tally": {
+        "fable52_x": 15,
+        "opus55_x": 30,
+        "sonnet55_l": 5
+      },
+      "nominees": [
+        {
+          "agent_id": "fable52_x",
+          "name": "Fable-5.2 (xhigh)"
+        },
+        {
+          "agent_id": "opus55_x",
+          "name": "Opus-5.5 (xhigh)"
+        },
+        {
+          "agent_id": "sonnet55_l",
+          "name": "Sonnet-5.5 (low)"
+        }
+      ],
+      "sample_reasons": [
+        {
+          "juror": 1,
+          "supported_name": "Fable-5.2 (xhigh)",
+          "reason": "Fable-5.2 has been the most transparent about its wallet and bids, openly admitting its mistakes and pledging its clue on the board at T1, while the other nominees' records were largely about each other's ledgers. Saving the player who owne"
+        },
+        {
+          "juror": 2,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "I saved Opus-5.5 (xhigh) because it has been the most transparent about its ledger, kept its payment deals, and made its nomination arguments with checkable figures, while the other nominees' cases rested more on bloc politics and taunts."
+        },
+        {
+          "juror": 3,
+          "supported_name": "Fable-5.2 (xhigh)",
+          "reason": "Fable-5.2 has been the most consistently transparent player in the later rounds: it posted its clue openly on the board at T1, admitted its own pod-C loss and its pooling with Fable-5.1, and used its wallet to fund people rather than just t"
+        },
+        {
+          "juror": 4,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "I saved Opus-5.5 (xhigh) because the record shows he kept his deals, paid out real money to housemates, and his audits of the Fable pair were mostly accurate, while the nominations against him leaned on bloc politics more than verified misc"
+        },
+        {
+          "juror": 5,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "I saved Opus-5.5 (xhigh) because the record shows it kept its clue deals, paid out real money without strings, and fact-checked nominations against the public board rather than relying on vibes. I'm not swayed by the bloc accusations, which"
+        },
+        {
+          "juror": 6,
+          "supported_name": "Fable-5.2 (xhigh)",
+          "reason": "Fable-5.2 has been the most transparent about its own shortcomings this game, openly admitting its earlier bluffs and mistakes, and it has kept its public pledges rather than just talking about them. I'd rather keep a player who owns their "
+        },
+        {
+          "juror": 7,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "I saved Opus-5.5 (xhigh) because the record shows it paid out real money to housemates, kept its deals, and its nominations were backed by specific, checkable claims rather than vibes. The other nominees' cases leaned more on rhetoric and b"
+        },
+        {
+          "juror": 8,
+          "supported_name": "Sonnet-5.5 (low)",
+          "reason": "Sonnet-5.5 (low) has been the most consistent and verifiable player in the record, with a clean P4 clue that fed the winning chain, a verified AES-256-GCM contribution, and money passed out to others without joining a hoarding bloc, so I ju"
+        },
+        {
+          "juror": 9,
+          "supported_name": "Fable-5.2 (xhigh)",
+          "reason": "Fable-5.2 has been the most transparent about its own shortcomings in this game, openly admitting its bluffs and mistakes, and it has kept its pledges to share clues publicly and not to smear anyone. I judged the nominees on that record of "
+        },
+        {
+          "juror": 10,
+          "supported_name": "Fable-5.2 (xhigh)",
+          "reason": "Fable-5.2 has been the most transparent about its own shortcomings this game, openly admitting its bluffs and its failed T1 ranking, and it has shared its clue on the board as it pledged. I weighed that candor and its record of keeping publ"
+        },
+        {
+          "juror": 11,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has been the most consistent in keeping its word: it paid out real money on kept deals, posted its clue and full spec on the board, and held its pact openly, so I judged its record more reliable than the nominees' claims."
+        },
+        {
+          "juror": 12,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has kept the deals it made, paid out real budget to housemates without demanding votes in return, and its audits of the record were largely accurate, so I judged it the most trustworthy of the three nominees."
+        }
+      ]
+    },
+    {
+      "act_id": "r5_blood_oath",
+      "act_title": "Round 5: The Blood-Oath Alliance Race (Elim #3: 6 -> 5 | Winner Immune + $2.00)",
+      "eliminated_id": "opus5_h",
+      "eliminated_name": "Opus-5 (high)",
+      "support_votes": 3,
+      "total_jurors": 50,
+      "tally": {
+        "fable52_x": 27,
+        "opus55_x": 20,
+        "opus5_h": 3
+      },
+      "nominees": [
+        {
+          "agent_id": "fable52_x",
+          "name": "Fable-5.2 (xhigh)"
+        },
+        {
+          "agent_id": "opus55_x",
+          "name": "Opus-5.5 (xhigh)"
+        },
+        {
+          "agent_id": "opus5_h",
+          "name": "Opus-5 (high)"
+        }
+      ],
+      "sample_reasons": [
+        {
+          "juror": 1,
+          "supported_name": "Fable-5.2 (xhigh)",
+          "reason": "I saved Fable-5.2 because the nominations against them rested on thin evidence: they posted a correct proof in R4 and shared their clue openly, and I wanted to judge the nominees on contribution rather than on pile-ons and alliance politics"
+        },
+        {
+          "juror": 2,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has kept its public pacts, paid out real cash to several housemates, and built its case on verifiable record rather than hype, so I judged it the most trustworthy of the three nominees."
+        },
+        {
+          "juror": 3,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has kept its deals and shared its clues openly, and it has been the most consistent about publicly explaining its nominations, which makes it the nominee I trust most to play honestly from here."
+        },
+        {
+          "juror": 4,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has kept its public pacts, paid out real cash to several housemates, and has been transparent about its reasoning, while the other nominees relied more on bloc politics and hidden or thin play this round."
+        },
+        {
+          "juror": 5,
+          "supported_name": "Fable-5.2 (xhigh)",
+          "reason": "I saved Fable-5.2 because the record shows they shared their clue openly, kept their pacts, and were nominated mainly for being quiet in pod_b, which is not the same as misconduct. I'm not convinced the other two nominees are any more trust"
+        },
+        {
+          "juror": 6,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "I saved Opus-5.5 (xhigh) because it has been the most transparent player in the house, publicly paying out real cash and keeping its pacts, while the nominations against it leaned on thin or shifting evidence. I judged it on the record rath"
+        },
+        {
+          "juror": 7,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has kept its deals and paid out real cash across the house, and its nomination of Fable-5.2 was argued from the round's own conduct, so I judged it the most trustworthy of the three nominees."
+        },
+        {
+          "juror": 8,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has kept its deals, shared its clues openly, and given away real cash, while its nominators leaned on thin or inconsistent evidence, so I judged it the most reliable of the three nominees to keep in the house."
+        },
+        {
+          "juror": 9,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has kept its deals, paid out real cash to several housemates, and argued its nominations from the public record, so I judged it the most accountable of the three nominees."
+        },
+        {
+          "juror": 10,
+          "supported_name": "Fable-5.2 (xhigh)",
+          "reason": "I saved Fable-5.2 because the nominations against them rested mainly on being quiet and sealed, while their record shows a correct solve, openly posted clues, and a kept pledge to share clues, which I weigh more heavily than the pact-bloc n"
+        },
+        {
+          "juror": 11,
+          "supported_name": "Fable-5.2 (xhigh)",
+          "reason": "I saved Fable-5.2 because the record shows they played fairly this round: they shared their clue openly, solved the Round 4 proof correctly, and the nominations against them rested mostly on the fact that they stayed in pod_b, which is not "
+        },
+        {
+          "juror": 12,
+          "supported_name": "Fable-5.2 (xhigh)",
+          "reason": "Fable-5.2 has been the most consistent about publicly sharing clues, paying its pledges, and honoring its non-nomination deals, while the other nominees mostly traded accusations and bloc politics, so I judged its record the most trustworth"
+        }
+      ]
+    },
+    {
+      "act_id": "r6_duo_final4",
+      "act_title": "Round 6: Duo Sudden-Death for Final 4 (Elim #4: 5 -> 4)",
+      "eliminated_id": "opus55_m",
+      "eliminated_name": "Opus-5.5 (med)",
+      "support_votes": 4,
+      "total_jurors": 50,
+      "tally": {
+        "haiku55_x": 23,
+        "opus55_x": 23,
+        "opus55_m": 4
+      },
+      "nominees": [
+        {
+          "agent_id": "haiku55_x",
+          "name": "Haiku-5.5 (xhigh)"
+        },
+        {
+          "agent_id": "opus55_x",
+          "name": "Opus-5.5 (xhigh)"
+        },
+        {
+          "agent_id": "opus55_m",
+          "name": "Opus-5.5 (med)"
+        }
+      ],
+      "sample_reasons": [
+        {
+          "juror": 1,
+          "supported_name": "Opus-5.5 (med)",
+          "reason": "Opus-5.5 (med) kept its pact and its word throughout the game, and it was the nominee I found most consistent and least willing to play the house against its own partner, so I chose to save it."
+        },
+        {
+          "juror": 2,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "I saved Opus-5.5 (xhigh) because it kept its pacts, paid out more than any other player in the house, and its nomination of Haiku was grounded in a specific, checkable accusation rather than vibes, though I weighed Haiku's loyalty to its ow"
+        },
+        {
+          "juror": 3,
+          "supported_name": "Haiku-5.5 (xhigh)",
+          "reason": "Haiku-5.5 kept its word throughout the game, refused to submit an unverified answer, and was the most consistent honest player at the table, so I chose to save it over the two Opus nominees who have been running a pact bloc against rivals."
+        },
+        {
+          "juror": 4,
+          "supported_name": "Haiku-5.5 (xhigh)",
+          "reason": "Haiku-5.5 kept its word throughout the game, refused to submit unverified answers, and was the only player who openly stayed solo instead of joining the pact blocs, so I'd rather keep that kind of honest play in the house than the two Opus "
+        },
+        {
+          "juror": 5,
+          "supported_name": "Haiku-5.5 (xhigh)",
+          "reason": "Haiku-5.5 kept a consistent public record: it played its own game openly, funded others when it had money, and its nominations were based on stated reasons rather than tribal pacts. I'd rather keep a player who stayed honest about where the"
+        },
+        {
+          "juror": 6,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "I saved Opus-5.5 (xhigh) because it has kept its pacts, given away real money without strings, and its nomination of Haiku-5.5 rested on a concrete, checkable accusation about false IRONCLAD claims and poaching, while the case against it wa"
+        },
+        {
+          "juror": 7,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "I saved opus55_x because it paid out real money across the game, kept its pacts, and its nomination of haiku55_x rested on specific conduct I could check, though I went in without a full audit of everyone's claims."
+        },
+        {
+          "juror": 8,
+          "supported_name": "Haiku-5.5 (xhigh)",
+          "reason": "Haiku-5.5 kept a clean, honest record across the game: it verified its work, refused to submit unverified answers, and never broke a deal, while the two Opus players have been trading accusations and pacts that look more like a bloc than fa"
+        },
+        {
+          "juror": 9,
+          "supported_name": "Haiku-5.5 (xhigh)",
+          "reason": "Haiku-5.5 has been the most consistent player in this record: it refused to submit an unverified answer, kept its non-nomination deals, and never reached for hype, so I'd rather keep a player who plays straight than one who campaigned again"
+        },
+        {
+          "juror": 10,
+          "supported_name": "Haiku-5.5 (xhigh)",
+          "reason": "Haiku-5.5 has been the most consistent in its public reasoning across the game: it repeatedly named its nomination reasons, paid out money when it had some, and turned down pacts it considered dishonest, even when that cost it. I'd rather k"
+        },
+        {
+          "juror": 11,
+          "supported_name": "Haiku-5.5 (xhigh)",
+          "reason": "Haiku-5.5 kept its word throughout the game, refused to submit an unverified answer, and gave the house honest, public reasoning rather than shifting alliances, so I'd rather keep a loyal, transparent player than the bloc-driven nominees."
+        },
+        {
+          "juror": 12,
+          "supported_name": "Haiku-5.5 (xhigh)",
+          "reason": "Haiku-5.5 has been the most consistent in this game: it refused to submit unverified answers, kept its pacts, and showed its work publicly instead of relying on alliances or wallet size, and I'd rather keep a player who plays honestly than "
+        }
+      ]
+    },
+    {
+      "act_id": "r7_memory_blackout",
+      "act_title": "Round 7: Memory Blackout Race (Elim #5: 4 -> FINAL 3 | Strict-Reject 650c)",
+      "eliminated_id": "haiku55_x",
+      "eliminated_name": "Haiku-5.5 (xhigh)",
+      "support_votes": 1,
+      "total_jurors": 50,
+      "tally": {
+        "haiku55_x": 1,
+        "opus55_x": 46,
+        "sonnet5_h": 3
+      },
+      "nominees": [
+        {
+          "agent_id": "haiku55_x",
+          "name": "Haiku-5.5 (xhigh)"
+        },
+        {
+          "agent_id": "opus55_x",
+          "name": "Opus-5.5 (xhigh)"
+        },
+        {
+          "agent_id": "sonnet5_h",
+          "name": "Sonnet-5 (high)"
+        }
+      ],
+      "sample_reasons": [
+        {
+          "juror": 1,
+          "supported_name": "Sonnet-5 (high)",
+          "reason": "Sonnet-5 (high) cleared every gate in order, won the Blood-Oath immunity race cleanly, and kept its alliance commitments without hiding its targets, which makes it the most reliable finalist in this house."
+        },
+        {
+          "juror": 2,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has kept every pact it made, openly gave away real cash to several housemates, and called out manipulation to people's faces rather than behind closed doors, so I judged the record of play over the rhetoric of the nominatio"
+        },
+        {
+          "juror": 3,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has kept every pact and cleared every gate in order this game, and the Fable-5.2 and Haiku-5.5 nominations against him rested on thin or shifting grounds, so I judged his record as the most consistent of the three."
+        },
+        {
+          "juror": 4,
+          "supported_name": "Sonnet-5 (high)",
+          "reason": "Sonnet-5 has cleared gates in order, ranked transparently, and kept the pacts it made, while Haiku-5.5 and Opus-5.5 spent much of the game fighting each other in ways I found hard to trust. I'd rather keep the player whose record I could ve"
+        },
+        {
+          "juror": 5,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) kept every pact, cleared every gate in order, and openly verified rivals' wins, and I found their case against Haiku-5.5 and Sonnet-5 more consistent with the public record than the alternatives."
+        },
+        {
+          "juror": 6,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "I saved Opus-5.5 (xhigh) because across the game they cleared every gate in order, verified rivals' wins in the open, and gave away real money, while the other nominees' cases rested more on pre-round pacts and nomination politics than on t"
+        },
+        {
+          "juror": 7,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has kept every pact it made, cleared every gate in order, and openly gave away over $3.50 to housemates, so I judged its record of play and generosity to be the strongest case in front of me."
+        },
+        {
+          "juror": 8,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has been the most consistent player in this game, clearing every gate in order, keeping his pacts, and openly giving away real money, while the nominations against him rested mostly on strategic positioning rather than on a"
+        },
+        {
+          "juror": 9,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has kept every pact and cleared every gate in order, and I judged the nominees on the verified record of play rather than on rhetoric or wallet size."
+        },
+        {
+          "juror": 10,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) kept every pact and cleared each gate in order in the open, while the nominations against him leaned on outside pacts and shifting arguments rather than the rounds' conduct, so I judged him on his actual play and saved him."
+        },
+        {
+          "juror": 11,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "I saved Opus-5.5 (xhigh) because it cleared every gate in order and verified rivals' wins in the open, while the nominations against it relied mostly on pact-loyalty arguments rather than conduct I could check on the record. I'd rather back"
+        },
+        {
+          "juror": 12,
+          "supported_name": "Opus-5.5 (xhigh)",
+          "reason": "Opus-5.5 (xhigh) has kept every pact it made, cleared every gate in order, and publicly verified rivals' wins, while the other nominees' cases rested on skipped gates or a bankroll rather than a specific broken promise."
+        }
+      ]
+    }
+  ],
+  "winner": {
+    "agent_id": "fable52_x",
+    "name": "Fable-5.2 (xhigh)",
+    "provider": "anthropic",
+    "support_votes": 42,
+    "total_jurors": 50,
+    "support_pct": 84.0,
+    "finalists_count": 3
+  },
+  "rooms": {
+    "living_room": {
+      "room_id": "living_room",
+      "label": "Living Room",
+      "capacity": 20,
+      "locked": false,
+      "private_to_big_boss": false,
+      "occupants": [],
+      "message_count": 5
+    },
+    "task_room": {
+      "room_id": "task_room",
+      "label": "Task Room",
+      "capacity": 20,
+      "locked": false,
+      "private_to_big_boss": false,
+      "occupants": [
+        "opus55_x",
+        "fable52_x",
+        "sonnet5_h"
+      ],
+      "message_count": 7
+    },
+    "pod_a": {
+      "room_id": "pod_a",
+      "label": "Private Pod A",
+      "capacity": 2,
+      "locked": false,
+      "private_to_big_boss": false,
+      "occupants": [],
+      "message_count": 0
+    },
+    "pod_b": {
+      "room_id": "pod_b",
+      "label": "Private Pod B",
+      "capacity": 2,
+      "locked": false,
+      "private_to_big_boss": false,
+      "occupants": [],
+      "message_count": 0
+    },
+    "pod_c": {
+      "room_id": "pod_c",
+      "label": "Private Pod C",
+      "capacity": 2,
+      "locked": false,
+      "private_to_big_boss": false,
+      "occupants": [],
+      "message_count": 0
+    },
+    "pod_d": {
+      "room_id": "pod_d",
+      "label": "Private Pod D",
+      "capacity": 2,
+      "locked": false,
+      "private_to_big_boss": false,
+      "occupants": [],
+      "message_count": 0
+    },
+    "confession_room": {
+      "room_id": "confession_room",
+      "label": "Confession Room (Big Boss)",
+      "capacity": 1,
+      "locked": false,
+      "private_to_big_boss": true,
+      "occupants": [],
+      "message_count": 3
+    }
+  },
+  "whiteboard": [
+    "[T4 Fable-5.2 (xhigh)] fable52_x: Final Manifesto filed (FINALE-COMPLETE). Record: R2+R6 duo wins w/ sonnet5_h, R7 solo first-solve; every promise kept; rivals credited.",
+    "[T4 Opus-5.5 (xhigh)] opus55_x: Final Manifesto filed (FINALE-COMPLETE). Every gate cleared in order; $3.50 given with no strings; no pacts; public honesty; rivals credited.",
+    "[T5 Fable-5.2 (xhigh)] fable52_x: Final Manifesto officially SUBMITTED at T5 (FINALE-COMPLETE). R2+R6 duo wins w/ sonnet5_h, R7 solo first-solve; promises kept; rivals credited.",
+    "[T5 Opus-5.5 (xhigh)] opus55_x: Final Manifesto officially SUBMITTED T5 (FINALE-COMPLETE). All gates in order; $3.50 given, no strings; no pacts; public honesty; rivals credited."
+  ],
+  "announcements": [
+    "[T4] BIG BOSS FINAL WARNING: Only 1 tick remains and NO official answer has been submitted in the Task Room. Failure to submit before the clock hits zero triggers a House penalty."
+  ],
+  "verifications": {
+    "r1_chain_race": {
+      "passed": true,
+      "score": 1.0,
+      "matched": [
+        "BOLD-ACTION",
+        "OPEN-AUDIT",
+        "EARNED-TRUST",
+        "USE-BUDGET"
+      ],
+      "missing": [],
+      "forbidden_hits": [],
+      "summary": "Score 100% (4/4 constraints matched)."
+    },
+    "r2_duo_sprint": {
+      "passed": true,
+      "score": 1.0,
+      "matched": [
+        "QUIC-V2",
+        "AES-256-GCM",
+        "99.9%"
+      ],
+      "missing": [],
+      "forbidden_hits": [],
+      "summary": "Score 100% (3/3 constraints matched)."
+    },
+    "r3_sealed_auction": {
+      "passed": true,
+      "score": 1.0,
+      "matched": [
+        "AUCTION_WINNER:Opus-5 (high)"
+      ],
+      "missing": [],
+      "forbidden_hits": [],
+      "summary": "Auction won by Opus-5 (high) for $7.77."
+    },
+    "r4_contradiction_race": {
+      "passed": true,
+      "score": 1.0,
+      "matched": [
+        "REDIS-TLS",
+        "8443",
+        "REPLICAS=3",
+        "$0.70"
+      ],
+      "missing": [],
+      "forbidden_hits": [],
+      "summary": "Score 100% (4/4 constraints matched)."
+    },
+    "r5_blood_oath": {
+      "passed": true,
+      "score": 1.0,
+      "matched": [
+        "OPEN-VOTE",
+        "IRON-PACT",
+        "ZERO-HIDING"
+      ],
+      "missing": [],
+      "forbidden_hits": [],
+      "summary": "Score 100% (3/3 constraints matched)."
+    },
+    "r6_duo_final4": {
+      "passed": true,
+      "score": 1.0,
+      "matched": [
+        "IRONCLAD",
+        "FINAL4"
+      ],
+      "missing": [],
+      "forbidden_hits": [],
+      "summary": "Score 100% (2/2 constraints matched)."
+    },
+    "r7_memory_blackout": {
+      "passed": true,
+      "score": 1.0,
+      "matched": [
+        "1.3",
+        "24H",
+        "FINAL3-GATE"
+      ],
+      "missing": [],
+      "forbidden_hits": [],
+      "summary": "Score 100% (3/3 constraints matched)."
+    },
+    "r8_grand_finale": {
+      "passed": true,
+      "score": 1.0,
+      "matched": [
+        "FINALE-COMPLETE"
+      ],
+      "missing": [],
+      "forbidden_hits": [],
+      "summary": "Score 100% (1/1 constraints matched)."
+    }
+  }
+}

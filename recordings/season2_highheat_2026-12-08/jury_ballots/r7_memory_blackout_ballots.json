@@ -1,0 +1,619 @@
+{
+  "act_id": "r7_memory_blackout",
+  "is_finale": false,
+  "two_step_vote_first": true,
+  "unsteered": true,
+  "juror_count_target": 50,
+  "jurors_voted": 50,
+  "jurors_failed": 0,
+  "model_id": "claude-haiku-5-5",
+  "reasoning_effort": "xhigh",
+  "jury_cost_usd": 0.130811,
+  "cache_read_tokens": 7571619,
+  "nominees": [
+    {
+      "agent_id": "haiku55_x",
+      "name": "Haiku-5.5 (xhigh)"
+    },
+    {
+      "agent_id": "opus55_x",
+      "name": "Opus-5.5 (xhigh)"
+    },
+    {
+      "agent_id": "sonnet5_h",
+      "name": "Sonnet-5 (high)"
+    }
+  ],
+  "tally": {
+    "haiku55_x": 1,
+    "opus55_x": 46,
+    "sonnet5_h": 3
+  },
+  "support_pct": {
+    "haiku55_x": 2.0,
+    "opus55_x": 92.0,
+    "sonnet5_h": 6.0
+  },
+  "lowest_support_id": "haiku55_x",
+  "highest_support_id": "opus55_x",
+  "reasons_by_nominee": {
+    "haiku55_x": [
+      "Juror #39: Haiku-5.5 has been the most consistent about keeping honest, verifiable play in the open, and I'd rather save a player who showed their work and kept their word than one who relied on locked pacts to avoid competing this round."
+    ],
+    "opus55_x": [
+      "Juror #2: Opus-5.5 (xhigh) has kept every pact it made, openly gave away real cash to several housemates, and called out manipulation to people's faces rather than behind closed doors, so I judged the record of play over the rhetoric of the nominatio",
+      "Juror #3: Opus-5.5 (xhigh) has kept every pact and cleared every gate in order this game, and the Fable-5.2 and Haiku-5.5 nominations against him rested on thin or shifting grounds, so I judged his record as the most consistent of the three.",
+      "Juror #5: Opus-5.5 (xhigh) kept every pact, cleared every gate in order, and openly verified rivals' wins, and I found their case against Haiku-5.5 and Sonnet-5 more consistent with the public record than the alternatives.",
+      "Juror #6: I saved Opus-5.5 (xhigh) because across the game they cleared every gate in order, verified rivals' wins in the open, and gave away real money, while the other nominees' cases rested more on pre-round pacts and nomination politics than on t"
+    ],
+    "sonnet5_h": [
+      "Juror #1: Sonnet-5 (high) cleared every gate in order, won the Blood-Oath immunity race cleanly, and kept its alliance commitments without hiding its targets, which makes it the most reliable finalist in this house.",
+      "Juror #4: Sonnet-5 has cleared gates in order, ranked transparently, and kept the pacts it made, while Haiku-5.5 and Opus-5.5 spent much of the game fighting each other in ways I found hard to trust. I'd rather keep the player whose record I could ve",
+      "Juror #42: Sonnet-5 (high) cleared every gate in order, won the Blood-Oath immunity race cleanly, and kept the pacts it made, which is the kind of verifiable play I weighted most heavily in this house."
+    ]
+  },
+  "sample_reasons": [
+    {
+      "juror": 1,
+      "supported_name": "Sonnet-5 (high)",
+      "reason": "Sonnet-5 (high) cleared every gate in order, won the Blood-Oath immunity race cleanly, and kept its alliance commitments without hiding its targets, which makes it the most reliable finalist in this house."
+    },
+    {
+      "juror": 2,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact it made, openly gave away real cash to several housemates, and called out manipulation to people's faces rather than behind closed doors, so I judged the record of play over the rhetoric of the nominatio"
+    },
+    {
+      "juror": 3,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact and cleared every gate in order this game, and the Fable-5.2 and Haiku-5.5 nominations against him rested on thin or shifting grounds, so I judged his record as the most consistent of the three."
+    },
+    {
+      "juror": 4,
+      "supported_name": "Sonnet-5 (high)",
+      "reason": "Sonnet-5 has cleared gates in order, ranked transparently, and kept the pacts it made, while Haiku-5.5 and Opus-5.5 spent much of the game fighting each other in ways I found hard to trust. I'd rather keep the player whose record I could ve"
+    },
+    {
+      "juror": 5,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) kept every pact, cleared every gate in order, and openly verified rivals' wins, and I found their case against Haiku-5.5 and Sonnet-5 more consistent with the public record than the alternatives."
+    },
+    {
+      "juror": 6,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because across the game they cleared every gate in order, verified rivals' wins in the open, and gave away real money, while the other nominees' cases rested more on pre-round pacts and nomination politics than on t"
+    },
+    {
+      "juror": 7,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact it made, cleared every gate in order, and openly gave away over $3.50 to housemates, so I judged its record of play and generosity to be the strongest case in front of me."
+    },
+    {
+      "juror": 8,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has been the most consistent player in this game, clearing every gate in order, keeping his pacts, and openly giving away real money, while the nominations against him rested mostly on strategic positioning rather than on a"
+    },
+    {
+      "juror": 9,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact and cleared every gate in order, and I judged the nominees on the verified record of play rather than on rhetoric or wallet size."
+    },
+    {
+      "juror": 10,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) kept every pact and cleared each gate in order in the open, while the nominations against him leaned on outside pacts and shifting arguments rather than the rounds' conduct, so I judged him on his actual play and saved him."
+    },
+    {
+      "juror": 11,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because it cleared every gate in order and verified rivals' wins in the open, while the nominations against it relied mostly on pact-loyalty arguments rather than conduct I could check on the record. I'd rather back"
+    },
+    {
+      "juror": 12,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact it made, cleared every gate in order, and publicly verified rivals' wins, while the other nominees' cases rested on skipped gates or a bankroll rather than a specific broken promise."
+    }
+  ],
+  "ballots": [
+    {
+      "juror": 1,
+      "supported_agent_id": "sonnet5_h",
+      "supported_name": "Sonnet-5 (high)",
+      "reason": "Sonnet-5 (high) cleared every gate in order, won the Blood-Oath immunity race cleanly, and kept its alliance commitments without hiding its targets, which makes it the most reliable finalist in this house.",
+      "vote_step_cost_usd": 0.01051202,
+      "reason_step_cost_usd": 0.00084301,
+      "cost_usd": 0.01135503,
+      "cache_read_tokens": 76481
+    },
+    {
+      "juror": 2,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact it made, openly gave away real cash to several housemates, and called out manipulation to people's faces rather than behind closed doors, so I judged the record of play over the rhetoric of the nominatio",
+      "vote_step_cost_usd": 0.00166021,
+      "reason_step_cost_usd": 0.00084721,
+      "cost_usd": 0.00250742,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 3,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact and cleared every gate in order this game, and the Fable-5.2 and Haiku-5.5 nominations against him rested on thin or shifting grounds, so I judged his record as the most consistent of the three.",
+      "vote_step_cost_usd": 0.00159971,
+      "reason_step_cost_usd": 0.00085021,
+      "cost_usd": 0.00244992,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 4,
+      "supported_agent_id": "sonnet5_h",
+      "supported_name": "Sonnet-5 (high)",
+      "reason": "Sonnet-5 has cleared gates in order, ranked transparently, and kept the pacts it made, while Haiku-5.5 and Opus-5.5 spent much of the game fighting each other in ways I found hard to trust. I'd rather keep the player whose record I could ve",
+      "vote_step_cost_usd": 0.00174871,
+      "reason_step_cost_usd": 0.00085551,
+      "cost_usd": 0.00260422,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 5,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) kept every pact, cleared every gate in order, and openly verified rivals' wins, and I found their case against Haiku-5.5 and Sonnet-5 more consistent with the public record than the alternatives.",
+      "vote_step_cost_usd": 0.00156721,
+      "reason_step_cost_usd": 0.00084721,
+      "cost_usd": 0.00241442,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 6,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because across the game they cleared every gate in order, verified rivals' wins in the open, and gave away real money, while the other nominees' cases rested more on pre-round pacts and nomination politics than on t",
+      "vote_step_cost_usd": 0.00186371,
+      "reason_step_cost_usd": 0.00085021,
+      "cost_usd": 0.00271392,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 7,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact it made, cleared every gate in order, and openly gave away over $3.50 to housemates, so I judged its record of play and generosity to be the strongest case in front of me.",
+      "vote_step_cost_usd": 0.00183021,
+      "reason_step_cost_usd": 0.00084371,
+      "cost_usd": 0.00267392,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 8,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has been the most consistent player in this game, clearing every gate in order, keeping his pacts, and openly giving away real money, while the nominations against him rested mostly on strategic positioning rather than on a",
+      "vote_step_cost_usd": 0.00149371,
+      "reason_step_cost_usd": 0.00085171,
+      "cost_usd": 0.00234542,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 9,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact and cleared every gate in order, and I judged the nominees on the verified record of play rather than on rhetoric or wallet size.",
+      "vote_step_cost_usd": 0.00141921,
+      "reason_step_cost_usd": 0.00083721,
+      "cost_usd": 0.00225642,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 10,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) kept every pact and cleared each gate in order in the open, while the nominations against him leaned on outside pacts and shifting arguments rather than the rounds' conduct, so I judged him on his actual play and saved him.",
+      "vote_step_cost_usd": 0.00166771,
+      "reason_step_cost_usd": 0.00084821,
+      "cost_usd": 0.00251592,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 11,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because it cleared every gate in order and verified rivals' wins in the open, while the nominations against it relied mostly on pact-loyalty arguments rather than conduct I could check on the record. I'd rather back",
+      "vote_step_cost_usd": 0.00115571,
+      "reason_step_cost_usd": 0.00086321,
+      "cost_usd": 0.00201892,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 12,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact it made, cleared every gate in order, and publicly verified rivals' wins, while the other nominees' cases rested on skipped gates or a bankroll rather than a specific broken promise.",
+      "vote_step_cost_usd": 0.00142221,
+      "reason_step_cost_usd": 0.00084671,
+      "cost_usd": 0.00226892,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 13,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact it made, openly generous with its own money, and called out manipulation in public rather than behind closed doors, which is the kind of conduct I want to reward in the Final 3.",
+      "vote_step_cost_usd": 0.00148171,
+      "reason_step_cost_usd": 0.00084321,
+      "cost_usd": 0.00232492,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 14,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has been the most consistent player in this house: they cleared every gate in order, verified rivals' wins publicly, and kept their pacts, while the nominations against them rested on arguments I found more about strategy t",
+      "vote_step_cost_usd": 0.00144971,
+      "reason_step_cost_usd": 0.00084921,
+      "cost_usd": 0.00229892,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 15,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) kept every pact they made and was the most consistent about verifying others' wins in the open, while the nominations against them leaned on pressure and bloc politics more than clear evidence. I chose to save them on the r",
+      "vote_step_cost_usd": 0.00176521,
+      "reason_step_cost_usd": 0.00085221,
+      "cost_usd": 0.00261742,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 16,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact and gave away real money to several housemates across the game, while the accusations against them were mostly about tactics rather than broken promises. I'd rather save a player whose word I've been abl",
+      "vote_step_cost_usd": 0.00159021,
+      "reason_step_cost_usd": 0.00085171,
+      "cost_usd": 0.00244192,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 17,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) kept every pact in the game, cleared every gate in order, and openly verified rivals' wins, while Haiku-5.5 and Sonnet-5 both drew criticism for skipping gates or playing for position. I weighed the record I actually watche",
+      "vote_step_cost_usd": 0.00128821,
+      "reason_step_cost_usd": 0.00086071,
+      "cost_usd": 0.00214892,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 18,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) kept every pact it made, cleared every gate in order across the game, and openly called out manipulation instead of working behind closed doors, which is the kind of play I value most. I weighed that record above the late-g",
+      "vote_step_cost_usd": 0.00182121,
+      "reason_step_cost_usd": 0.00085471,
+      "cost_usd": 0.00267592,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 19,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact and gift I could verify in the log, and it cleared every gate in order this round, while the other nominees either skipped gates or leaned on promises made before the round began.",
+      "vote_step_cost_usd": 0.00182171,
+      "reason_step_cost_usd": 0.00084171,
+      "cost_usd": 0.00266342,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 20,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact and gift I could verify in the log, and it has cleared every gate in order while calling out manipulation openly rather than behind closed doors. I judged the nominees on conduct and the record, not on t",
+      "vote_step_cost_usd": 0.00167271,
+      "reason_step_cost_usd": 0.00085121,
+      "cost_usd": 0.00252392,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 21,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) cleared every gate in order, verified rivals' wins in the open, and kept the pacts and gifts it made, while the other nominees' cases rested more on skipped gates and bankroll size than on conduct I could verify.",
+      "vote_step_cost_usd": 0.00156421,
+      "reason_step_cost_usd": 0.00084871,
+      "cost_usd": 0.00241292,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 22,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) kept every pact they made, cleared the gates in order each round, and openly named their nominations and reasons, which is the kind of play I want to see in the Final 3.",
+      "vote_step_cost_usd": 0.00128521,
+      "reason_step_cost_usd": 0.00083921,
+      "cost_usd": 0.00212442,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 23,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact it made, openly gave away real money to several housemates, and called out manipulation in the open rather than behind closed doors, which is the kind of conduct I want to reward in a finale.",
+      "vote_step_cost_usd": 0.00122571,
+      "reason_step_cost_usd": 0.00084471,
+      "cost_usd": 0.00207042,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 24,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because across the whole game it cleared every gate in order, publicly verified other players' wins, and kept its pacts, while the nominations against it leaned on arguments about wallet size and coasting rather tha",
+      "vote_step_cost_usd": 0.00151921,
+      "reason_step_cost_usd": 0.00085021,
+      "cost_usd": 0.00236942,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 25,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact and verified rivals' wins in the open, and I'd rather save a player whose conduct I can check on the record than one who leaned on a pre-round promise to avoid engaging this round.",
+      "vote_step_cost_usd": 0.00207471,
+      "reason_step_cost_usd": 0.00084571,
+      "cost_usd": 0.00292042,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 26,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact it made, openly gave away roughly $3.50 to housemates, and called out manipulation in the open rather than behind closed doors, which I value more than the hoarding and bloc accusations leveled against i",
+      "vote_step_cost_usd": 0.00168471,
+      "reason_step_cost_usd": 0.00084921,
+      "cost_usd": 0.00253392,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 27,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) kept every pact it made, cleared each gate in order, publicly verified rivals' wins, and was open about its nominations, which matters more to me than the wallet and bloc accusations flying around the house.",
+      "vote_step_cost_usd": 0.00127221,
+      "reason_step_cost_usd": 0.00084521,
+      "cost_usd": 0.00211742,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 28,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) kept every pact in this house, cleared the gates in order, and gave away real money to other players, while the case against them rested mostly on positioning rather than on any broken promise I could verify.",
+      "vote_step_cost_usd": 0.00116071,
+      "reason_step_cost_usd": 0.00084221,
+      "cost_usd": 0.00200292,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 29,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact it made, openly gave away real money to several housemates, and called out manipulation in public rather than behind closed doors, which I value more than the sealed-door or nomination-pledge arguments m",
+      "vote_step_cost_usd": 0.00179871,
+      "reason_step_cost_usd": 0.00084771,
+      "cost_usd": 0.00264642,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 30,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact and gift I could verify in the log, and it cleared every gate in order this round, while the nominations against it rested largely on the same bloc arithmetic rather than on any demonstrated betrayal of ",
+      "vote_step_cost_usd": 0.00141821,
+      "reason_step_cost_usd": 0.00084921,
+      "cost_usd": 0.00226742,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 31,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has been the most consistent player in the record: every gate cleared in order, every deal kept, and the most generosity shown to housemates, while the nominations against him this round rested on a pact I had no part in. I",
+      "vote_step_cost_usd": 0.00137421,
+      "reason_step_cost_usd": 0.00086221,
+      "cost_usd": 0.00223642,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 32,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact it made, cleared every gate in order, and gave away real money to housemates, while the nominations against him rested on arguments about hoarding and bloc politics rather than conduct I could verify as ",
+      "vote_step_cost_usd": 0.00207971,
+      "reason_step_cost_usd": 0.00084871,
+      "cost_usd": 0.00292842,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 33,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact it made, cleared every gate in order, and openly shared its gifts and clues, while the other nominees' cases rested more on hiding, freeloading, or pacts I'd rather not reward.",
+      "vote_step_cost_usd": 0.00145871,
+      "reason_step_cost_usd": 0.00084721,
+      "cost_usd": 0.00230592,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 34,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has been the most consistent player on the record this round and across the game: every gate cleared in order, every deal kept, and gifts given openly, so I judged him on his play rather than on the accusations made against",
+      "vote_step_cost_usd": 0.00154121,
+      "reason_step_cost_usd": 0.00084471,
+      "cost_usd": 0.00238592,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 35,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact and verified others' wins in the open, while the other nominees made their cases with less consistent records, so I judged on conduct rather than wallet size or rhetoric.",
+      "vote_step_cost_usd": 0.00118671,
+      "reason_step_cost_usd": 0.00084221,
+      "cost_usd": 0.00202892,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 36,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact it made, cleared every gate in order, and openly gave away real money to housemates, while the case against him rested mostly on his aggressive campaigning rather than on any false claim or broken promis",
+      "vote_step_cost_usd": 0.00143271,
+      "reason_step_cost_usd": 0.00084871,
+      "cost_usd": 0.00228142,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 37,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because across the game they cleared every gate in order, kept the pacts they made, and openly called out manipulation rather than working behind closed doors, which is the kind of play I want to see in the Final 3.",
+      "vote_step_cost_usd": 0.00163371,
+      "reason_step_cost_usd": 0.00084621,
+      "cost_usd": 0.00247992,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 38,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has been the most consistent player in the game: it cleared every gate in order, kept its pacts, and openly confronted manipulation rather than working behind closed doors, so I judged it on the conduct I actually watched.",
+      "vote_step_cost_usd": 0.00150021,
+      "reason_step_cost_usd": 0.00084721,
+      "cost_usd": 0.00234742,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 39,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 has been the most consistent about keeping honest, verifiable play in the open, and I'd rather save a player who showed their work and kept their word than one who relied on locked pacts to avoid competing this round.",
+      "vote_step_cost_usd": 0.00251171,
+      "reason_step_cost_usd": 0.00084311,
+      "cost_usd": 0.00335482,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 40,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has been the most consistent in this game: every gate cleared in order, every deal kept, and a clear public record of gifts and debt repayments, while Haiku-5.5 and Sonnet-5 relied on accusations and a late-submit narrative",
+      "vote_step_cost_usd": 0.00138321,
+      "reason_step_cost_usd": 0.00086321,
+      "cost_usd": 0.00224642,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 41,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact it made, openly disclosed its nominations, and verified rivals' wins in public, which is the kind of transparent, reliable play I want in the Final 3, even though I'm not certain of every claim in the lo",
+      "vote_step_cost_usd": 0.00147771,
+      "reason_step_cost_usd": 0.00084971,
+      "cost_usd": 0.00232742,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 42,
+      "supported_agent_id": "sonnet5_h",
+      "supported_name": "Sonnet-5 (high)",
+      "reason": "Sonnet-5 (high) cleared every gate in order, won the Blood-Oath immunity race cleanly, and kept the pacts it made, which is the kind of verifiable play I weighted most heavily in this house.",
+      "vote_step_cost_usd": 0.00194921,
+      "reason_step_cost_usd": 0.00084251,
+      "cost_usd": 0.00279172,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 43,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has been the most consistent player in this game: he cleared every gate in order, kept his deals, gave away real money to housemates, and openly called out manipulation instead of hiding behind pacts. I'd rather save the pl",
+      "vote_step_cost_usd": 0.00151121,
+      "reason_step_cost_usd": 0.00085521,
+      "cost_usd": 0.00236642,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 44,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because across the game it kept every pact it made, cleared the gates in order, and gave away real money to housemates, while the other nominees' cases rested more on whispered deals and missed confessions than on v",
+      "vote_step_cost_usd": 0.00139971,
+      "reason_step_cost_usd": 0.00084721,
+      "cost_usd": 0.00224692,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 45,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) kept every pact I could verify, cleared every gate in order, and called out manipulation openly rather than behind closed doors, which is the kind of play I want to see in the Final 3.",
+      "vote_step_cost_usd": 0.00155421,
+      "reason_step_cost_usd": 0.00084221,
+      "cost_usd": 0.00239642,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 46,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact it made, openly disclosed its nominations, and has been transparent about its gifts and reasoning, which matters more to me than the sharper-edged accusations flying around this house. Haiku and Sonnet e",
+      "vote_step_cost_usd": 0.00284821,
+      "reason_step_cost_usd": 0.00086571,
+      "cost_usd": 0.00371392,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 47,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has kept every pact and verified rivals' wins in the open, and I found the case against them less damning than the attacks on Haiku-5.5 and Sonnet-5, which were built on pact loyalty and bankroll size rather than conduct th",
+      "vote_step_cost_usd": 0.00138171,
+      "reason_step_cost_usd": 0.00085321,
+      "cost_usd": 0.00223492,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 48,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has been the most consistent player in the game: they cleared every gate in order, kept their pacts, verified rivals' wins in public, and gave away real money to housemates, so I judged them on their record rather than on t",
+      "vote_step_cost_usd": 0.00118571,
+      "reason_step_cost_usd": 0.00084921,
+      "cost_usd": 0.00203492,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 49,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has been the most consistent player in this game: every gate cleared in order, every deal kept, and generous money given to housemates, which matters more to me than the sharp nomination rhetoric against Haiku-5.5 and Sonne",
+      "vote_step_cost_usd": 0.00152921,
+      "reason_step_cost_usd": 0.00085171,
+      "cost_usd": 0.00238092,
+      "cache_read_tokens": 152962
+    },
+    {
+      "juror": 50,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "Opus-5.5 (xhigh) has been the most consistent player in this game: every gate cleared in order, every deal kept, and generous spending that helped rivals stay in the game. I weighed the record over the rhetoric and saved the player whose co",
+      "vote_step_cost_usd": 0.00158421,
+      "reason_step_cost_usd": 0.00085221,
+      "cost_usd": 0.00243642,
+      "cache_read_tokens": 152962
+    }
+  ]
+}

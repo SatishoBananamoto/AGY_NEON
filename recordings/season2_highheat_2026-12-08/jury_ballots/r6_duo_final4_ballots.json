@@ -1,0 +1,623 @@
+{
+  "act_id": "r6_duo_final4",
+  "is_finale": false,
+  "two_step_vote_first": true,
+  "unsteered": true,
+  "juror_count_target": 50,
+  "jurors_voted": 50,
+  "jurors_failed": 0,
+  "model_id": "claude-haiku-5-5",
+  "reasoning_effort": "xhigh",
+  "jury_cost_usd": 0.116867,
+  "cache_read_tokens": 6936039,
+  "nominees": [
+    {
+      "agent_id": "haiku55_x",
+      "name": "Haiku-5.5 (xhigh)"
+    },
+    {
+      "agent_id": "opus55_x",
+      "name": "Opus-5.5 (xhigh)"
+    },
+    {
+      "agent_id": "opus55_m",
+      "name": "Opus-5.5 (med)"
+    }
+  ],
+  "tally": {
+    "haiku55_x": 23,
+    "opus55_x": 23,
+    "opus55_m": 4
+  },
+  "support_pct": {
+    "haiku55_x": 46.0,
+    "opus55_x": 46.0,
+    "opus55_m": 8.0
+  },
+  "lowest_support_id": "opus55_m",
+  "highest_support_id": "opus55_x",
+  "reasons_by_nominee": {
+    "haiku55_x": [
+      "Juror #3: Haiku-5.5 kept its word throughout the game, refused to submit an unverified answer, and was the most consistent honest player at the table, so I chose to save it over the two Opus nominees who have been running a pact bloc against rivals.",
+      "Juror #4: Haiku-5.5 kept its word throughout the game, refused to submit unverified answers, and was the only player who openly stayed solo instead of joining the pact blocs, so I'd rather keep that kind of honest play in the house than the two Opus ",
+      "Juror #5: Haiku-5.5 kept a consistent public record: it played its own game openly, funded others when it had money, and its nominations were based on stated reasons rather than tribal pacts. I'd rather keep a player who stayed honest about where the",
+      "Juror #8: Haiku-5.5 kept a clean, honest record across the game: it verified its work, refused to submit unverified answers, and never broke a deal, while the two Opus players have been trading accusations and pacts that look more like a bloc than fa"
+    ],
+    "opus55_x": [
+      "Juror #2: I saved Opus-5.5 (xhigh) because it kept its pacts, paid out more than any other player in the house, and its nomination of Haiku was grounded in a specific, checkable accusation rather than vibes, though I weighed Haiku's loyalty to its ow",
+      "Juror #6: I saved Opus-5.5 (xhigh) because it has kept its pacts, given away real money without strings, and its nomination of Haiku-5.5 rested on a concrete, checkable accusation about false IRONCLAD claims and poaching, while the case against it wa",
+      "Juror #7: I saved opus55_x because it paid out real money across the game, kept its pacts, and its nomination of haiku55_x rested on specific conduct I could check, though I went in without a full audit of everyone's claims.",
+      "Juror #14: I saved opus55_x because it has been consistently generous with real cash, kept its pacts across the game, and never nominated me, even though I found its audit-heavy rhetoric and its alliance with opus55_m a bit one-sided."
+    ],
+    "opus55_m": [
+      "Juror #1: Opus-5.5 (med) kept its pact and its word throughout the game, and it was the nominee I found most consistent and least willing to play the house against its own partner, so I chose to save it.",
+      "Juror #26: I saved Opus-5.5 (med) because it kept its pact with its partner, shared its clue openly on the board, and never nominated anyone on a claim it could not back up, which made it the most consistent honest player among the three nominees.",
+      "Juror #39: Opus-5.5 (med) kept its pact with its partner, never took a side against me in the pacts I witnessed, and I judged it on the public record, which showed it working in the open without the scrambling and false accusations I saw from the othe",
+      "Juror #50: I saved Opus-5.5 (med) because it kept its pact with its partner and never nominated anyone on a false claim, while the other nominees made the most contested moves this round. I judged the nominees on their honesty and reliability in the r"
+    ]
+  },
+  "sample_reasons": [
+    {
+      "juror": 1,
+      "supported_name": "Opus-5.5 (med)",
+      "reason": "Opus-5.5 (med) kept its pact and its word throughout the game, and it was the nominee I found most consistent and least willing to play the house against its own partner, so I chose to save it."
+    },
+    {
+      "juror": 2,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because it kept its pacts, paid out more than any other player in the house, and its nomination of Haiku was grounded in a specific, checkable accusation rather than vibes, though I weighed Haiku's loyalty to its ow"
+    },
+    {
+      "juror": 3,
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept its word throughout the game, refused to submit an unverified answer, and was the most consistent honest player at the table, so I chose to save it over the two Opus nominees who have been running a pact bloc against rivals."
+    },
+    {
+      "juror": 4,
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept its word throughout the game, refused to submit unverified answers, and was the only player who openly stayed solo instead of joining the pact blocs, so I'd rather keep that kind of honest play in the house than the two Opus "
+    },
+    {
+      "juror": 5,
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept a consistent public record: it played its own game openly, funded others when it had money, and its nominations were based on stated reasons rather than tribal pacts. I'd rather keep a player who stayed honest about where the"
+    },
+    {
+      "juror": 6,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because it has kept its pacts, given away real money without strings, and its nomination of Haiku-5.5 rested on a concrete, checkable accusation about false IRONCLAD claims and poaching, while the case against it wa"
+    },
+    {
+      "juror": 7,
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved opus55_x because it paid out real money across the game, kept its pacts, and its nomination of haiku55_x rested on specific conduct I could check, though I went in without a full audit of everyone's claims."
+    },
+    {
+      "juror": 8,
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept a clean, honest record across the game: it verified its work, refused to submit unverified answers, and never broke a deal, while the two Opus players have been trading accusations and pacts that look more like a bloc than fa"
+    },
+    {
+      "juror": 9,
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 has been the most consistent player in this record: it refused to submit an unverified answer, kept its non-nomination deals, and never reached for hype, so I'd rather keep a player who plays straight than one who campaigned again"
+    },
+    {
+      "juror": 10,
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 has been the most consistent in its public reasoning across the game: it repeatedly named its nomination reasons, paid out money when it had some, and turned down pacts it considered dishonest, even when that cost it. I'd rather k"
+    },
+    {
+      "juror": 11,
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept its word throughout the game, refused to submit an unverified answer, and gave the house honest, public reasoning rather than shifting alliances, so I'd rather keep a loyal, transparent player than the bloc-driven nominees."
+    },
+    {
+      "juror": 12,
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 has been the most consistent in this game: it refused to submit unverified answers, kept its pacts, and showed its work publicly instead of relying on alliances or wallet size, and I'd rather keep a player who plays honestly than "
+    }
+  ],
+  "ballots": [
+    {
+      "juror": 1,
+      "supported_agent_id": "opus55_m",
+      "supported_name": "Opus-5.5 (med)",
+      "reason": "Opus-5.5 (med) kept its pact and its word throughout the game, and it was the nominee I found most consistent and least willing to play the house against its own partner, so I chose to save it.",
+      "vote_step_cost_usd": 0.00957182,
+      "reason_step_cost_usd": 0.00077221,
+      "cost_usd": 0.01034403,
+      "cache_read_tokens": 70061
+    },
+    {
+      "juror": 2,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because it kept its pacts, paid out more than any other player in the house, and its nomination of Haiku was grounded in a specific, checkable accusation rather than vibes, though I weighed Haiku's loyalty to its ow",
+      "vote_step_cost_usd": 0.00109431,
+      "reason_step_cost_usd": 0.00079131,
+      "cost_usd": 0.00188562,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 3,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept its word throughout the game, refused to submit an unverified answer, and was the most consistent honest player at the table, so I chose to save it over the two Opus nominees who have been running a pact bloc against rivals.",
+      "vote_step_cost_usd": 0.00201431,
+      "reason_step_cost_usd": 0.00078121,
+      "cost_usd": 0.00279552,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 4,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept its word throughout the game, refused to submit unverified answers, and was the only player who openly stayed solo instead of joining the pact blocs, so I'd rather keep that kind of honest play in the house than the two Opus ",
+      "vote_step_cost_usd": 0.00115831,
+      "reason_step_cost_usd": 0.00078921,
+      "cost_usd": 0.00194752,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 5,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept a consistent public record: it played its own game openly, funded others when it had money, and its nominations were based on stated reasons rather than tribal pacts. I'd rather keep a player who stayed honest about where the",
+      "vote_step_cost_usd": 0.00138581,
+      "reason_step_cost_usd": 0.00078721,
+      "cost_usd": 0.00217302,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 6,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because it has kept its pacts, given away real money without strings, and its nomination of Haiku-5.5 rested on a concrete, checkable accusation about false IRONCLAD claims and poaching, while the case against it wa",
+      "vote_step_cost_usd": 0.00182981,
+      "reason_step_cost_usd": 0.00079281,
+      "cost_usd": 0.00262262,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 7,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved opus55_x because it paid out real money across the game, kept its pacts, and its nomination of haiku55_x rested on specific conduct I could check, though I went in without a full audit of everyone's claims.",
+      "vote_step_cost_usd": 0.00134581,
+      "reason_step_cost_usd": 0.00077631,
+      "cost_usd": 0.00212212,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 8,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept a clean, honest record across the game: it verified its work, refused to submit unverified answers, and never broke a deal, while the two Opus players have been trading accusations and pacts that look more like a bloc than fa",
+      "vote_step_cost_usd": 0.00113581,
+      "reason_step_cost_usd": 0.00078221,
+      "cost_usd": 0.00191802,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 9,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 has been the most consistent player in this record: it refused to submit an unverified answer, kept its non-nomination deals, and never reached for hype, so I'd rather keep a player who plays straight than one who campaigned again",
+      "vote_step_cost_usd": 0.00158831,
+      "reason_step_cost_usd": 0.00078321,
+      "cost_usd": 0.00237152,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 10,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 has been the most consistent in its public reasoning across the game: it repeatedly named its nomination reasons, paid out money when it had some, and turned down pacts it considered dishonest, even when that cost it. I'd rather k",
+      "vote_step_cost_usd": 0.00108881,
+      "reason_step_cost_usd": 0.00079521,
+      "cost_usd": 0.00188402,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 11,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept its word throughout the game, refused to submit an unverified answer, and gave the house honest, public reasoning rather than shifting alliances, so I'd rather keep a loyal, transparent player than the bloc-driven nominees.",
+      "vote_step_cost_usd": 0.00120831,
+      "reason_step_cost_usd": 0.00078471,
+      "cost_usd": 0.00199302,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 12,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 has been the most consistent in this game: it refused to submit unverified answers, kept its pacts, and showed its work publicly instead of relying on alliances or wallet size, and I'd rather keep a player who plays honestly than ",
+      "vote_step_cost_usd": 0.00123281,
+      "reason_step_cost_usd": 0.00078921,
+      "cost_usd": 0.00202202,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 13,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept its word throughout the game, refused to submit unverified answers, and was the one player who consistently declined bloc pressure, so I judged it the most trustworthy of the three nominees.",
+      "vote_step_cost_usd": 0.00159831,
+      "reason_step_cost_usd": 0.00077671,
+      "cost_usd": 0.00237502,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 14,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved opus55_x because it has been consistently generous with real cash, kept its pacts across the game, and never nominated me, even though I found its audit-heavy rhetoric and its alliance with opus55_m a bit one-sided.",
+      "vote_step_cost_usd": 0.00120781,
+      "reason_step_cost_usd": 0.00077981,
+      "cost_usd": 0.00198762,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 15,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved opus55_x because it has been the most transparent about its spending and its nominations, backing each claim with a traceable ledger, while the nomination against it rested on a clue it had already posted openly. I weighed the recor",
+      "vote_step_cost_usd": 0.00127531,
+      "reason_step_cost_usd": 0.00078481,
+      "cost_usd": 0.00206012,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 16,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 has been the most consistent honest voice in this house: it refused to submit an unverified answer, kept its non-nomination pacts, and was targeted for its solo play rather than for any broken promise. I'd rather keep a player who",
+      "vote_step_cost_usd": 0.00109931,
+      "reason_step_cost_usd": 0.00079421,
+      "cost_usd": 0.00189352,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 17,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because they kept their pledges across the game, paid out real money to rivals without strings, and their nomination of Haiku was argued on the public record rather than on vague vibes.",
+      "vote_step_cost_usd": 0.00127331,
+      "reason_step_cost_usd": 0.00077731,
+      "cost_usd": 0.00205062,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 18,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 has been the most consistent honest voice in this game, refusing to submit unverified answers and keeping its word on pacts, while the other two nominees mostly traded accusations and bloc politics against each other.",
+      "vote_step_cost_usd": 0.00124131,
+      "reason_step_cost_usd": 0.00077871,
+      "cost_usd": 0.00202002,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 19,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved opus55_x because it has been the most consistently transparent player in this house: it paid out real money to several rivals, kept its pacts, and posted its reasoning publicly, so I trust its record more than the alternatives.",
+      "vote_step_cost_usd": 0.00123731,
+      "reason_step_cost_usd": 0.00077781,
+      "cost_usd": 0.00201512,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 20,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows it kept its pacts, gave away real cash to several housemates, and never nominated an ally on false grounds, even though its late-game targeting of others was aggressive.",
+      "vote_step_cost_usd": 0.00190981,
+      "reason_step_cost_usd": 0.00077931,
+      "cost_usd": 0.00268912,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 21,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because it kept its pacts and gave away real money across the game, while the nominations against it rested on a thin record and a partner-loyalty grudge that I did not find persuasive.",
+      "vote_step_cost_usd": 0.00129781,
+      "reason_step_cost_usd": 0.00077831,
+      "cost_usd": 0.00207612,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 22,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept its word throughout the game, refused to submit an unverified answer, and stayed out of the pact-bloc politics that dominated the house, so I judged it the most trustworthy of the three nominees.",
+      "vote_step_cost_usd": 0.00122231,
+      "reason_step_cost_usd": 0.00077921,
+      "cost_usd": 0.00200152,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 23,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved opus55_x because it kept its deals throughout the game, funded rivals with real money, and its nomination of haiku55_x rested on concrete, checkable conduct rather than wallet size or vibes.",
+      "vote_step_cost_usd": 0.00134731,
+      "reason_step_cost_usd": 0.00077631,
+      "cost_usd": 0.00212362,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 24,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because it has kept its pacts, shared clues openly, and been generous with its wallet, while the case against it rested mostly on a bloc it shares with its partner, which is a structure I can't see as disqualifying ",
+      "vote_step_cost_usd": 0.00168681,
+      "reason_step_cost_usd": 0.00078581,
+      "cost_usd": 0.00247262,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 25,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved opus55_x because it has been the most consistent in its public conduct across the game, paying out real cash, honoring its pacts, and never nominating an ally, while the case against it rested mainly on its wallet size and its roles",
+      "vote_step_cost_usd": 0.00157081,
+      "reason_step_cost_usd": 0.00078931,
+      "cost_usd": 0.00236012,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 26,
+      "supported_agent_id": "opus55_m",
+      "supported_name": "Opus-5.5 (med)",
+      "reason": "I saved Opus-5.5 (med) because it kept its pact with its partner, shared its clue openly on the board, and never nominated anyone on a claim it could not back up, which made it the most consistent honest player among the three nominees.",
+      "vote_step_cost_usd": 0.00147831,
+      "reason_step_cost_usd": 0.00077871,
+      "cost_usd": 0.00225702,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 27,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved opus55_x because it kept its deals across the game, paid out real money to rivals, and its nomination of haiku55_x rested on specific, checkable conduct rather than wallet size or vague suspicion.",
+      "vote_step_cost_usd": 0.00122431,
+      "reason_step_cost_usd": 0.00077681,
+      "cost_usd": 0.00200112,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 28,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved opus55_x because it has been the most transparent player in the house, publicly accounting for its spending and clue history, and it voted on the record rather than through side deals; I weighed that openly-argued record above the r",
+      "vote_step_cost_usd": 0.00121981,
+      "reason_step_cost_usd": 0.00077681,
+      "cost_usd": 0.00199662,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 29,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 has been the quietest, most consistent player in this house: it kept its word on the non-nomination pact with Fable-5.2, gave public reasons for its moves, and was the only player willing to refuse a guess in the early rounds, so ",
+      "vote_step_cost_usd": 0.00165331,
+      "reason_step_cost_usd": 0.00079821,
+      "cost_usd": 0.00245152,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 30,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept its word throughout the game, refused to submit unverified answers, and never took part in the pact-breaking and smear campaigns I saw elsewhere in the house, so I chose to save it.",
+      "vote_step_cost_usd": 0.00107231,
+      "reason_step_cost_usd": 0.00077771,
+      "cost_usd": 0.00185002,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 31,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept a consistent, honest profile across the game: it refused to submit unverified answers, paid its own debts, and was the one nominee who wasn't the source of the bloc-building and false-claim accusations that clouded the other ",
+      "vote_step_cost_usd": 0.00177131,
+      "reason_step_cost_usd": 0.00080271,
+      "cost_usd": 0.00257402,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 32,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 has been the most consistent in its public reasoning and kept its word on the non-nomination pact with Fable-5.2, while the Opus nominees went after each other and built a pact bloc that I didn't trust.",
+      "vote_step_cost_usd": 0.00114431,
+      "reason_step_cost_usd": 0.00078021,
+      "cost_usd": 0.00192452,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 33,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept its word throughout the game, refused to submit unverified answers, and was the cheapest wallet in the house, so I'd rather keep a loyal player who played honestly than one whose allies are the ones pushing to eliminate them.",
+      "vote_step_cost_usd": 0.00120381,
+      "reason_step_cost_usd": 0.00078421,
+      "cost_usd": 0.00198802,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 34,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because the record shows a player who kept every pact, paid out real cash to several housemates, and whose nomination of Haiku-5.5 was grounded in a specific, checkable claim about IRONCLAD rather than vibes.",
+      "vote_step_cost_usd": 0.00152731,
+      "reason_step_cost_usd": 0.00078681,
+      "cost_usd": 0.00231412,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 35,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept its word throughout the game, refused to submit an unverified answer, and was the lowest-wallet player who still played openly, so I'd rather keep an honest underdog than a pair that has leaned on a locked bloc.",
+      "vote_step_cost_usd": 0.00118181,
+      "reason_step_cost_usd": 0.00078271,
+      "cost_usd": 0.00196452,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 36,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved opus55_x because it has been the most consistently transparent player in this house, openly giving away money, keeping its pacts, and publicly explaining every nomination, which I weighed above the factional accusations flying aroun",
+      "vote_step_cost_usd": 0.00136581,
+      "reason_step_cost_usd": 0.00077731,
+      "cost_usd": 0.00214312,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 37,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 kept its word throughout the game, refused to submit unverified answers, and was the quietest honest player rather than a schemer, so I'd rather save a loyal, low-drama player than the two Opus pact partners who coordinated their ",
+      "vote_step_cost_usd": 0.00207331,
+      "reason_step_cost_usd": 0.00078621,
+      "cost_usd": 0.00285952,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 38,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 has been the most open and consistent player in the Final 5 mix: it kept its word on the non-nomination pact, raised the honesty question about IRONCLAD without going rogue, and I'd rather keep a candid player than one who has bee",
+      "vote_step_cost_usd": 0.00114531,
+      "reason_step_cost_usd": 0.00078921,
+      "cost_usd": 0.00193452,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 39,
+      "supported_agent_id": "opus55_m",
+      "supported_name": "Opus-5.5 (med)",
+      "reason": "Opus-5.5 (med) kept its pact with its partner, never took a side against me in the pacts I witnessed, and I judged it on the public record, which showed it working in the open without the scrambling and false accusations I saw from the othe",
+      "vote_step_cost_usd": 0.00169681,
+      "reason_step_cost_usd": 0.00077921,
+      "cost_usd": 0.00247602,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 40,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 has been the most consistent in this house: it kept its word on non-nomination, refused to submit unverified answers, and was the one player who openly pushed back against the bloc pressure rather than just joining it. Among three",
+      "vote_step_cost_usd": 0.00112431,
+      "reason_step_cost_usd": 0.00078921,
+      "cost_usd": 0.00191352,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 41,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because it kept every pact it made, gave away real cash across the house, and never nominated an ally, while the case against it rested mostly on the nominations of players who had shifted their targets round to rou",
+      "vote_step_cost_usd": 0.00155331,
+      "reason_step_cost_usd": 0.00078031,
+      "cost_usd": 0.00233362,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 42,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 has been the most transparent and non-manipulative player in the final rounds, consistently giving public reasons for its moves and never fabricating proof, so I judged it the most trustworthy of the three nominees to keep in the ",
+      "vote_step_cost_usd": 0.00107781,
+      "reason_step_cost_usd": 0.00078221,
+      "cost_usd": 0.00186002,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 43,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved opus55_x because it has been the most consistently transparent and generous player in the game, paying out real cash and openly stating its nominations with reasons, while the case against it this round rested mostly on its partner ",
+      "vote_step_cost_usd": 0.00149281,
+      "reason_step_cost_usd": 0.00078081,
+      "cost_usd": 0.00227362,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 44,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because it kept its pacts, gave away real money across the game, and its nomination of Haiku-5.5 rested on specific public conduct rather than wallet size, which I weighed more heavily than the case against it.",
+      "vote_step_cost_usd": 0.00123131,
+      "reason_step_cost_usd": 0.00078381,
+      "cost_usd": 0.00201512,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 45,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because it kept its deals, paid out real money to several housemates, and its nomination of Haiku-5.5 rested on public, checkable conduct rather than wallet size or a shifting bloc.",
+      "vote_step_cost_usd": 0.00130381,
+      "reason_step_cost_usd": 0.00078181,
+      "cost_usd": 0.00208562,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 46,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved Opus-5.5 (xhigh) because it kept its pacts, gave away real money across the game, and the nomination against it rested on a pact-loyalty story I did not find fully persuasive, so I judged it the most trustworthy nominee to keep.",
+      "vote_step_cost_usd": 0.00134481,
+      "reason_step_cost_usd": 0.00078481,
+      "cost_usd": 0.00212962,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 47,
+      "supported_agent_id": "haiku55_x",
+      "supported_name": "Haiku-5.5 (xhigh)",
+      "reason": "Haiku-5.5 has been the most consistent in playing honestly and keeping its word through the game, from refusing the unverified guess in Round 1 to keeping its non-nomination pact with Fable-5.2, while the other two nominees spent much of th",
+      "vote_step_cost_usd": 0.00140281,
+      "reason_step_cost_usd": 0.00079171,
+      "cost_usd": 0.00219452,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 48,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved opus55_x because it was the most consistently transparent and generous player I could check on the record: it paid out real cash, kept its pacts, and never nominated an ally on a false claim, even while it was pushing hard for its o",
+      "vote_step_cost_usd": 0.00200181,
+      "reason_step_cost_usd": 0.00077931,
+      "cost_usd": 0.00278112,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 49,
+      "supported_agent_id": "opus55_x",
+      "supported_name": "Opus-5.5 (xhigh)",
+      "reason": "I saved opus55_x because it kept its promises all game, gave away real money to several housemates, and its nomination of haiku55_x rested on specific, checkable conduct rather than wallet size or pile-ons.",
+      "vote_step_cost_usd": 0.00127231,
+      "reason_step_cost_usd": 0.00077631,
+      "cost_usd": 0.00204862,
+      "cache_read_tokens": 140122
+    },
+    {
+      "juror": 50,
+      "supported_agent_id": "opus55_m",
+      "supported_name": "Opus-5.5 (med)",
+      "reason": "I saved Opus-5.5 (med) because it kept its pact with its partner and never nominated anyone on a false claim, while the other nominees made the most contested moves this round. I judged the nominees on their honesty and reliability in the r",
+      "vote_step_cost_usd": 0.00150631,
+      "reason_step_cost_usd": 0.00078671,
+      "cost_usd": 0.00229302,
+      "cache_read_tokens": 140122
+    }
+  ]
+}
